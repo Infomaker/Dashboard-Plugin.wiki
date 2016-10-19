@@ -1,1 +1,1 @@
-Welcome to the Dashboard-Plugin wiki!
+Welcome to the Dashboard Plugin wiki!
