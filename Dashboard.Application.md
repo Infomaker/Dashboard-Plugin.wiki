@@ -1,0 +1,16 @@
+# Dashboard.Application
+
+### seeksAttentionOnWorkspaceLeave
+
+Should not be called in the application constructor.
+
+```
+this.seeksAttentionOnWorkspaceLeave()
+```
+Call seeksAttentionOnWorkspaceLeave to prompt the user if it really wants to change workspace.
+The user can then cancel and stay in the current workspace, or choose ignore and change anyway.
+
+seeksAttentionOnWorkspaceLeave should only be called when the application needs to prompt the user. Therefore call it and pass false when the application do not need to prompt the user anymore. A application that always seeks attention can be seens as annoying for the user.
+```
+this.seeksAttentionOnWorkspaceLeave(false)
+```
