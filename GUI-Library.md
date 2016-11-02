@@ -97,11 +97,11 @@ GUI.ListItem({
 ```js
 const listItems = [{
     headline: "Headline 1",
-    leadin: "Leading 2,
+    leadin: "Leading 2",
     image: "my-image.png"
 }, {
     headline: "Headline 2",
-    leadin: "Leading 3,
+    leadin: "Leading 3",
     image: "my-image.png"
 }]
 
