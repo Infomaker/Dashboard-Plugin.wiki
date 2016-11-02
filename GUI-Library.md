@@ -89,7 +89,7 @@ GUI.List({
 GUI.ListItem({
     headline: "My headline",
     leading: "My Leadin",
-    image: "my-image.png
+    image: "my-image.png"
 })
 ```
 
