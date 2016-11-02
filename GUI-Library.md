@@ -1,14 +1,14 @@
 ## Get a reference to the GUI object
 The Dashboard object exposes a GUI class. You can access it like this:
 
-```
+```js
 const GUI = Dashboard.components().GUI
 ```
 
 ## Available GUI components
 
 ### Button
-```
+```js
 <GUI.Button text="My button" onClick={() => {}} />
 ```
 **onClick:** On click callback function.  
@@ -23,14 +23,14 @@ const GUI = Dashboard.components().GUI
 If none of submit or reset is declared button will render as a normal button. If both submit and reset is declared button will be rendered as a submit button.  
 
 ### Checkbox
-```
+```js
 <GUI.Checkbox className="custom class" onChange={checked => {}} />
 ```
 **onChange:** On change callback function. Returns checked boolean.  
 **className:** Custom class.   
 
 ### Title
-```
+```js
 <GUI.Title text="My h1 title" />
 ```
 **text:** Your header title text.  
@@ -38,7 +38,7 @@ If none of submit or reset is declared button will render as a normal button. If
 **direction:** ltr | rtl - defaults to ltr. 
 
 ### Heading
-```
+```js
 <GUI.Heading level="3" text="My h3 title" />
 ```
 **level:** 2 | 3 | 4 | 5 | 6 - What kind of heading that will be rendered, defaults to h2.  
@@ -47,7 +47,7 @@ If none of submit or reset is declared button will render as a normal button. If
 **direction:** ltr | rtl - defaults to ltr. 
 
 ### Icon
-```
+```js
 <GUI.Icon iconClass="star" onClick={e => {}} text="My icon text" />
 ```
 **iconClass:** Name of icon. Link to all available icons is listed below.  
@@ -60,7 +60,7 @@ If none of submit or reset is declared button will render as a normal button. If
 Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/).
 
 ### Input
-```
+```js
 <GUI.Input placeholder="My input placeholder text" onChange={value => {}} />
 ```
 **placeholder:** Input placeholder text.  
@@ -70,7 +70,7 @@ Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.ami
 **autoFocus:** Boolean if input should have focus, defaults to false.    
 
 ### Paragraph
-```
+```js
 <GUI.Paragraph text="My paragraph text" />
 ```
 **text:** Your paragraph text. Will use children content if text attribute is omitted.  
@@ -78,14 +78,14 @@ Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.ami
 **direction:** ltr | rtl - defaults to ltr.  
 
 ### List
-```
+```js
 GUI.List({
     items: [] // Array of list items
 })
 ```
 
 ### ListItem
-```
+```js
 GUI.ListItem({
     headline: "My headline",
     leading: "My Leadin",
@@ -94,7 +94,7 @@ GUI.ListItem({
 ```
 
 ### Full List example
-```
+```js
 const listItems = [{
     headline: "Headline 1",
     leadin: "Leading 2,
@@ -114,6 +114,6 @@ const myList = GUI.List({
 
 ### Clear
 Ye' old reliable clearfix
-```
+```js
 <GUI.Helpers.Clear />
 ```
