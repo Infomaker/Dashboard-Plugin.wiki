@@ -2,10 +2,6 @@
 
 Agents, Widgets and Applications are very loose coupled in a Dashboard plugin, but it is still very easy to communicate between your classes, with the Dashboard and even with other plugins.
 
-### Usage
-In following examples our plugin is called "plugin", this should be replaced with your own plugin name.
-
-
 #### Send event (Simple)
 We will start in your agent class. Let's say that you want to send an event to your application based on if your api is up and running. We would then write the following code:
 
