@@ -2,7 +2,7 @@
 The Dashboard object exposes a GUI class. You can access it like this:
 
 ```js
-const GUI = Dashboard.components().GUI
+const GUI = Dashboard.GUI
 ```
 
 ## Available GUI components
