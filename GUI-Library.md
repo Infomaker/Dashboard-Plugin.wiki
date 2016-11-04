@@ -80,7 +80,8 @@ const GUI = Dashboard.GUI
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `onChange` | function | null | On change callback function. Returns current value | 
-| `change` | boolean | false | Will trigger onChange once on first render if set to true | 
+| `change` | boolean | false | Will trigger onChange once on first render if set to true |
+| `onEnter` | function | null | Callback function for enter keypress. Returns current value |  
 | `placeholder` | string | null | Input placeholder text | 
 | `className` | string | null | Custom class | 
 | `disabled` | boolean | false | If input should be disabled |  
