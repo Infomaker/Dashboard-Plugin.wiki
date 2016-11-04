@@ -11,71 +11,91 @@ const GUI = Dashboard.components().GUI
 ```js
 <GUI.Button text="My button" onClick={() => {}} />
 ```
-**onClick:** On click callback function.  
-**click:** ~~On click callback function.~~ Decprecated, will be removed.  Use OnClick instead.  
-**text:** Icon text. Will render a span text for the icon if declared.  
-**className:** Custom class.  
-**disabled:** Boolean if button should be disabled, defaults to false.  
-**size:** "small" | "normal" | "large" - defaults to normal.  
-**submit:** Boolean - will render a submit button if set to true or just declared on the button tag.  
-**reset:** Boolean - will render a reset button if set to true or just declared on the button tag.  
 
-If none of submit or reset is declared button will render as a normal button. If both submit and reset is declared button will be rendered as a submit button.  
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `onClick` | function | null | On click callback function |  
+| `click` |function|null | ~~On click callback function~~ Decprecated, will be removed  Use OnClick instead |   
+| `text` | string | null | Icon text, will render a span text for the icon if declared |  
+| `className` | string | null | Custom class |  
+| `disabled` | boolean | false | If button should be disabled |  
+| `size` | string | "normal" | Size of button, can be small", "normal", "large" |  
+| `submit` | boolean | false |  Will render a submit button if set to true or just declared on the button tag |  
+| `reset` | boolean | false | Will render a reset button if set to true or just declared on the button tag  |    
+
+*If none of submit or reset is declared button will render as a normal button. If both submit and reset is declared button will be rendered as a submit button.*  
 
 ### Checkbox
 ```js
 <GUI.Checkbox className="custom class" onChange={checked => {}} />
 ```
-**onChange:** On change callback function. Returns checked boolean.  
-**className:** Custom class.   
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `onChange` | function | null | On change callback function. Returns checked boolean | 
+| `className` | string | null | Custom class | 
 
 ### Title
 ```js
 <GUI.Title text="My h1 title" />
 ```
-**text:** Your header title text.  
-**className:** Custom class.  
-**direction:** ltr | rtl - defaults to ltr. 
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `text` | string | null | Title text | 
+| `className` | string | null | Custom class | 
+| `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
 
 ### Heading
 ```js
 <GUI.Heading level="3" text="My h3 title" />
 ```
-**level:** 2 | 3 | 4 | 5 | 6 - What kind of heading that will be rendered, defaults to h2.  
-**text:** Your heading text.  
-**className:** Custom class.  
-**direction:** ltr | rtl - defaults to ltr. 
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `level` | integer | 2 | What kind of heading that will be rendered. Can be 2, 3, 4, 5, 6 | 
+| `text` | string | null | Heading text | 
+| `className` | string | null | Custom class | 
+| `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
 
 ### Icon
 ```js
 <GUI.Icon iconClass="star" onClick={e => {}} text="My icon text" />
 ```
-**iconClass:** Name of icon. Link to all available icons is listed below.  
-**onClick:** On click callback function. Returns react wrapped event.    
-**text:** Icon text. Will render a span text for the icon if declared.  
-**className:** Custom class.  
-**disabled:** Boolean if icon should be disabled, defaults to false.  
-**size:** "small" | "normal" | "large" - defaults to normal.  
 
-Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/).
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- | 
+| `iconClass` | function | null | Name of icon. Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/). |   
+| `onClick` | function | null | On click callback function, returns react wrapped event | 
+| `text` | string | null | Icon text, will render a span text for the icon if declared |  
+| `className` | string | null | Custom class |  
+| `disabled` | boolean | false | If icon should be disabled |  
+| `size` | string | "normal" | Size of button, can be small", "normal", "large" | 
 
 ### Input
 ```js
 <GUI.Input placeholder="My input placeholder text" onChange={value => {}} />
 ```
-**placeholder:** Input placeholder text.  
-**onChange:** On change callback function. Returns current value.  
-**className:** Custom class.  
-**disabled:** Boolean if input should be disabled, defaults to false.  
-**autoFocus:** Boolean if input should have focus, defaults to false.    
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `onChange` | function | null | On change callback function. Returns current value | 
+| `change` | boolean | false | Will trigger onChange once on first render if set to true | 
+| `placeholder` | string | null | Input placeholder text | 
+| `className` | string | null | Custom class | 
+| `disabled` | boolean | false | If input should be disabled |  
+| `autoFocus` | boolean | false | Boolean if input should get focus on render | 
 
 ### Paragraph
 ```js
 <GUI.Paragraph text="My paragraph text" />
 ```
-**text:** Your paragraph text. Will use children content if text attribute is omitted.  
-**className:** Custom class.  
-**direction:** ltr | rtl - defaults to ltr.  
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `text` | string | null | Paragraph text, Will try to use children content if text attribute is omitted. Children content should only contain text and no html | 
+| `className` | string | null | Custom class | 
+| `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
 
 ### List
 ```js
