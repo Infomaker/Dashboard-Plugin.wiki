@@ -140,7 +140,7 @@ class APIAgent extends Dashboard.Agent {
 }
 
 // se.infomaker.APIClient
-class APIAppp extends Dashboard.Application {
+class APIApplication extends Dashboard.Application {
 	constructor(props) {
 		super(props)
 
