@@ -1,6 +1,6 @@
 # Dashboard.Application
 
-### seeksAttentionOnWorkspaceLeave
+### seeksAttentionOnWorkspaceLeave()
 
 Should not be called in the application constructor.
 
@@ -15,12 +15,12 @@ seeksAttentionOnWorkspaceLeave should only be called when the application needs 
 this.seeksAttentionOnWorkspaceLeave(false)
 ```
 
-### openModal
+### openModal()
 ```js
 this.openModal(YourModalClass)
 ```
 
-### closeModal
+### closeModal()
 ```js
 this.closeModal()
 ```
