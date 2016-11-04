@@ -43,12 +43,12 @@ An object is also passed to the send function containing the api status, we set 
 To listen to this event inside your application class simply write  
 
 ```js
-this.on("plugin:apiStatus", userData => {
+this.on("pluginName:apiStatus", userData => {
     console.log("Api is up and running", userData.status)
 })
 ```
 
-What is happening here is that we subscribe to the "plugin:apiStatus" event. And we then asynchronously recieve the data in the userData object.
+What is happening here is that we subscribe to the "pluginName:apiStatus" event. And we then asynchronously recieve the data in the userData object.
 
 #### Waiting for other plugins
 Plugins can be loaded, installed and activated in different order so if a plugin have dependency to another plugin we can use `this.ready()` to know when its ready to communicate with. For example if one plugin talks to an API and another plugin wants to use that data. We do this by listening to the bundle id of the target plugin. If the target plugin is already loaded the callback will fire instantly.
