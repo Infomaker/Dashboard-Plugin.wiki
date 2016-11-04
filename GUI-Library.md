@@ -19,7 +19,7 @@ const GUI = Dashboard.GUI
 | `text` | string | null | Icon text, will render a span text for the icon if declared |  
 | `className` | string | null | Custom class |  
 | `disabled` | boolean | false | If button should be disabled |  
-| `size` | string | "normal" | Size of button, can be small", "normal", "large" |  
+| `size` | string | "normal" | Size of button, can be "small", "normal", "large" |  
 | `submit` | boolean | false |  Will render a submit button if set to true or just declared on the button tag |  
 | `reset` | boolean | false | Will render a reset button if set to true or just declared on the button tag  |    
 
