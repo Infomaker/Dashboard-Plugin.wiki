@@ -1,6 +1,6 @@
 ## Event dispatcher
 
-Agents, Widgets and Applications are very loose coupled in a Dashboard plugin, but it is still very easy to communicate between your classes, with the Dashboard and even other plugins.
+Agents, Widgets and Applications are very loose coupled in a Dashboard plugin, but it is still very easy to communicate between your classes, with the Dashboard and even with other plugins.
 
 ### Usage
 In following examples our plugin is called "plugin", this should be replaced with your own plugin name.
@@ -14,7 +14,7 @@ this.send("pluginName:eventName", {status: true})
 ```
 
 #### Send event (Advance)
-As default all events are broadcasted, to everyone listening to the event name. If you want to target a specific type of plugin or even an instance of an app, widget or agent you can send a extended event. For example when you want to respond to an previous event.
+As default all events are broadcasted, to everyone listening to the event name. If you want to target a specific type of plugin or even an instance of an app, widget or agent you can send an extended event. For example when you want to respond to an previous event.
 
 ##### Target an plugin type (via bundle id)
 ```js
