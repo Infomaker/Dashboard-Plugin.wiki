@@ -133,7 +133,7 @@ const myList = GUI.List({
 ## GUI Helpers
 
 ### Clear
-Ye' old reliable clearfix 💪 
+Ye' old reliable clearfix
 ```js
 <GUI.Helpers.Clear />
 ```
