@@ -14,3 +14,13 @@ seeksAttentionOnWorkspaceLeave should only be called when the application needs 
 ```js
 this.seeksAttentionOnWorkspaceLeave(false)
 ```
+
+### openModal
+```js
+this.openModal(YourModalClass)
+```
+
+### closeModal
+```js
+this.closeModal()
+```
