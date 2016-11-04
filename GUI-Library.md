@@ -138,3 +138,6 @@ Ye' old reliable clearfix
 ```js
 <GUI.Helpers.Clear />
 ```
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `space` | integer | 0 | Optional you can add a space value that will be used as a margin bottom on the clearfix |  
