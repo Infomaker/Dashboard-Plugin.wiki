@@ -10,7 +10,7 @@ A Dashboard plugin requires three files to work.
 This production ready file containing all of your code. The index.js file needs at least one out of three classes. [Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Agent), [Application](https://github.com/Infomaker/Dashboard-Plugin/wiki/Application) or [Widget](https://github.com/Infomaker/Dashboard-Plugin/wiki/Widget). It could also use two or all three of them. But never none.
 
 ### style.css
-This is where your plugin style lives. This file is built and you should write your style in the sass file [/src/js/components/plugin/index.scss](https://github.com/Infomaker/Dashboard-Plugin/blob/master/src/js/components/plugin/style.scss). 
+This is where your plugin style lives. This file is built and you should write your style in the sass file [/src/js/components/plugin/style.scss](https://github.com/Infomaker/Dashboard-Plugin/blob/master/src/js/components/plugin/style.scss). 
 
 Best practise* is to wrap all of your style in a reverse domain name style.
 
