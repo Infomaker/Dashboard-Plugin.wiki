@@ -34,12 +34,15 @@ The manifest is a important file. It should contain at least the following prope
 }
 ```
 
-* **Bundle** - a unique plugin id, create it by use reverse domain style and add your plugin name.
-* **Name** - your plugin name, must be unique for your organisation. This is what will be displayed in the Dashboard.
-* **Author** - plugin author
-* **Version** - plugin version
+* **bundle** - a unique plugin id, create it by use reverse domain style and add your plugin name.
+* **name** - your plugin name, must be unique for your organisation. This is what will be displayed in the Dashboard.
+* **author** - plugin author
+* **version** - plugin version
 
-A plugin cannot be installed without a correct formatted manifest.json file.
+#### Optional manifest properties
+* **graphic_url** - plugin image displayed in Dashboard, defaults to default placeholder image if not defined
+
+*A plugin cannot be installed without a correct formatted manifest.json file.*
 
 # How Dashboard loads and initialize plugins
 
