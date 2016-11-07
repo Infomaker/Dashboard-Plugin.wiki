@@ -101,6 +101,15 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | `className` | string | null | Custom class | 
 | `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
 
+### Wrapper
+```js
+<GUI.Wrapper>
+    // content
+</GUI.Wrapper>
+```
+
+Use Wrapper to wrap your content when your return multiple children in a render return statement.
+
 ### List
 ```js
 GUI.List({
