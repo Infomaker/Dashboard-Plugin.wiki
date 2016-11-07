@@ -108,7 +108,11 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 </GUI.Wrapper>
 ```
 
-Use Wrapper to wrap your content when your return multiple children in a render return statement.
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `style` | object | null | Style that will be applied to the wrapper. 
+
+Use Wrapper to wrap your content when your return multiple children in a render return statement. It is also possible to pass a style object to style the wrapper with, and by this way affect the children.
 
 ### List
 ```js
