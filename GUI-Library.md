@@ -7,7 +7,7 @@ const GUI = Dashboard.GUI
 
 ## Available GUI components
 
-### Button
+### Button (wrapped)
 ```js
 <GUI.Button text="My button" onClick={() => {}} />
 ```
