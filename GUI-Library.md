@@ -5,6 +5,9 @@ The Dashboard object exposes a GUI class. You can access it like this:
 const GUI = Dashboard.GUI
 ```
 
+## Wrapped GUI components
+A wrapped GUI component is a component that is wrapped by an extra element. This is to support components to render for example Icons or other children content inside of them. A wrapped component is marked with (wrapped) in the following documentation.
+
 ## Available GUI components
 
 ### Button (wrapped)
