@@ -40,7 +40,14 @@ To enable the plugin take settings we will add a `plugin()` method. Using the pr
 ```js
 class Settings extends Dashboard.Settings {
 	plugin() {
-		return <Dashboard.GUI.ConfigInput ref="refreshRate" validation={['required', 'numerical']}
+		return <Dashboard.GUI.ConfigInput name="Refresh rate" ref="refreshRate" validation={['required', 'numerical']} />
 	}
 }
 ```
+
+If you now go back to the Store and open the plugin, a new button is added called "settings". This now open a dialogue with the Refresh rate input. Thats all you need to take plugin settings from the user, everything else is magic.
+
+### Step 4: Fetching and storing data from the API
+We will now switch to our Agent class, this will be our data layer and model for our plugin. We're going to remove the connect method and only save the constructor for now.
+
+To fetch external data there is a Storage module available on `this.store`, put this in a new fetch method on the Agent. 
