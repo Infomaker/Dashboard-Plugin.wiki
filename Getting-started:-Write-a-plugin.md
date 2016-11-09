@@ -35,7 +35,7 @@ The plugin will now show up in the list of installed plugins but as "inactive". 
 ### Step 3: Creating plugin settings
 As we want the user to be able to choose the refresh interval we will create a plugin settings method in the settings object. Open your editor and `Index.jsx` located in `/src/js/components/plugin/`. We will now work with the Settings class. First we remove the `application()` method as we do not need any settings specific to an application instance.
 
-To enable the plugin take settings we will add a `plugin()` method. Using the pre-built settings objects in the GUI-library we can take the refresh interval as an ConfigInput and validate it as required and numerical, we will also give it a reference so we can access it from the config object later on. My Settings class now look like this:
+To enable the plugin take settings we will add a `plugin()` method. Using the pre-built settings objects in the GUI-library we can take the refresh interval as an ConfigInput and validate it as required and numerical, we will also give it a reference so we can access it from the config object later on. Settings class now look like this:
 
 ```js
 class Settings extends Dashboard.Settings {
@@ -50,4 +50,11 @@ If you now go back to the Store and open the plugin, a new button is added calle
 ### Step 4: Fetching and storing data from the API
 We will now switch to our Agent class, this will be our data layer and model for our plugin. We're going to remove the connect method and only save the constructor for now.
 
-To fetch external data there is a Storage module available on `this.store`, put this in a new fetch method on the Agent. 
+To fetch external data there is a Request module available on `this.request`. For Krisinformations API there is no need to send headers or post data. When the data is feched our callback will be invoked.
+```js
+this.request('http://api.krisinformation.se/v1/feed', data => {
+	// Handle the data
+})
+```
+
+When the data has been received it needs to be stored and dispatched to...
