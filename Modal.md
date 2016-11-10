@@ -17,6 +17,8 @@ class MyModal extends Dashboard.Modal {
 // Your Modal Class
 class MyModal extends Dashboard.Modal {
     constructor() {
+        super()
+
         this.state = {
            title: null
         }
@@ -45,4 +47,4 @@ class MyApplication extends Dashboard.Application {
 
 ```
 
-Your should not initialize the modal class by yourself. Instead pass it as the parameter to the [openModal](https://github.com/Infomaker/Dashboard-Plugin/wiki/Application#openmodal) function in your application.
+**Good to know:** Your should not initialize the modal class by yourself. Instead pass it as the parameter to the [openModal](https://github.com/Infomaker/Dashboard-Plugin/wiki/Application#openmodal) function in your application.
