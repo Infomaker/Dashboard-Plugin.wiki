@@ -2,7 +2,7 @@
 
 ### Links
 * [The anatomy of a plugin](https://github.com/Infomaker/Dashboard-Plugin/wiki/The-anatomy-of-a-plugin)
-* [Getting started: write a plugin](https://github.com/Infomaker/Dashboard-Plugin/wiki/Getting-started:-Write-a-plugin)
+* [Getting started: Write a plugin](https://github.com/Infomaker/Dashboard-Plugin/wiki/Getting-started:-Write-a-plugin)
 * [Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Agent)
 * [Application](https://github.com/Infomaker/Dashboard-Plugin/wiki/Application)
 * [Widget](https://github.com/Infomaker/Dashboard-Plugin/wiki/Widget)
