@@ -17,7 +17,10 @@ this.seeksAttentionOnWorkspaceLeave(false)
 
 ### openModal()
 ```js
-this.openModal(YourModalClass)
+this.openModal(YourModalClass, () => {
+    // This callback is called when the modal has rendered.
+    // Therefore this is a good place to start sending data to the modal.
+})
 ```
 
 ### closeModal()
