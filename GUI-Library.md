@@ -116,36 +116,51 @@ Use Wrapper to wrap your content when your return multiple children in a render 
 
 ### List
 ```js
-GUI.List({
-    items: [] // Array of list items
-})
+<GUI.List items={[]} />
 ```
 
-### ListItem
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `items` | array | null | Array of list items. |  
+
+#### List item structure
 ```js
-GUI.ListItem({
-    headline: "My headline",
-    leading: "My Leadin",
-    image: "my-image.png"
-})
+{
+    id: "9348984",
+    title: "list item title",
+    content: "list item content",
+    image: { src: "list-item-image.png" },
+    author: "list item author"
+}
 ```
 
-### Full List example
+| Prop | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `id` | string or integer | null | Id for list item. An item without an id will **not** be rendered. If your objects don't have an id just call Dashboard.createUUID() |  
+| `title` | string or element | null | Can be a string or a element. Pass an element to override the default class |  
+| `content` | string or element | null | Can be a string or a element. Pass an element to override the default class |  
+| `image` | object | null | Object with a src property representing the image |  
+| `author` | string or element | null | Can be a string or a element. Pass an element to override the default class |  
+| `onClick` | function | null | On click callback function for click on the whole item, returns react wrapped event | 
+
+### Full list example
 ```js
-const listItems = [{
-    headline: "Headline 1",
-    leadin: "Leading 2",
-    image: "my-image.png"
+const items = [{
+    id: "9348984",
+    title: <MyCustomTitle text="title 1" />,
+    content: "content 1",
+    image: { src: "list-item-image.png" }
 }, {
-    headline: "Headline 2",
-    leadin: "Leading 3",
-    image: "my-image.png"
+    id: Dashboard.createUUID()
+    title: "title 2",
+    content: <MyCustomContent text="content 2" onClick={() => {}} />,
+    image: { src: "list-item-image.png" }
 }]
 
-const myList = GUI.List({
-    items: listItems.map(item => GUI.ListItem(item))
-})
+<GUI.List items={items} />
 ```
+
+We create a list with two items. First item defines a custom component for it's title and an on click callback for the whole item. The second item defines a custom content component with it's own on click callback. Second item misses an id, so we create a new uuid and assign that as an id.
 
 ## GUI Helpers
 
