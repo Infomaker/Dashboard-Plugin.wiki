@@ -17,6 +17,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [icon](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#icon)
 * [input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#input)
 * [paragraph](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#paragraph)
+* [widget button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#widgetButton-wrapped)
 * [wrapper](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#wrapper)
 * [list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list)
 * [section](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#section)
@@ -115,6 +116,18 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | `text` | string | null | Paragraph text, Will try to use children content if text attribute is omitted. Children content should only contain text and no html | 
 | `className` | string | null | Custom class | 
 | `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
+
+### WidgetButton (wrapped)
+```js
+<GUI.WidgetButton text="My button" onClick={() => {}} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `onClick` | function | null | On click callback function |   
+| `text` | string | null | Icon text, will render a span text for the icon if declared |  
+| `className` | string | null | Custom class |  
+| `disabled` | boolean | false | If button should be disabled | 
 
 ### Wrapper
 ```js
