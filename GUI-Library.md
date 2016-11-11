@@ -19,6 +19,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [paragraph](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#paragraph)
 * [wrapper](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#wrapper)
 * [list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list)
+* [section](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#section)
 
 ## GUI helpers
 
@@ -175,6 +176,27 @@ const items = [{
 ```
 
 We create a list with two items. First item defines a custom component for it's title and an on click callback for the whole item. The second item defines a custom content component with it's own on click callback. Second item misses an id, so we create a new uuid and assign that as an id.
+
+### Section
+```js
+<GUI.Section title="my-section" buttons={[]} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `title` | string | null | Section title. |  
+| `className` | string | null | Custom class | 
+| `buttons` | array | null | Array of GUI.Button rendered in the upper right of the section header. Requires the title prop to be set |  
+
+### Section buttons example
+```js
+<GUI.Section title="my-title" buttons={[
+    <GUI.Button text="first button" />,
+    <GUI.Button text="second button" />
+]}>
+    // Section content
+</GUI.Section>
+```
 
 ## GUI Helpers
 
