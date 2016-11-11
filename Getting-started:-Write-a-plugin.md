@@ -57,4 +57,4 @@ this.request('http://api.krisinformation.se/v1/feed', data => {
 })
 ```
 
-When the data has been received it needs to be stored and dispatched to...
+When the data has been received it needs to be stored and dispatched to... coming soon.
