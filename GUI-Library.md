@@ -8,7 +8,21 @@ const GUI = Dashboard.GUI
 ## Wrapped GUI components
 A wrapped GUI component is a component that is wrapped by an extra element. This is to support components to render for example Icons or other children content inside of them. A wrapped component is marked with (wrapped) in the following documentation.
 
-## Available GUI components
+## GUI components  
+
+* [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
+* [checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#checkbox)
+* [title](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#title)
+* [heading](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#heading)
+* [icon](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#icon)
+* [input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#input)
+* [paragraph](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#paragraph)
+* [wrapper](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#wrapper)
+* [list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list)
+
+## GUI helpers
+
+* [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear)  
 
 ### Button (wrapped)
 ```js
