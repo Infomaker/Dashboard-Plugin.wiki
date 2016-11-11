@@ -6,8 +6,7 @@ Widgets is often used in conjunction with agents or applications in plugin. A wi
 ![Screenshot of a example widget](https://s3-eu-west-1.amazonaws.com/dashboard-hello-world/widget-screenshot.png)
 
 ### Simple Widget
-```
-js
+```js
 class MyWidget extends Dashboard.Widget {
     render() {
         return <Dashboard.GUI.WidgetButton text="My widget" onClick={() => console.log("Clicked on My widget")} />
