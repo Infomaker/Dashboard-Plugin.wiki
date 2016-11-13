@@ -50,11 +50,20 @@ If you now go back to the Store and open the plugin, a new button is added calle
 ### Step 4: Fetching and storing data from the API
 We will now switch to our Agent class, this will be our data layer and model for our plugin. We're going to remove the connect method and only save the constructor for now.
 
-To fetch external data there is a Request module available on `this.request`. For Krisinformations API there is no need to send headers or post data. When the data is feched our callback will be invoked.
+In step 3 we created a settings input, we can now use this within the agent, this will be passed to the constructor, we will simply call it `config`, resulting in `constructor(config) {}`.
+
+To fetch external data there is a Request module available on `this.request`. For Krisinformations API there is no need to send headers or post data. When the data is feched our callback will be invoked. We will add a new method to the agent class and call it `update`. 
+
 ```js
-this.request('http://api.krisinformation.se/v1/feed', data => {
-	// Handle the data
-})
+update() {
+	this.request('http://api.krisinformation.se/v1/feed', data => {
+		// Handle the data
+	})
+}
 ```
 
-When the data has been received it needs to be stored and dispatched to... coming soon.
+When we get the data from the API we want to store it and dispatch it to the application, the agent will also send a timestamp to the widget so it can display when the lastest fetch was.
+
+The Storage module is available on `this.store`, it a key/value storage so we will just use the key krisinformation and send in the data, `this.store('krisinformation', data)`. The agent also have to notify the application that fresh data has been fetched via the Dispatch module available on `this.dispatch`. This is also a key/value dispatch but we want to be more specific of what type the dispatch is, as this is an update we will use krisinformation:update and send the data, `this.dispatch.send('krisinformation:update', data)`.
+
+For now we will fetch new data in the time interval the user sets, in a production plugin you should be more careful when and how often requesting an API. We can use the `setInterval` method, Dashboard makes sure that it gets cleaned up if the agent is inactivated or uninstalled.
