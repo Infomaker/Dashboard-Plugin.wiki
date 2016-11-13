@@ -50,9 +50,9 @@ If you now go back to the Store and open the plugin, a new button is added calle
 ### Step 4: Fetching and storing data from the API
 We will now switch to our Agent class, this will be our data layer and model for our plugin. We're going to remove the connect method and only save the constructor for now.
 
-In step 3 we created a settings input, we can now use this within the agent, this will be passed to the constructor, we will simply call it `config`, resulting in `constructor(config) {}`.
+In step 3 we created a settings input, we can now use this within the agent, this will be passed to the constructor, we will call it `config`, resulting in `constructor(config) {}`.
 
-To fetch external data there is a Request module available on `this.request`. For Krisinformations API there is no need to send headers or post data. When the data is feched our callback will be invoked. We will add a new method to the agent class and call it `update`. 
+To fetch external data there is a Request module available on `this.request`. For Krisinformations API there is no need to send headers or post data. When the data is fetched our callback will be invoked. We will add a new method to the agent class and call it `update`. 
 
 ```js
 update() {
@@ -64,6 +64,17 @@ update() {
 
 When we get the data from the API we want to store it and dispatch it to the application, the agent will also send a timestamp to the widget so it can display when the lastest fetch was.
 
-The Storage module is available on `this.store`, it a key/value storage so we will just use the key krisinformation and send in the data, `this.store('krisinformation', data)`. The agent also have to notify the application that fresh data has been fetched via the Dispatch module available on `this.dispatch`. This is also a key/value dispatch but we want to be more specific of what type the dispatch is, as this is an update we will use krisinformation:update and send the data, `this.dispatch.send('krisinformation:update', data)`.
+The Storage module is available on `this.store`, it a key/value storage so we will just use the key krisinformation and send in the data, `this.store('krisinformation', data)`. The agent also have to notify the application that fresh data has been fetched via the Dispatch module available on `this.send` and `this.on`. This is also a key/value but we want to be more specific of what type the dispatch is, as this is an update we will use krisinformation:update as key and send the data, `this.send('krisinformation:update', data)`. Before sending it we will parse the text as JSON and add a timestamp to the data with moment.js that is available on Dashboard.moment, `data = JSON.parse(data)` and `data.timestamp = Dashboard.moment().format('X')`.
 
 For now we will fetch new data in the time interval the user sets, in a production plugin you should be more careful when and how often requesting an API. We can use the `setInterval` method, Dashboard makes sure that it gets cleaned up if the agent is inactivated or uninstalled.
+
+Back to the constructor, the refreshRate is now available on the config object if the user has set one, else it will be undefined so a good practice is always using default values, in this case a 5 minute (300000 ms) interval will be good, `setInterval(this.update, config.refreshRate*1000 || 300000)`. The data should also be fetched when the agent is installed or a new dashboard instance is loaded so the constructor will also fire a `this.update()` instantly.
+
+When the application and widget is loaded in the dashboard they could either read directly from store to retrieve the data or use the Dispatch module, in this case we will use the Dispatch so only the agent reads from the store.  The dispatch will listen to the key krisinformation:getdata and then retrieve the data from the store and dispatch it.
+```js
+this.on('krisinformation:getdata', () => {
+	this.store('krisinformation', data => {
+		this.send('krisinformation:update', data)
+	})
+})
+```
