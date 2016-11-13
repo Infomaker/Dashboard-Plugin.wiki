@@ -32,7 +32,7 @@ First start by [setting up the local development server](https://github.com/Info
 
 The plugin will now show up in the list of installed plugins but as "inactive". Click on the plugin and then the "activate"-button.
 
-### Step 3: Creating plugin settings
+### Step 3: The Settings
 As we want the user to be able to choose the refresh interval we will create a plugin settings method in the settings object. Open your editor and `Index.jsx` located in `/src/js/components/plugin/`. We will now work with the Settings class. First we remove the `application()` method as we do not need any settings specific to an application instance.
 
 To enable the plugin take settings we will add a `plugin()` method. Using the pre-built settings objects in the GUI-library we can take the refresh interval as an ConfigInput and validate it as required and numerical, we will also give it a reference so we can access it from the config object later on. Settings class now look like this:
@@ -47,7 +47,7 @@ class Settings extends Dashboard.Settings {
 
 If you now go back to the Store and open the plugin, a new button is added called "settings". This now open a dialogue with the Refresh rate input. Thats all you need to take plugin settings from the user, everything else is magic.
 
-### Step 4: Fetching and storing data from the API
+### Step 4: The Agent
 We will now switch to our Agent class, this will be our data layer and model for our plugin. We're going to remove the connect method and only save the constructor for now.
 
 In step 3 we created a settings input, we can now use this within the agent, this will be passed to the constructor, we will call it `config`, resulting in `constructor(config) {}`.
@@ -79,7 +79,7 @@ this.on('krisinformation:getdata', () => {
 })
 ```
 
-### Step 5: The widget
+### Step 5: The Widget
 The widget in this case it not really useful, but we want it anyways. The widget inherits from a React Component so we will just add a constructor, set a default state and listen to the `krisinformation:update` event from the agent and update the state with the timestamp formatted as `HH:mm` from Moment.js. In the render function we will return the time and a nice little 📢.
 ```js
 class Widget extends Dashboard.Widget {
@@ -89,7 +89,6 @@ class Widget extends Dashboard.Widget {
 		this.state = { updated: 'Unknown' }
 
 		this.on('krisinformation:update', userData => {
-			console.log(userData)
 			this.setState({'updated': Dashboard.moment(userData.timestamp).format('HH:mm')})
 		})
 	}
@@ -99,3 +98,39 @@ class Widget extends Dashboard.Widget {
 	}
 }
 ```
+
+### Step 5: The Application
+For our Application class the example loads in config as default and sets them to the default state, this plugin does not have any applications settings so the config key can be replaces with a items key and the value to an empty array.
+```js
+this.state = {
+	item: []
+}
+```
+
+After that the Application needs to listen to the `krisinformation:update` event and set the items found in the API to the state. According to the API documentation the items is an array on the key `Entries` in the JSON format, the data does not need to be processed so lets just add them to the state.
+```js
+this.on('krisinformation:update', userData => {
+	this.setState({'items': userData.Entries})
+})
+```
+
+To let the Agent know that a application instance has been setup lets add a new React default method called `componentDidMount()` and send a `krisinformation:getdata` event. This is useful because the application could be on multiple workspaces and be loaded and added at a different time than the agent. There is no need to send any data so just add an empty object.
+```js
+componentDidMount() {
+	this.send('krisinformation:getdata', {})
+}
+```
+
+Now we have all the data in place and will use a List and ListItem from the [GUI Librarby](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list) to display it. This will take place in the `render` method. We will save the constant GUI from the example to save some typing later on.
+
+As the items are on the state in this.state.items we can map that into an new array with the specs from the GUI.List component.
+```js
+let listitems = this.state.items.map(item => {
+	return {
+		id: Dashboard.createUUID(),
+		title: item.Title,
+		content: 'Publicerad: ' + item.Published
+	}
+})
+```
+
