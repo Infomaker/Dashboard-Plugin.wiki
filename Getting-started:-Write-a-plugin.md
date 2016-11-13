@@ -99,7 +99,7 @@ class Widget extends Dashboard.Widget {
 }
 ```
 
-### Step 5: The Application
+### Step 6: The Application
 For our Application class the example loads in config as default and sets them to the default state, this plugin does not have any applications settings so the config key can be replaces with a items key and the value to an empty array.
 ```js
 this.state = {
@@ -153,10 +153,26 @@ return (
 
 Voila! The plugin now got an agent, widget and a application that lists the items from the API.
 
-### Step 5: The Modal
+### Step 7: The Modal
 As we did with the widget, the modal will also get a constructor with a default state, but with an `item` value instead. The `componentDidMount()` method will implement a dispatch listener on the key `krisinformation:details` as sent from the click event in the application. The `render()` method will be called before we get the event so we need to make sure that the state has an item, check if an item exist or return a message.
 ```js
 if(!this.state.item) return <GUI.Wrapper>Waiting for data</GUI.Wrapper>
 ```
 
+Then we will just use GUI components and display the items data from the API and return it.
+```js
+return (
+	<GUI.Wrapper>
+		<GUI.Section title={this.state.item.Title}>
+			{this.state.item.Summary}
+		</GUI.Section>
 
+		<GUI.Section title="Date">
+			Published: {this.state.item.Published}<br />
+			Updated: {this.state.item.Updated}
+		</GUI.Section>
+
+		
+	</GUI.Wrapper>
+)
+```
