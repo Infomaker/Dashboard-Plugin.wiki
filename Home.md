@@ -1,12 +1,18 @@
 # Dashboard plugin wiki
 
-### Links
+### The Basics
 * [The anatomy of a plugin](https://github.com/Infomaker/Dashboard-Plugin/wiki/The-anatomy-of-a-plugin)
 * [Getting started: Write a plugin](https://github.com/Infomaker/Dashboard-Plugin/wiki/Getting-started:-Write-a-plugin)
+
+### Parts of a plugin
 * [Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Agent)
 * [Application](https://github.com/Infomaker/Dashboard-Plugin/wiki/Application)
 * [Widget](https://github.com/Infomaker/Dashboard-Plugin/wiki/Widget)
+
+### Helpers & Tools
 * [Modal](https://github.com/Infomaker/Dashboard-Plugin/wiki/Modal)
 * [GUI Library](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library)
 * [Event dispatcher](https://github.com/Infomaker/Dashboard-Plugin/wiki/Event-dispatcher)
+
+### Misc
 * [Browser support](https://github.com/Infomaker/Dashboard-Plugin/wiki/Browser-support)
