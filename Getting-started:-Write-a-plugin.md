@@ -68,7 +68,7 @@ The Storage module is available on `this.store`, it a key/value storage so we wi
 
 For now we will fetch new data in the time interval the user sets, in a production plugin you should be more careful when and how often requesting an API. We can use the `setInterval` method, Dashboard makes sure that it gets cleaned up if the agent is inactivated or uninstalled.
 
-Back to the constructor, the refreshRate is now available on the config object if the user has set one, else it will be undefined so a good practice is always using default values, in this case a 5 minute (300000 ms) interval will be good, `setInterval(this.update, config.refreshRate*1000 || 300000)`. The data should also be fetched when the agent is installed or a new dashboard instance is loaded so the constructor will also fire a `this.update()` instantly.
+Back to the constructor, the refreshRate is now available on the config object if the user has set one, else it will be undefined so a good practice is always using default values, in this case a 5 minute (300000 ms) interval will be good, `setInterval(() => { this.update() }, config.refreshRate*1000 || 300000)`. The data should also be fetched when the agent is installed or a new dashboard instance is loaded so the constructor will also fire a `this.update()` instantly.
 
 When the application and widget is loaded in the dashboard they could either read directly from store to retrieve the data or use the Dispatch module, in this case we will use the Dispatch so only the agent reads from the store.  The dispatch will listen to the key krisinformation:getdata and then retrieve the data from the store and dispatch it.
 ```js
@@ -121,16 +121,42 @@ componentDidMount() {
 }
 ```
 
-Now we have all the data in place and will use a List and ListItem from the [GUI Librarby](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list) to display it. This will take place in the `render` method. We will save the constant GUI from the example to save some typing later on.
+Now we have all the data in place and will use a List and ListItem from the [GUI Library](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list) to display it. This will take place in the `render` method. We will save the constant GUI from the example to save some typing later on.
 
-As the items are on the state in this.state.items we can map that into an new array with the specs from the GUI.List component.
+As the items are on the state in this.state.items we can map that into an new array with the specs from the GUI.List component. The content will be time time published with a moment.js format. When a user clicks the item in the list the [Modal](https://github.com/Infomaker/Dashboard-Plugin/wiki/Modal) should open with the details from the event, in the modal callback its possible to send a event that the modal can recive so lets send the item directly with the key `krisinformation:details`.
 ```js
 let listitems = this.state.items.map(item => {
 	return {
 		id: Dashboard.createUUID(),
 		title: item.Title,
-		content: 'Publicerad: ' + item.Published
+		content: Dashboard.moment(item.Published).format('dddd Do MMMM [@] HH:mm:ss'),
+		onClick: () => {
+			this.openModal(Modal, () => {
+				this.send('krisinformation:details', item)
+			})
+		}
 	}
 })
 ```
+
+In the render function of the application its now possible to use `<GUI.List items={listitems} />`, lets update it a little bit and the result is:
+```js
+
+return (
+	<GUI.Wrapper className="se-infomaker-krisinformation">
+		<GUI.Title text="Krisinformation"/>
+
+		<GUI.List items={listitems} />
+	</GUI.Wrapper>
+)
+```
+
+Voila! The plugin now got an agent, widget and a application that lists the items from the API.
+
+### Step 5: The Modal
+As we did with the widget, the modal will also get a constructor with a default state, but with an `item` value instead. The `componentDidMount()` method will implement a dispatch listener on the key `krisinformation:details` as sent from the click event in the application. The `render()` method will be called before we get the event so we need to make sure that the state has an item, check if an item exist or return a message.
+```js
+if(!this.state.item) return <GUI.Wrapper>Waiting for data</GUI.Wrapper>
+```
+
 
