@@ -37,23 +37,6 @@ this.send('oc:search', {
 | `parameters` | object | null | Custom parameters to be added to the URL, key/value object |  
 | `callback` | function | null | Callback on the request |  
 
-## Properties
-To get properties from an item in OC use the event name `oc:properties`
-
-### Example
-```js
-this.send('oc:properties', {
-	id 'o4k5jhbn43jh5b23po32kj4234jh2'
-})
-```
-
-### Parameters to `oc:properties`
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `id` | string | "" | The UUID of the item | 
-| `parameters` | object | null | Custom parameters to be added to the URL, key/value object |  
-| `callback` | function | null | Callback on the request |  
-
 
 ## Properties
 To get properties from an item in OC use the event name `oc:properties`
@@ -87,5 +70,23 @@ this.send('oc:relations', {
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `id` | string | "" | The UUID of the item for the relations | 
+| `parameters` | object | null | Custom parameters to be added to the URL, key/value object |  
+| `callback` | function | null | Callback on the request |  
+
+
+## Raw query
+To send an raw query to OC use the event name `oc:raw_query`
+
+### Example
+```js
+this.send('oc:raw_query', {
+	id '/opencontent/search?start=0&limit=10&q=hello'
+})
+```
+
+### Parameters to `oc:raw_query`
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `endpoint` | string | "" | The endpoint in OC | 
 | `parameters` | object | null | Custom parameters to be added to the URL, key/value object |  
 | `callback` | function | null | Callback on the request |  
