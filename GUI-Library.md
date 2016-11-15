@@ -53,6 +53,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | --- | --- | --- | --- |    
 | `onChange` | function | null | On change callback function. Returns checked boolean | 
 | `className` | string | null | Custom class | 
+| `label` | string | null | Label for checkbox, will render a label component |   
 
 ### Title
 ```js
