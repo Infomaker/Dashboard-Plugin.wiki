@@ -90,3 +90,38 @@ this.send('oc:raw_query', {
 | `endpoint` | string | "" | The endpoint in OC | 
 | `parameters` | object | null | Custom parameters to be added to the URL, key/value object |  
 | `callback` | function | null | Callback on the request |  
+
+## Getting the response
+To get the response of an query / request to open content is can be done in 3 ways.
+
+### Alt 1: Global event
+All responses is dispatched with the event name `oc:response` and a type is added to the userData.
+```js
+this.on('oc:response', userData => {
+	console.log("Type", userData.type)
+	console.log("Response data", userData.data)
+})
+```
+
+### Alt 2: Specified event
+Responses is also sent out with a `:response` suffix. For example `oc:search:response`, `oc:relations:response`
+
+```js
+this.on('oc:search:response', userData => {
+	console.log("Response data", userData.data)
+})
+```
+
+### Alt 3: Callback
+All request events supports a callback to be added, this will run when the response is retrieved and called directly.
+
+```js
+this.send('oc:search', {
+	query: 'hello',
+	start: 0,
+	limit: 10,
+	callback: data => {
+		console.log("Response from OC", data)
+	}
+})
+```
