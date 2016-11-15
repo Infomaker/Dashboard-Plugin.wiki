@@ -36,3 +36,56 @@ this.send('oc:search', {
 | `limit` | int | 20 | Number of items to retrieve |  
 | `parameters` | object | null | Custom parameters to be added to the URL, key/value object |  
 | `callback` | function | null | Callback on the request |  
+
+## Properties
+To get properties from an item in OC use the event name `oc:properties`
+
+### Example
+```js
+this.send('oc:properties', {
+	id 'o4k5jhbn43jh5b23po32kj4234jh2'
+})
+```
+
+### Parameters to `oc:properties`
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `id` | string | "" | The UUID of the item | 
+| `parameters` | object | null | Custom parameters to be added to the URL, key/value object |  
+| `callback` | function | null | Callback on the request |  
+
+
+## Properties
+To get properties from an item in OC use the event name `oc:properties`
+
+### Example
+```js
+this.send('oc:properties', {
+	id 'o4k5jhbn43jh5b23po32kj4234jh2'
+})
+```
+
+### Parameters to `oc:properties`
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `id` | string | "" | The UUID of the item | 
+| `parameters` | object | null | Custom parameters to be added to the URL, key/value object |  
+| `callback` | function | null | Callback on the request |  
+
+
+## Relations
+To get relations to an item in OC use the event name `oc:relations`
+
+### Example
+```js
+this.send('oc:relations', {
+	id 'o4k5jhbn43jh5b23po32kj4234jh2'
+})
+```
+
+### Parameters to `oc:relations`
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `id` | string | "" | The UUID of the item for the relations | 
+| `parameters` | object | null | Custom parameters to be added to the URL, key/value object |  
+| `callback` | function | null | Callback on the request |  
