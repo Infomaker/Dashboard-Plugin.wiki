@@ -16,3 +16,6 @@
 
 ### Misc
 * [Browser support](https://github.com/Infomaker/Dashboard-Plugin/wiki/Browser-support)
+
+### Default Plugins
+* [OpenContent Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/OpenContent-Agent)
