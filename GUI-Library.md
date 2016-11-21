@@ -11,6 +11,8 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 ## GUI components  
 
 * [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
+* [switchbutton](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton)
+* [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
 * [checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#checkbox)
 * [title](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#title)
 * [heading](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#heading)
@@ -25,6 +27,28 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 ## GUI helpers
 
 * [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear)  
+
+### ٍIframe
+```js
+<GUI.Iframe src={'my url src'} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `width` | string | null | The width for iframe Default:'100%' |  
+| `height` | string | null | The height for iframe Default:'100%' |  
+| `className` | string | null | Custom class |  
+
+### ٍSwitchButton
+```js
+<GUI.SwitchButton onChange={checked => {}} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `onChange` | function | null | On change callback function |  
+| `className` | string | null | Custom class |  
+
 
 ### Button (wrapped)
 ```js
@@ -146,7 +170,8 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `style` | object | null | Style that will be applied to the wrapper. 
+| `onClick` | function | null | On click callback function |
+| `style` | object | null | Style that will be applied to the wrapper.
 
 Use Wrapper to wrap your content when your return multiple children in a render return statement. It is also possible to pass a style object to style the wrapper with, and by this way affect the children.
 
