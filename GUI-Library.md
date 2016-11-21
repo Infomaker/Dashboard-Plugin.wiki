@@ -11,7 +11,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 ## GUI components  
 
 * [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
-* [switchbutton](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton)
+* [switchbutton](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
 * [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
 * [checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#checkbox)
 * [title](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#title)
