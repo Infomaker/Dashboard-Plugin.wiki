@@ -35,8 +35,8 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `width` | string | null | The width for iframe Default:'100%' |  
-| `height` | string | null | The height for iframe Default:'100%' |  
+| `width` | string | 100% | The width for iframe |  
+| `height` | string | 100% | The height for iframe |  
 | `className` | string | null | Custom class |  
 
 ### SwitchButton (wrapped)
