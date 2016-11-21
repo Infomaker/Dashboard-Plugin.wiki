@@ -11,6 +11,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 ## GUI components  
 
 * [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
+* [img](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#img)
 * [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
 * [datalist](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#datalist)
 * [switchbutton](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
@@ -28,6 +29,17 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 ## GUI helpers
 
 * [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear)  
+
+### Img
+```js
+<GUI.Img src={'my url img'} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `width` | string | 100% | The width for image |  
+| `height` | string | 100% | The height for image |  
+| `className` | string | null | Custom class |  
 
 ### Iframe
 ```js
