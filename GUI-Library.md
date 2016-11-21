@@ -12,7 +12,8 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 * [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
 * [switchbutton](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
-* [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
+* [datalist](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#datalist)
+* [switchbutton](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
 * [checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#checkbox)
 * [title](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#title)
 * [heading](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#heading)
@@ -47,6 +48,17 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `onChange` | function | null | On change callback function |  
+| `className` | string | null | Custom class |  
+
+### Datalist 
+```js
+<GUI.Datalist id={} options={}/>
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `id` | string | null | Id to use it in GUI.Input |  
+| `options` | array | null | An array include the values to display |  
 | `className` | string | null | Custom class |  
 
 
@@ -127,6 +139,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | `change` | boolean | false | Will trigger onChange once on first render if set to true |
 | `onEnter` | function | null | Callback function for enter keypress. Returns current value |  
 | `placeholder` | string | null | Input placeholder text | 
+| `list` | string | null | Input list for GUI.Datalist | 
 | `className` | string | null | Custom class | 
 | `disabled` | boolean | false | If input should be disabled |  
 | `autoFocus` | boolean | false | Boolean if input should get focus on render | 
