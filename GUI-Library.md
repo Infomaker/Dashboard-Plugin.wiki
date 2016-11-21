@@ -28,7 +28,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 * [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear)  
 
-### ٍIframe
+### Iframe
 ```js
 <GUI.Iframe src={'my url src'} />
 ```
@@ -39,7 +39,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | `height` | string | null | The height for iframe Default:'100%' |  
 | `className` | string | null | Custom class |  
 
-### ٍSwitchButton (wrapped)
+### SwitchButton (wrapped)
 ```js
 <GUI.SwitchButton onChange={checked => {}} />
 ```
