@@ -11,10 +11,11 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 ## GUI components  
 
 * [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
+* [dropmenu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#dropmenu-wrapped)
 * [img](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#img)
 * [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
 * [datalist](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#datalist)
-* [switchbutton](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
+* [switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
 * [checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#checkbox)
 * [title](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#title)
 * [heading](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#heading)
@@ -29,6 +30,53 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 ## GUI helpers
 
 * [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear)  
+
+### DropMenu (wrapped)
+```js
+<GUI.DropMenu items={[]} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `items` | array | null | Array of DropMenu items. |  
+
+#### DropMenu item structure
+```js
+{
+    iconClass: "icon class name",
+    content: "dropmenu item content",
+    onClick: () => {
+	//Do Something.		    	
+    }
+}
+```
+
+| Prop | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `iconClass` | string | null | icon class name for dropmenu item |  
+| `content` | string or element | null | Can be a string or a element. Pass an element to override the default class |   
+| `onClick` | function | null | On click callback function for click on the whole item, returns react wrapped event | 
+
+### Full dropmenu example
+```js
+const items = [
+    {
+      iconClass: 'rocket',
+      content: <MyCustomTitle text="title 1" />,
+      onClick: () => {
+        //Do Something 
+      }
+    },
+    {
+      iconClass: 'star',
+      content: 'My title',
+    }
+]
+
+<GUI.DropMenu items={items} />
+```
+
+We create a dropmenu with two items. First item defines a custom component for it's title and an on click callback for the whole item. The second item defines a normal text content.
 
 ### Img
 ```js
