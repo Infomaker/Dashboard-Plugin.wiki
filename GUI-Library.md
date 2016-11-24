@@ -32,7 +32,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear)  
 
 ### DropMenu (wrapped)
-```js
+```js           
 <GUI.DropMenu items={[]} />
 ```
 
@@ -118,9 +118,16 @@ We create a dropmenu with two items. First item defines a custom component for i
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `id` | string | null | Id to use it in GUI.Input |  
-| `options` | array | null | An array include the values to display |  
+| `options` | array | null | An array with option item objects to display|  
 | `className` | string | null | Custom class |  
 
+#### Datalist Options item structure
+```js
+cons option = [{
+    value: 'my option1',
+    id: '999-222-3344'
+}]
+```
 
 ### Button (wrapped)
 ```js
