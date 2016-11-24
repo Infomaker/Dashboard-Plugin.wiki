@@ -123,10 +123,10 @@ We create a dropmenu with two items. First item defines a custom component for i
 
 #### Datalist Options item structure
 ```js
-cons option = [{
+{
     value: 'my option1',
     id: '999-222-3344'
-}]
+}
 ```
 
 ### Button (wrapped)
