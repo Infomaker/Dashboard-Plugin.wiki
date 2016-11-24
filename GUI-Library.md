@@ -53,7 +53,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 | Prop | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `iconClass` | string | null | icon class name for dropmenu item |  
+| `iconClass` | string | null | Name of icon. Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/). |  
 | `content` | string or element | null | Can be a string or a element. Pass an element to override the default class |   
 | `onClick` | function | null | On click callback function for click on the whole item, returns react wrapped event | 
 
@@ -181,7 +181,7 @@ We create a dropmenu with two items. First item defines a custom component for i
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- | 
-| `iconClass` | function | null | Name of icon. Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/). |   
+| `iconClass` | string | null | Name of icon. Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/). |   
 | `onClick` | function | null | On click callback function, returns react wrapped event | 
 | `text` | string | null | Icon text, will render a span text for the icon if declared |  
 | `className` | string | null | Custom class |  
