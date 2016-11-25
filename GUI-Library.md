@@ -60,7 +60,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | --- | --- | --- | --- |    
 | `id` | string | null | Id for each image , Won't render with out an id |  
 | `url` | string | null | The image url to display inside the gallery |   
-| `onClick` | function | null | On click callback function for click on the image item, returns react wrapped event |   
+| `onClick` | function | null | On click callback function for click on the image item |   
 
 ### Full ImagesGallery example
 ```js
