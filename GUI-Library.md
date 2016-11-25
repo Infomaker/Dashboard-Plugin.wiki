@@ -49,7 +49,10 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 ```js
 {
     id: "999-222-444",
-    url: "http://www.example.com"
+    url: "http://www.example.com",
+    onClick: () => {
+        //Do something 
+    }
 }
 ```
 
@@ -57,6 +60,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | --- | --- | --- | --- |    
 | `id` | string | null | Id for each image , Won't render with out an id |  
 | `url` | string | null | The image url to display inside the gallery |   
+| `onClick` | function | null | On click callback function for click on the image item, returns react wrapped event |   
 
 ### Full ImagesGallery example
 ```js
@@ -64,10 +68,16 @@ const items = [
     {
       id: 'Dashboard.createUUID()',
       url: 'http://2017.animationdingle.com/wp-content/uploads/2016/08/hello_world.gif',
+      onClick: () => {
+        window.open('http://2017.animationdingle.com/wp-content/uploads/2016/08/hello_world.gif')
+      }
     },
     {
       id: '999-222-333',
       url: 'https://imgur.com/r/195/0pHuqUv',
+      onClick: () => {
+        window.open'https://imgur.com/r/195/0pHuqUv')
+      }
     }
 ]
 
