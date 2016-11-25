@@ -11,6 +11,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 ## GUI components  
 
 * [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
+* [images gallery](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#imagesgallery-wrapped)
 * [dropmenu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#dropmenu-wrapped)
 * [img](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#img)
 * [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
@@ -39,6 +40,49 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `items` | array | null | Array of DropMenu items. |  
+
+### ImagesGallery
+```js
+<GUI.ImagesGallery items={items} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `imagesUrls` | array | null | An array with images urls objects to display and an id for each image |  
+| `width` | string | 100% | The width for image |  
+| `height` | string | 100% | The height for image |  
+| `className` | string | null | Custom class |  
+
+#### ImagesGallery item structure
+```js
+{
+    id: "999-222-444",
+    url: "http://www.example.com"
+}
+```
+
+| Prop | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `id` | string | null | Id for each image , Won't render with out an id |  
+| `url` | string | null | The image url to display inside the gallery |   
+
+### Full ImagesGallery example
+```js
+const items = [
+    {
+      id: 'Dashboard.createUUID()',
+      url: 'http://2017.animationdingle.com/wp-content/uploads/2016/08/hello_world.gif',
+    },
+    {
+      id: '999-222-333',
+      url: 'https://imgur.com/r/195/0pHuqUv',
+    }
+]
+
+<GUI.ImagesGallery items={items} />
+```
+
+We create an images gallery with two items. First item display a Hello World pic, And the secound display an angry cat pic .
 
 #### DropMenu item structure
 ```js
@@ -117,7 +161,7 @@ We create a dropmenu with two items. First item defines a custom component for i
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `id` | string | null | Id to use it in GUI.Input |  
+| `id` | string | null | Id to use it in GUI.Input won't render with out an id |  
 | `options` | array | null | An array with option item objects to display|  
 | `className` | string | null | Custom class |  
 
