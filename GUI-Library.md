@@ -31,17 +31,9 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 ## GUI helpers
 
 * [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear)  
+ 
 
-### DropMenu (wrapped)
-```js           
-<GUI.DropMenu items={[]} />
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `items` | array | null | Array of DropMenu items. |  
-
-### ImagesGallery
+### ImagesGallery (wrapped)
 ```js
 <GUI.ImagesGallery items={items} />
 ```
@@ -83,6 +75,16 @@ const items = [
 ```
 
 We create an images gallery with two items. First item display a Hello World pic, And the secound display an angry cat pic .
+
+### DropMenu (wrapped)
+```js           
+<GUI.DropMenu items={[]} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `items` | array | null | Array of DropMenu items. |  
+
 
 #### DropMenu item structure
 ```js
