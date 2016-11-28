@@ -11,7 +11,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 ## GUI components  
 
 * [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
-* [images gallery](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#imagesgallery-wrapped)
+* [gallery](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#gallery-wrapped)
 * [dropmenu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#dropmenu-wrapped)
 * [img](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#img)
 * [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
@@ -33,58 +33,63 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear)  
  
 
-### ImagesGallery (wrapped)
+### Gallery (wrapped)
 ```js
-<GUI.ImagesGallery items={items} />
+<GUI.Gallery items={items} />
 ```
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `items` | array | null | An array with images urls objects to display and an id for each image |  
+| `items` | array | null | An array with images or videos urls objects to display |  
 | `width` | string | 100% | The width for image |  
-| `height` | string | 250px | The height for image |  
 | `className` | string | null | Custom class |  
 
-#### ImagesGallery item structure
+#### Gallery item structure
 ```js
 {
-    id: "999-222-444",
-    url: "http://www.example.com",
-    onClick: () => {
-        //Do something 
-    }
-}
+	original: 'http://lorempixel.com/1000/600/nature/1/',
+	thumbnail: 'http://lorempixel.com/250/150/nature/1/',
+	description: 'Optional description...'
+},
 ```
 
 | Prop | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `id` | string | null | Id for each image , Won't render with out an id |  
-| `url` | string | null | The image url to display inside the gallery |   
-| `onClick` | function | null | On click callback function for click on the image item |   
+| `original` | string | null | The url for the original image to display it in the gallery |  
+| `thumbnail` | string | null | The url for the thumbnail image to display it in the gallery bar |   
+| `description` | string | null | An optional description to display it beside the image |   
+| `video` | boolean | false | If the url was a video should be " true " |   
+| `embedUrl` | string | null | The url for the video to display it in the gallery |   
 
-### Full ImagesGallery example
+### Full Gallery example
 ```js
 const items = [
     {
-      id: 'Dashboard.createUUID()',
-      url: 'http://2017.animationdingle.com/wp-content/uploads/2016/08/hello_world.gif',
-      onClick: () => {
-        window.open('http://2017.animationdingle.com/wp-content/uploads/2016/08/hello_world.gif')
-      }
-    },
-    {
-      id: '999-222-333',
-      url: 'https://imgur.com/r/195/0pHuqUv',
-      onClick: () => {
-        window.open'https://imgur.com/r/195/0pHuqUv')
-      }
-    }
+		original: 'http://lorempixel.com/1000/600/nature/1/',
+		thumbnail: 'http://lorempixel.com/250/150/nature/1/',
+		description: 'IMAGE NUMBER 1',
+	},
+	{
+		original: 'http://lorempixel.com/1000/600/nature/2/',
+		thumbnail: 'http://lorempixel.com/250/150/nature/2/',
+		description: 'IMAGE NUMBER 2',
+	},
+	{
+		embedUrl: 'https://www.youtube.com/embed/iNJdPyoqt8U?autoplay=0&showinfo=0',
+		description: 'VIDEO NUMBER 1',
+		video: true
+	},
+	{
+		embedUrl: 'https://www.youtube.com/embed/4pSzhZ76GdM?autoplay=0&showinfo=0',
+		description: 'VIDEO NUMBER 2',
+		video: true
+	}
 ]
 
-<GUI.ImagesGallery items={items} />
+<GUI.Gallery items={items} />
 ```
 
-We create an images gallery with two items. First item display a Hello World pic, And the secound display an angry cat pic .
+We create a gallery with two pictures and two videos. First two items display a nature pic, And the secound two item a nature videos from youtube.
 
 ### DropMenu (wrapped)
 ```js           
