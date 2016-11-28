@@ -41,7 +41,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `items` | array | null | An array with images or videos urls objects to display |  
-| `width` | string | 100% | The width for image |  
+| `width` | string | 100% | The width for the gallery |  
 | `className` | string | null | Custom class |  
 
 #### Gallery item structure
