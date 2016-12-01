@@ -157,6 +157,7 @@ We create a dropmenu with two items. First item defines a custom component for i
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
+| `frameBorder` | integer | 0 | The border for the frame |  
 | `width` | string | 100% | The width for iframe |  
 | `height` | string | 100% | The height for iframe |  
 | `className` | string | null | Custom class |  
@@ -198,7 +199,6 @@ We create a dropmenu with two items. First item defines a custom component for i
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `onClick` | function | null | On click callback function |  
-| `click` |function|null | ~~On click callback function~~ Decprecated, will be removed  Use OnClick instead |   
 | `text` | string | null | Icon text, will render a span text for the icon if declared |  
 | `className` | string | null | Custom class |  
 | `disabled` | boolean | false | If button should be disabled |  
