@@ -49,15 +49,17 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 {
 	original: 'http://lorempixel.com/1000/600/nature/1/',
 	thumbnail: 'http://lorempixel.com/250/150/nature/1/',
-	description: 'Optional description...'
+	description: 'Optional description...',
+	sizes: { width: '200px', height: '150px'}
 },
 ```
 
 | Prop | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `original` | string | null | The url for the original image to display it in the gallery |  
-| `thumbnail` | string | null | The url for the thumbnail image to display it in the gallery bar |   
+| `thumbnail` | string | null | The url for the thumbnail image to display it in the gallery bar , support youtube thumbnail images |   
 | `description` | string | null | An optional description to display it beside the image |   
+| `sizes` | object | null | An optional size to display the image with specific size|   
 | `video` | boolean | false | If the url was a video should be " true " |   
 | `embedUrl` | string | null | The url for the video to display it in the gallery |   
 
@@ -67,6 +69,7 @@ const items = [
     {
 		original: 'http://lorempixel.com/1000/600/nature/1/',
 		thumbnail: 'http://lorempixel.com/250/150/nature/1/',
+		sizes: { width: '150px', height: '200px'},
 		description: 'IMAGE NUMBER 1',
 	},
 	{
