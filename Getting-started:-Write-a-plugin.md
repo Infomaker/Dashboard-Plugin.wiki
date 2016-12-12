@@ -24,7 +24,7 @@ The information about the plugin is in the `manifest.json` file in the root of t
     "name": "Joacim Ståhl",
     "email": "joacim.stahl@infomaker.se",
     "organization": "Infomaker Scandinavia AB",
-    "website": "infomaker.se"
+    "website": "www.infomaker.se"
   },
   "version": "1.0"
 }
