@@ -329,10 +329,6 @@ We got an plugin talking to an API, list the items and a details view with only 
 
 	Dashboard.register({
 		bundle: "@plugin_bundle",
-		name: "@plugin_name",
-		author: "@plugin_author",
-		graphic_url: "@graphic_url",
-		version: "@plugin_version",
 
 		application: Application,
 		widget: Widget,
