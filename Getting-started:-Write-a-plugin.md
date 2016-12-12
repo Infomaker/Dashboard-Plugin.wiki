@@ -73,7 +73,13 @@ The Storage module is available on `this.store`, it a key/value storage so we wi
 
 For now we will fetch new data in the time interval the user sets, in a production plugin you should be more careful when and how often requesting an API. We can use the `setInterval` method, Dashboard makes sure that it gets cleaned up if the agent is inactivated or uninstalled.
 
-Back to the constructor, the refreshRate is now available on the config object if the user has set one, else it will be undefined so a good practice is always using default values, in this case a 5 minute (300000 ms) interval will be good, `setInterval(() => { this.update() }, config.refreshRate*1000 || 300000)`. The data should also be fetched when the agent is installed or a new dashboard instance is loaded so the constructor will also fire a `this.update()` instantly.
+Back to the constructor, the refreshRate is now available on the config object if the user has set one, else it will be undefined so a good practice is always using default values, in this case a 5 minute (300000 ms) interval will be good
+
+```js
+setInterval(() => { this.update() }, config.refreshRate * 1000 || 300000)
+```
+
+The data should also be fetched when the agent is installed or a new dashboard instance is loaded so the constructor will also fire a `this.update()` instantly.
 
 When the application and widget is loaded in the dashboard they could either read directly from store to retrieve the data or use the Dispatch module, in this case we will use the Dispatch so only the agent reads from the store.  The dispatch will listen to the key krisinformation:getdata and then retrieve the data from the store and dispatch it.
 ```js
