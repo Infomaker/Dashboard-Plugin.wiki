@@ -29,14 +29,24 @@ The manifest is a important file. It should contain at least the following prope
 {
   "bundle": "se.infomaker.DashboardPlugin",
   "name": "Dashboard Plugin",
-  "author": "Infomaker Scandinavia AB",
-  "version": "1.0.0"
+  "description": "Dashboard Plugin Description",
+  "author": {
+    "name": "Infomaker Scandinavia AB",
+    "organization": "Infomaker AB",
+    "email": "event@infomaker.se",
+    "website": "www.infomaker.se"
+  },
+  "version": "1.1.1"
 }
 ```
 
 * **bundle** - a unique plugin id, create it by use reverse domain style and add your plugin name.
 * **name** - your plugin name, must be unique for your organisation. This is what will be displayed in the Dashboard.
 * **author** - plugin author
+    * **name** - developer name
+    * **organization** - developer organization name
+    * **email** - developer email
+    * **website** - developer organization website
 * **version** - plugin version
 
 #### Optional manifest properties
