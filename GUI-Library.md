@@ -258,6 +258,8 @@ We create a dropmenu with two items. First item defines a custom component for i
 | `className` | string | null | Custom class |  
 | `disabled` | boolean | false | If icon should be disabled |  
 | `size` | string | "normal" | Size of button, can be small", "normal", "large" | 
+| `color` | string | "white" | Color of icon and text, can be "black", "#333" | 
+
 
 ### Input
 ```js
