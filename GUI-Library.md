@@ -18,6 +18,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [datalist](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#datalist)
 * [switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
 * [checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#checkbox)
+* [config input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configinput-wrapped)
 * [title](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#title)
 * [heading](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#heading)
 * [icon](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#icon)
@@ -31,7 +32,29 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 ## GUI helpers
 
 * [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear)  
+
+
+### ConfigInput (wrapped)
+```js
+<GUI.ConfigInput ref="connfigRef" name="config text" />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `ref` | string | null | Reference to config Key |  
+| `name` | string | null | Config name text |  
  
+ ### Full ConfigInput example
+```js
+constructor(props) {
+	super(props)
+	this.state = {
+		myConfig: props.config.myConfig
+	}
+}
+
+<GUI.ConfigInput ref="myConfig" name="My Config" />
+```
 
 ### Gallery (wrapped)
 ```js
