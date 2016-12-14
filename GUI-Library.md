@@ -340,20 +340,38 @@ We create a dropmenu with two items. First item defines a custom component for i
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `items` | string | null | Id to use it in GUI.Input won't render with out an id |  
+| `items` | array | null | List items to render inside menu |  
 | `iconClass` | string | null | Custom icon class | 
 | `showText` | boolean | false | Show or hide text prop |  
-| `link` | string | null | Link text |  
+| `link` | string | null | Link url text |  
 | `className` | string | null | Custom class |  
 
 #### Menu item structure
 ```js
 {
-    value: 'my option1',
-    id: '999-222-3344'
+    iconClass: 'rocket',
+    text: 'My title text',
+    showText: true
 }
 ```
+### Full menu example
+```js
+const items = [
+    {
+        iconClass: 'rocket',
+        text: 'My title text',
+        link: 'www.google.com',
+        showText: true
+    },
+    {
+        iconClass: 'star',
+        text: 'Title 2',
+        showText: false,
+    }
+]
 
+<GUI.Menu items={items} />
+```
 ### Button (wrapped)
 ```js
 <GUI.Button text="My button" onClick={() => {}} />
