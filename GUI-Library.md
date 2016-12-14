@@ -333,6 +333,27 @@ We create a dropmenu with two items. First item defines a custom component for i
 }
 ```
 
+### Menu 
+```js
+<GUI.Menu items={myItems} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `items` | string | null | Id to use it in GUI.Input won't render with out an id |  
+| `iconClass` | string | null | Custom icon class | 
+| `showText` | boolean | false | Show or hide text prop |  
+| `link` | string | null | Link text |  
+| `className` | string | null | Custom class |  
+
+#### Menu item structure
+```js
+{
+    value: 'my option1',
+    id: '999-222-3344'
+}
+```
+
 ### Button (wrapped)
 ```js
 <GUI.Button text="My button" onClick={() => {}} />
@@ -349,6 +370,18 @@ We create a dropmenu with two items. First item defines a custom component for i
 | `reset` | boolean | false | Will render a reset button if set to true or just declared on the button tag  |    
 
 *If none of submit or reset is declared button will render as a normal button. If both submit and reset is declared button will be rendered as a submit button.*  
+
+### Label
+```js
+<GUI.Label className="custom class" htmlFor={htmlForValue} text={myText} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `text` | string | null | Label text | 
+| `htmlFor` | string | null | HtmlFor value |   
+| `className` | string | null | Custom class | 
+
 
 ### Checkbox
 ```js
