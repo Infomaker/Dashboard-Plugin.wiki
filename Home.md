@@ -15,6 +15,7 @@
 * [Modal](https://github.com/Infomaker/Dashboard-Plugin/wiki/Modal)
 * [GUI Library](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library)
 * [Event dispatcher](https://github.com/Infomaker/Dashboard-Plugin/wiki/Event-dispatcher)
+* [Placeholder tags](https://github.com/Infomaker/Dashboard-Plugin/wiki/Placeholder-tags)
 
 ### Misc
 * [Browser support](https://github.com/Infomaker/Dashboard-Plugin/wiki/Browser-support)
