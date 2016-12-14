@@ -34,12 +34,12 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 ## GUI helpers
 
-* [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear)  
+* [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear) 
 
 
-### Confirm (wrapped)
+### Form (wrapped)
 ```js
-<GUI.Confirm  />
+<GUI.Form  />
 ```
 
 | Attr | Type | Default | Description |      
@@ -48,8 +48,8 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | `onCancel` | function | null | OnCancel callback function on cancel |  
 | `buttonTexts` | array | [0] = 'cancel' , [1] = 'ok' | Button text in confirm massege |  
  
-```js
- ### Full Confirm example
+ ### Full Form example
+ ```js
 constructor(props) {
 	super(props)
 	this.state = {
@@ -57,7 +57,23 @@ constructor(props) {
 	}
 }
 
-<GUI.Confirm  />
+<GUI.Form  />
+```
+
+### Confirm (wrapped)
+```js
+<GUI.Confirm  onConfirm={confirmFunction()} onCancel={cancelFunction()}/>
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `onConfirm` | function | null | OnConfirm callback function on confirm |  
+| `onCancel` | function | null | OnCancel callback function on cancel |  
+| `buttonTexts` | array | [0] = 'cancel' , [1] = 'ok' | Button text in confirm massege |  
+ 
+ ### Full Confirm example
+```js
+<GUI.Confirm buttonTexts={['Accept', 'Cancel']} onConfirm={confirmFunction()} onCancel={cancelFunction()} />
 ```
 
 ### ConfigTextarea (wrapped)
@@ -71,8 +87,8 @@ constructor(props) {
 | `name` | string | null | Config name text |  
 | `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
  
-```js
  ### Full ConfigTextarea example
+```js
 constructor(props) {
 	super(props)
 	this.state = {
@@ -94,8 +110,8 @@ constructor(props) {
 | `name` | string | null | Config name text |  
 | `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
  
-```js
  ### Full ConfigPassword example
+```js
 constructor(props) {
 	super(props)
 	this.state = {
