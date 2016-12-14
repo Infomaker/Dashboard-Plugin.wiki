@@ -55,7 +55,7 @@ constructor(props) {
 	}
 }
 
-<GUI.ConfigTextarea ref="myTextareaConfig" name="My Textarea Config" />
+<GUI.ConfigTextarea ref="myTextareaConfig" name="My Textarea Config" validation={['required']} />
 ```
 
 ### ConfigPassword (wrapped)
@@ -78,7 +78,7 @@ constructor(props) {
 	}
 }
 
-<GUI.ConfigPassword ref="myPasswordConfig" name="My Password Config" />
+<GUI.ConfigPassword ref="myPasswordConfig" name="My Password Config" validation={['required']} />
 ```
 
 
@@ -102,7 +102,7 @@ constructor(props) {
 	}
 }
 
-<GUI.ConfigInput ref="myConfig" name="My Config" />
+<GUI.ConfigInput ref="myConfig" name="My Config" validation={['required']} />
 ```
 
 ### Gallery (wrapped)
