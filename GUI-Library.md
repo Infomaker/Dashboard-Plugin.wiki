@@ -18,6 +18,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [datalist](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#datalist)
 * [switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
 * [checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#checkbox)
+* [Confirm](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#confirm-wrapped)
 * [config input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configinput-wrapped)
 * [config password](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configpassword-wrapped)
 * [config textarea](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configtextarea-wrapped)
@@ -34,6 +35,30 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 ## GUI helpers
 
 * [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear)  
+
+
+### Confirm (wrapped)
+```js
+<GUI.Confirm  />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `onConfirm` | function | null | OnConfirm callback function on confirm |  
+| `onCancel` | function | null | OnCancel callback function on cancel |  
+| `buttonTexts` | array | [0] = 'cancel' , [1] = 'ok' | Button text in confirm massege |  
+ 
+```js
+ ### Full Confirm example
+constructor(props) {
+	super(props)
+	this.state = {
+		myConfig: props.config.myTextareaConfig
+	}
+}
+
+<GUI.Confirm  />
+```
 
 ### ConfigTextarea (wrapped)
 ```js
