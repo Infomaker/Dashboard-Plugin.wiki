@@ -10,16 +10,18 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 ## GUI components  
 
-* [Confirm](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#confirm-wrapped)
 * [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
 * [checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#checkbox)
+* [config checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configcheckbox-wrapped)
 * [config input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configinput-wrapped)
 * [config password](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configpassword-wrapped)
 * [config textarea](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configtextarea-wrapped)
+* [confirm](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#confirm-wrapped)
 * [datalist](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#datalist)
 * [dropmenu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#dropmenu-wrapped)
 * [form](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#form-wrapped)
 * [gallery](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#gallery-wrapped)
+* [header](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#header)
 * [heading](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#heading)
 * [icon](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#icon)
 * [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
@@ -38,47 +40,35 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 * [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear) 
 
-### HTML 
+
+### Button (wrapped)
 ```js
-<GUI.HTML  htmlValue={__html} />
+<GUI.Button text="My button" onClick={() => {}} />
 ```
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `htmlValue` | string | null | Dangerously Set InnerHTML value |  
+| `onClick` | function | null | On click callback function |  
+| `text` | string | null | Icon text, will render a span text for the icon if declared |  
 | `className` | string | null | Custom class |  
+| `disabled` | boolean | false | If button should be disabled |  
+| `size` | string | "normal" | Size of button, can be "small", "normal", "large" |  
+| `submit` | boolean | false |  Will render a submit button if set to true or just declared on the button tag |  
+| `reset` | boolean | false | Will render a reset button if set to true or just declared on the button tag  |    
 
+*If none of submit or reset is declared button will render as a normal button. If both submit and reset is declared button will be rendered as a submit button.*  
 
-### Form (wrapped)
+### Checkbox
 ```js
-<GUI.Form  belongsTo=''form 1' text={myText} placeholder='type here' />
+<GUI.Checkbox className="custom class" onChange={checked => {}} />
 ```
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `belongsTo` | string | null | Belongs To htmlFor value |  
-| `text` | string | null | Text in label |  
-| `placeholder` | string | null | Input placeholder text |  
-| `onClick` | function | null | OnClick callback function  |  
- 
- 
-### Confirm (wrapped)
-```js
-<GUI.Confirm  onConfirm={confirmFunction()} onCancel={cancelFunction()}/>
-```
+| `onChange` | function | null | On change callback function. Returns checked boolean | 
+| `className` | string | null | Custom class | 
+| `label` | string | null | Will render a label component |   
 
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `message` | string | null | Confirm Message  |  
-| `width` | string | 500 | Confirm width  |  
-| `onConfirm` | function | null | OnConfirm callback function on confirm |  
-| `onCancel` | function | null | OnCancel callback function on cancel |  
-| `buttonTexts` | array | [0] = 'cancel' , [1] = 'ok' | Button text in confirm message |  
- 
- ### Full Confirm example
-```js
-<GUI.Confirm buttonTexts={['Accept', 'Cancel']} onConfirm={confirmFunction()} onCancel={cancelFunction()} />
-```
 
 ### ConfigCheckbox (wrapped)
 ```js
@@ -100,6 +90,52 @@ constructor(props) {
 }
 
 <GUI.ConfigCheckbox ref="myCheckboxConfig" name="My Checkbox Config" />
+```
+
+### ConfigInput (wrapped)
+```js
+<GUI.ConfigInput ref="configRef" name="config text" /> 
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `ref` | string | null | Reference to config Key |  
+| `name` | string | null | Config name text |  
+| `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
+ 
+ ### Full ConfigInput example
+```js
+constructor(props) {
+	super(props)
+	this.state = {
+		myConfig: props.config.myConfig
+	}
+}
+
+<GUI.ConfigInput ref="myConfig" name="My Config" validation={['required']} />
+```
+
+### ConfigPassword (wrapped)
+```js
+<GUI.ConfigPassword ref="configRef" name="config text" />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `ref` | string | null | Reference to config password Key |  
+| `name` | string | null | Config name text |  
+| `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
+ 
+ ### Full ConfigPassword example
+```js
+constructor(props) {
+	super(props)
+	this.state = {
+		myConfig: props.config.myPasswordConfig
+	}
+}
+
+<GUI.ConfigPassword ref="myPasswordConfig" name="My Password Config" validation={['required']} />
 ```
 
 ### ConfigTextarea (wrapped)
@@ -126,53 +162,104 @@ constructor(props) {
 <GUI.ConfigTextarea ref="myTextareaConfig" name="My Textarea Config" validation={['required']} />
 ```
 
-### ConfigPassword (wrapped)
+### Confirm (wrapped)
 ```js
-<GUI.ConfigPassword ref="configRef" name="config text" />
+<GUI.Confirm  onConfirm={confirmFunction()} onCancel={cancelFunction()}/>
 ```
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `ref` | string | null | Reference to config password Key |  
-| `name` | string | null | Config name text |  
-| `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
+| `message` | string | null | Confirm Message  |  
+| `width` | string | 500 | Confirm width  |  
+| `onConfirm` | function | null | OnConfirm callback function on confirm |  
+| `onCancel` | function | null | OnCancel callback function on cancel |  
+| `buttonTexts` | array | [0] = 'cancel' , [1] = 'ok' | Button text in confirm message |  
  
- ### Full ConfigPassword example
+ ### Full Confirm example
 ```js
-constructor(props) {
-	super(props)
-	this.state = {
-		myConfig: props.config.myPasswordConfig
-	}
-}
-
-<GUI.ConfigPassword ref="myPasswordConfig" name="My Password Config" validation={['required']} />
+<GUI.Confirm buttonTexts={['Accept', 'Cancel']} onConfirm={confirmFunction()} onCancel={cancelFunction()} />
 ```
 
-
-### ConfigInput (wrapped)
+### Datalist 
 ```js
-<GUI.ConfigInput ref="configRef" name="config text" /> 
+<GUI.Datalist id={} options={}/>
 ```
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `ref` | string | null | Reference to config Key |  
-| `name` | string | null | Config name text |  
-| `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
- 
- ### Full ConfigInput example
-```js
-constructor(props) {
-	super(props)
-	this.state = {
-		myConfig: props.config.myConfig
-	}
-}
+| `id` | string | null | Id to use it in GUI.Input won't render with out an id |  
+| `options` | array | null | An array with option item objects to display|  
+| `className` | string | null | Custom class |  
 
-<GUI.ConfigInput ref="myConfig" name="My Config" validation={['required']} />
+#### Datalist Options item structure
+```js
+{
+    value: 'my option1',
+    id: '999-222-3344'
+}
 ```
 
+### DropMenu (wrapped)
+```js           
+<GUI.DropMenu items={[]} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `items` | array | null | Array of DropMenu items. |  
+
+
+#### DropMenu item structure
+```js
+{
+    iconClass: "icon class name",
+    content: "dropmenu item content",
+    onClick: () => {
+	//Do Something.		    	
+    }
+}
+```
+
+| Prop | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `iconClass` | string | null | Name of icon. Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/). |  
+| `content` | string or element | null | Can be a string or a element. Pass an element to override the default class |   
+| `onClick` | function | null | On click callback function for click on the whole item, returns react wrapped event | 
+
+### Full dropmenu example
+```js
+const items = [
+    {
+      iconClass: 'rocket',
+      content: <MyCustomTitle text="title 1" />,
+      onClick: () => {
+        //Do Something 
+      }
+    },
+    {
+      iconClass: 'star',
+      content: 'My title',
+    }
+]
+
+<GUI.DropMenu items={items} />
+```
+
+We create a dropmenu with two items. First item defines a custom component for it's title and an on click callback for the whole item. The second item defines a normal text content.
+
+### Form (wrapped)
+```js
+<GUI.Form  belongsTo=''form 1' text={myText} placeholder='type here' />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `belongsTo` | string | null | Belongs To htmlFor value |  
+| `text` | string | null | Text in label |  
+| `placeholder` | string | null | Input placeholder text |  
+| `onClick` | function | null | OnClick callback function  |  
+ 
+ 
 ### Gallery (wrapped)
 ```js
 <GUI.Gallery items={items} />
@@ -234,196 +321,6 @@ const items = [
 
 We create a gallery with two pictures and two videos. First two items display a nature pic, And the secound two item a nature videos from youtube.
 
-### DropMenu (wrapped)
-```js           
-<GUI.DropMenu items={[]} />
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `items` | array | null | Array of DropMenu items. |  
-
-
-#### DropMenu item structure
-```js
-{
-    iconClass: "icon class name",
-    content: "dropmenu item content",
-    onClick: () => {
-	//Do Something.		    	
-    }
-}
-```
-
-| Prop | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `iconClass` | string | null | Name of icon. Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/). |  
-| `content` | string or element | null | Can be a string or a element. Pass an element to override the default class |   
-| `onClick` | function | null | On click callback function for click on the whole item, returns react wrapped event | 
-
-### Full dropmenu example
-```js
-const items = [
-    {
-      iconClass: 'rocket',
-      content: <MyCustomTitle text="title 1" />,
-      onClick: () => {
-        //Do Something 
-      }
-    },
-    {
-      iconClass: 'star',
-      content: 'My title',
-    }
-]
-
-<GUI.DropMenu items={items} />
-```
-
-We create a dropmenu with two items. First item defines a custom component for it's title and an on click callback for the whole item. The second item defines a normal text content.
-
-### Img
-```js
-<GUI.Img src={'my url img'} />
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `width` | string | 100% | The width for image |  
-| `height` | string | 100% | The height for image |  
-| `className` | string | null | Custom class |  
-
-### Iframe
-```js
-<GUI.Iframe src={'my url src'} />
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `frameBorder` | integer | 0 | The border for the frame |  
-| `width` | string | 100% | The width for iframe |  
-| `height` | string | 100% | The height for iframe |  
-| `className` | string | null | Custom class |  
-
-### SwitchButton (wrapped)
-```js
-<GUI.SwitchButton onChange={checked => {}} />
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `onChange` | function | null | On change callback function |  
-| `className` | string | null | Custom class |  
-
-### Datalist 
-```js
-<GUI.Datalist id={} options={}/>
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `id` | string | null | Id to use it in GUI.Input won't render with out an id |  
-| `options` | array | null | An array with option item objects to display|  
-| `className` | string | null | Custom class |  
-
-#### Datalist Options item structure
-```js
-{
-    value: 'my option1',
-    id: '999-222-3344'
-}
-```
-
-### Menu (wrapped)
-```js
-<GUI.Menu items={myItems} />
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `items` | array | null | List items to render inside menu |  
-| `iconClass` | string | null | Custom icon class | 
-| `showText` | boolean | false | Show or hide text prop |  
-| `link` | string | null | Link url text |  
-| `className` | string | null | Custom class |  
-
-#### Menu item structure
-```js
-{
-    iconClass: 'rocket',
-    text: 'My title text',
-    showText: true
-}
-```
-### Full menu example
-```js
-const items = [
-    {
-        iconClass: 'rocket',
-        text: 'My title text',
-        link: 'www.google.com',
-        showText: true
-    },
-    {
-        iconClass: 'star',
-        text: 'Title 2',
-        showText: false,
-    }
-]
-
-<GUI.Menu items={items} />
-```
-### Button (wrapped)
-```js
-<GUI.Button text="My button" onClick={() => {}} />
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `onClick` | function | null | On click callback function |  
-| `text` | string | null | Icon text, will render a span text for the icon if declared |  
-| `className` | string | null | Custom class |  
-| `disabled` | boolean | false | If button should be disabled |  
-| `size` | string | "normal" | Size of button, can be "small", "normal", "large" |  
-| `submit` | boolean | false |  Will render a submit button if set to true or just declared on the button tag |  
-| `reset` | boolean | false | Will render a reset button if set to true or just declared on the button tag  |    
-
-*If none of submit or reset is declared button will render as a normal button. If both submit and reset is declared button will be rendered as a submit button.*  
-
-### Label
-```js
-<GUI.Label className="custom class" htmlFor={htmlForValue} text={myText} />
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `text` | string | null | Label text | 
-| `htmlFor` | string | null | HtmlFor value |   
-| `className` | string | null | Custom class | 
-
-
-### Checkbox
-```js
-<GUI.Checkbox className="custom class" onChange={checked => {}} />
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `onChange` | function | null | On change callback function. Returns checked boolean | 
-| `className` | string | null | Custom class | 
-| `label` | string | null | Will render a label component |   
-
-### Title
-```js
-<GUI.Title text="My h1 title" />
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `text` | string | null | Title text | 
-| `className` | string | null | Custom class | 
-| `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
-
 ### Header
 ```js
 <GUI.Header text="My header title" />
@@ -449,6 +346,16 @@ const items = [
 | `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
 | `onClick` | function | null | OnClick callback function | 
 
+### HTML 
+```js
+<GUI.HTML  htmlValue={__html} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `htmlValue` | string | null | Dangerously Set InnerHTML value |  
+| `className` | string | null | Custom class |  
+
 ### Icon
 ```js
 <GUI.Icon iconClass="star" onClick={e => {}} text="My icon text" />
@@ -464,6 +371,28 @@ const items = [
 | `size` | string | "normal" | Size of button, can be small", "normal", "large" | 
 | `color` | string | "white" | Color of icon and text, can be "black", "#333" | 
 
+### Iframe
+```js
+<GUI.Iframe src={'my url src'} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `frameBorder` | integer | 0 | The border for the frame |  
+| `width` | string | 100% | The width for iframe |  
+| `height` | string | 100% | The height for iframe |  
+| `className` | string | null | Custom class |  
+
+### Img
+```js
+<GUI.Img src={'my url img'} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `width` | string | 100% | The width for image |  
+| `height` | string | 100% | The height for image |  
+| `className` | string | null | Custom class |  
 
 ### Input
 ```js
@@ -481,49 +410,16 @@ const items = [
 | `disabled` | boolean | false | If input should be disabled |  
 | `autoFocus` | boolean | false | Boolean if input should get focus on render | 
 
-### Paragraph
+### Label
 ```js
-<GUI.Paragraph text="My paragraph text" />
+<GUI.Label className="custom class" htmlFor={htmlForValue} text={myText} />
 ```
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `text` | string | null | Paragraph text, Will try to use children content if text attribute is omitted. Children content should only contain text and no html | 
+| `text` | string | null | Label text | 
+| `htmlFor` | string | null | HtmlFor value |   
 | `className` | string | null | Custom class | 
-| `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
-
-### Paragraph example with children content instead of text attribute
-```js
-<GUI.Paragraph>
-   My paragraph <strong>text</strong>
-<GUI.Paragraph>
-```
-
-### WidgetButton (wrapped)
-```js
-<GUI.WidgetButton text="My button" onClick={() => {}} />
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `onClick` | function | null | On click callback function |   
-| `text` | string | null | Icon text, will render a span text for the icon if declared |  
-| `className` | string | null | Custom class |  
-| `disabled` | boolean | false | If button should be disabled | 
-
-### Wrapper
-```js
-<GUI.Wrapper>
-    // content
-</GUI.Wrapper>
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `onClick` | function | null | On click callback function |
-| `style` | object | null | Style that will be applied to the wrapper.
-
-Use Wrapper to wrap your content when your return multiple children in a render return statement. It is also possible to pass a style object to style the wrapper with, and by this way affect the children.
 
 ### List
 ```js
@@ -573,6 +469,63 @@ const items = [{
 
 We create a list with two items. First item defines a custom component for it's title and an on click callback for the whole item. The second item defines a custom content component with it's own on click callback. Second item misses an id, so we create a new uuid and assign that as an id.
 
+### Menu (wrapped)
+```js
+<GUI.Menu items={myItems} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `items` | array | null | List items to render inside menu |  
+| `iconClass` | string | null | Custom icon class | 
+| `showText` | boolean | false | Show or hide text prop |  
+| `link` | string | null | Link url text |  
+| `className` | string | null | Custom class |  
+
+#### Menu item structure
+```js
+{
+    iconClass: 'rocket',
+    text: 'My title text',
+    showText: true
+}
+```
+### Full menu example
+```js
+const items = [
+    {
+        iconClass: 'rocket',
+        text: 'My title text',
+        link: 'www.google.com',
+        showText: true
+    },
+    {
+        iconClass: 'star',
+        text: 'Title 2',
+        showText: false,
+    }
+]
+
+<GUI.Menu items={items} />
+```
+
+### Paragraph
+```js
+<GUI.Paragraph text="My paragraph text" />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `text` | string | null | Paragraph text, Will try to use children content if text attribute is omitted. Children content should only contain text and no html | 
+| `className` | string | null | Custom class | 
+| `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
+
+### Paragraph example with children content instead of text attribute
+```js
+<GUI.Paragraph>
+   My paragraph <strong>text</strong>
+<GUI.Paragraph>
+```
 ### Section
 ```js
 <GUI.Section title="my-section" buttons={[]} />
@@ -594,6 +547,53 @@ We create a list with two items. First item defines a custom component for it's 
 </GUI.Section>
 ```
 
+### SwitchButton (wrapped)
+```js
+<GUI.SwitchButton onChange={checked => {}} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `onChange` | function | null | On change callback function |  
+| `className` | string | null | Custom class |  
+
+### Title
+```js
+<GUI.Title text="My h1 title" />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `text` | string | null | Title text | 
+| `className` | string | null | Custom class | 
+| `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
+
+### WidgetButton (wrapped)
+```js
+<GUI.WidgetButton text="My button" onClick={() => {}} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `onClick` | function | null | On click callback function |   
+| `text` | string | null | Icon text, will render a span text for the icon if declared |  
+| `className` | string | null | Custom class |  
+| `disabled` | boolean | false | If button should be disabled | 
+
+### Wrapper
+```js
+<GUI.Wrapper>
+    // content
+</GUI.Wrapper>
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `onClick` | function | null | On click callback function |
+| `style` | object | null | Style that will be applied to the wrapper.
+
+Use Wrapper to wrap your content when your return multiple children in a render return statement. It is also possible to pass a style object to style the wrapper with, and by this way affect the children.
+
 ## GUI Helpers
 
 ### Clear
@@ -604,3 +604,4 @@ Ye' old reliable clearfix
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `space` | integer | 0 | Optional you can add a space value that will be used as a margin bottom on the clearfix |  
+
