@@ -58,9 +58,11 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
+| `message` | string | null | Confirm Message  |  
+| `width` | string | 500 | Confirm width  |  
 | `onConfirm` | function | null | OnConfirm callback function on confirm |  
 | `onCancel` | function | null | OnCancel callback function on cancel |  
-| `buttonTexts` | array | [0] = 'cancel' , [1] = 'ok' | Button text in confirm massege |  
+| `buttonTexts` | array | [0] = 'cancel' , [1] = 'ok' | Button text in confirm message |  
  
  ### Full Confirm example
 ```js
@@ -339,7 +341,7 @@ We create a dropmenu with two items. First item defines a custom component for i
 
 ### Header
 ```js
-<GUI.Header text="My h3 title" />
+<GUI.Header text="My header title" />
 ```
 
 | Attr | Type | Default | Description |      
