@@ -10,7 +10,7 @@ Dashboard.register({
 ```
 
 ## @plugin_bundle_class
-### Added in Dashboard-Plugin version 1.1.4
+### Added in Dashboard-Plugin version 1.1.5
 Will be replaced with the bundle value (modified) from manifest.json. All dots will be replaced with dashes so that is can be used as a valid classname.
 
 ```scss
