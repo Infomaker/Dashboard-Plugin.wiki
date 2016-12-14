@@ -19,6 +19,8 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
 * [checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#checkbox)
 * [config input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configinput-wrapped)
+* [config password](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configpassword-wrapped)
+* [config textarea](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configtextarea-wrapped)
 * [title](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#title)
 * [heading](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#heading)
 * [icon](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#icon)
@@ -33,16 +35,63 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 * [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear)  
 
+### ConfigTextarea (wrapped)
+```js
+<GUI.ConfigTextarea ref="configRef" name="config text" />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `ref` | string | null | Reference to config password Key |  
+| `name` | string | null | Config name text |  
+| `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
+ 
+```js
+ ### Full ConfigTextarea example
+constructor(props) {
+	super(props)
+	this.state = {
+		myConfig: props.config.myTextareaConfig
+	}
+}
+
+<GUI.ConfigTextarea ref="myTextareaConfig" name="My Textarea Config" />
+```
+
+### ConfigPassword (wrapped)
+```js
+<GUI.ConfigPassword ref="configRef" name="config text" />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `ref` | string | null | Reference to config password Key |  
+| `name` | string | null | Config name text |  
+| `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
+ 
+```js
+ ### Full ConfigPassword example
+constructor(props) {
+	super(props)
+	this.state = {
+		myConfig: props.config.myPasswordConfig
+	}
+}
+
+<GUI.ConfigPassword ref="myPasswordConfig" name="My Password Config" />
+```
+
 
 ### ConfigInput (wrapped)
 ```js
-<GUI.ConfigInput ref="connfigRef" name="config text" />
+<GUI.ConfigInput ref="configRef" name="config text" /> 
 ```
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `ref` | string | null | Reference to config Key |  
 | `name` | string | null | Config name text |  
+| `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
  
  ### Full ConfigInput example
 ```js
