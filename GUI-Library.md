@@ -533,6 +533,18 @@ const items = [
    My paragraph <strong>text</strong>
 <GUI.Paragraph>
 ```
+
+### Search
+```js
+<GUI.Search className'my-class' placeholder='search here' />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `placeholder` | string | null | Paragraph text, Will try to use children content if text attribute is omitted | 
+| `list` | string | null | Input list for GUI.Datalist | 
+| `className` | string | null | Custom class | 
+
 ### Section
 ```js
 <GUI.Section title="my-section" buttons={[]} />
@@ -554,6 +566,26 @@ const items = [
 </GUI.Section>
 ```
 
+### SmallCursiveText
+```js
+<GUI.SmallCursiveText text="my-text" />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `text` | string | null | Small cursive text |  
+| `className` | string | null | Custom class | 
+
+### Span
+```js
+<GUI.Span text="my-span" />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `text` | string | null | Span text |  
+| `className` | string | null | Custom class | 
+
 ### SwitchButton (wrapped)
 ```js
 <GUI.SwitchButton onChange={checked => {}} />
@@ -562,6 +594,26 @@ const items = [
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `onChange` | function | null | On change callback function |  
+| `className` | string | null | Custom class |  
+
+### Textarea 
+```js
+<GUI.Textarea onChange={myFunction()} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `onChange` | function | null | OnChange callback function |  
+| `className` | string | null | Custom class |  
+
+### TimePicker
+```js
+<GUI.TimePicker onChange={myFunction()} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `onChange` | function | null | OnChange callback function |  
 | `className` | string | null | Custom class |  
 
 ### Title
