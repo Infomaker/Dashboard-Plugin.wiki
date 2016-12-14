@@ -37,6 +37,16 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 * [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear) 
 
+### HTML 
+```js
+<GUI.HTML  htmlValue={__html} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `htmlValue` | string | null | Dangerously Set InnerHTML value |  
+| `className` | string | null | Custom class |  
+
 
 ### Form (wrapped)
 ```js
@@ -69,6 +79,28 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 <GUI.Confirm buttonTexts={['Accept', 'Cancel']} onConfirm={confirmFunction()} onCancel={cancelFunction()} />
 ```
 
+### ConfigCheckbox (wrapped)
+```js
+<GUI.ConfigCheckbox ref="configRef" name="config text" />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `ref` | string | null | Reference to config checkbox Key |  
+| `label` | string | null | Config name text |  
+ 
+ ### Full ConfigCheckbox example
+```js
+constructor(props) {
+	super(props)
+	this.state = {
+		myConfig: props.config.myCheckboxConfig
+	}
+}
+
+<GUI.ConfigCheckbox ref="myCheckboxConfig" name="My Checkbox Config" />
+```
+
 ### ConfigTextarea (wrapped)
 ```js
 <GUI.ConfigTextarea ref="configRef" name="config text" />
@@ -76,9 +108,10 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `ref` | string | null | Reference to config password Key |  
+| `ref` | string | null | Reference to config textarea Key |  
 | `name` | string | null | Config name text |  
 | `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
+| `className` | string | null | Custom class |  
  
  ### Full ConfigTextarea example
 ```js
