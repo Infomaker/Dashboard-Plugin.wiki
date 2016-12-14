@@ -10,28 +10,29 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 ## GUI components  
 
-* [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
-* [gallery](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#gallery-wrapped)
-* [dropmenu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#dropmenu-wrapped)
-* [img](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#img)
-* [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
-* [form](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#form-wrapped)
-* [datalist](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#datalist)
-* [switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
-* [checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#checkbox)
 * [Confirm](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#confirm-wrapped)
+* [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
+* [checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#checkbox)
 * [config input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configinput-wrapped)
 * [config password](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configpassword-wrapped)
 * [config textarea](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configtextarea-wrapped)
-* [title](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#title)
+* [datalist](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#datalist)
+* [dropmenu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#dropmenu-wrapped)
+* [form](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#form-wrapped)
+* [gallery](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#gallery-wrapped)
 * [heading](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#heading)
 * [icon](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#icon)
+* [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
+* [img](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#img)
 * [input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#input)
+* [list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list)
+* [menu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#menu-wrapped)
 * [paragraph](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#paragraph)
+* [section](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#section)
+* [switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
+* [title](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#title)
 * [widget button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#widgetbutton-wrapped)
 * [wrapper](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#wrapper)
-* [list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list)
-* [section](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#section)
 
 ## GUI helpers
 
@@ -333,7 +334,7 @@ We create a dropmenu with two items. First item defines a custom component for i
 }
 ```
 
-### Menu 
+### Menu (wrapped)
 ```js
 <GUI.Menu items={myItems} />
 ```
