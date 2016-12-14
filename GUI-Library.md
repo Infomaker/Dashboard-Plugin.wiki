@@ -15,6 +15,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [dropmenu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#dropmenu-wrapped)
 * [img](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#img)
 * [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
+* [form](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#form-wrapped)
 * [datalist](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#datalist)
 * [switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
 * [checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#checkbox)
@@ -39,27 +40,17 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 ### Form (wrapped)
 ```js
-<GUI.Form  />
+<GUI.Form  belongsTo=''form 1' text={myText} placeholder='type here' />
 ```
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `onConfirm` | function | null | OnConfirm callback function on confirm |  
-| `onCancel` | function | null | OnCancel callback function on cancel |  
-| `buttonTexts` | array | [0] = 'cancel' , [1] = 'ok' | Button text in confirm massege |  
+| `belongsTo` | string | null | Belongs To htmlFor value |  
+| `text` | string | null | Text in label |  
+| `placeholder` | string | null | Input placeholder text |  
+| `onClick` | function | null | OnClick callback function  |  
  
- ### Full Form example
- ```js
-constructor(props) {
-	super(props)
-	this.state = {
-		myConfig: props.config.myTextareaConfig
-	}
-}
-
-<GUI.Form  />
-```
-
+ 
 ### Confirm (wrapped)
 ```js
 <GUI.Confirm  onConfirm={confirmFunction()} onCancel={cancelFunction()}/>
