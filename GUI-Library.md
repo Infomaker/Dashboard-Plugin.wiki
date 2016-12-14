@@ -337,6 +337,18 @@ We create a dropmenu with two items. First item defines a custom component for i
 | `className` | string | null | Custom class | 
 | `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
 
+### Header
+```js
+<GUI.Header text="My h3 title" />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `text` | string | null | Header text | 
+| `className` | string | null | Custom class | 
+| `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
+| `onClick` | function | null | OnClick callback function | 
+
 ### Heading
 ```js
 <GUI.Heading level="3" text="My h3 title" />
@@ -348,6 +360,7 @@ We create a dropmenu with two items. First item defines a custom component for i
 | `text` | string | null | Heading text | 
 | `className` | string | null | Custom class | 
 | `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
+| `onClick` | function | null | OnClick callback function | 
 
 ### Icon
 ```js
