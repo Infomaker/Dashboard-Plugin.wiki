@@ -26,7 +26,7 @@ The information about the plugin is in the `manifest.json` file in the root of t
     "organization": "Infomaker Scandinavia AB",
     "website": "www.infomaker.se"
   },
-  "version": "1.0"
+  "version": "1.0.0"
 }
 ```
 
