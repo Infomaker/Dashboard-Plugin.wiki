@@ -1,7 +1,5 @@
 # Dashboard plugin wiki
 
-**FYI:** _When creating a new plugin make sure that you update the manifest file with a unique and new bundle. If your local plugin server is already started, you will have to restart it if the manifest file is changed. And you have to reinstall your plugin._ Thanks!
-
 ### The Basics
 * [The anatomy of a plugin](https://github.com/Infomaker/Dashboard-Plugin/wiki/The-anatomy-of-a-plugin)
 * [Getting started: Write a plugin](https://github.com/Infomaker/Dashboard-Plugin/wiki/Getting-started:-Write-a-plugin)
