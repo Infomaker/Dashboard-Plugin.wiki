@@ -10,7 +10,7 @@ this.store("myKeyValue", {
 })
 ```
 
-First parameter is the key value for your stored data. The second parameter is the data you want to store, this ca n be any data that can be serialized and stored as a string.
+First parameter is the key value for your stored data. The second parameter is the data you want to store, this can be any data that can be serialized and stored as a string.
 
 ### Retrieve persistent data
 ```
