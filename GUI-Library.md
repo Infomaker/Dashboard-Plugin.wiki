@@ -32,7 +32,6 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list)
 * [menu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#menu-wrapped)
 * [paragraph](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#paragraph)
-* [search](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#search)
 * [section](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#section)
 * [small cursive text](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#smallcursivetext)
 * [span](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#span)
@@ -533,17 +532,6 @@ const items = [
    My paragraph <strong>text</strong>
 <GUI.Paragraph>
 ```
-
-### Search
-```js
-<GUI.Search className'my-class' placeholder='search here' />
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `placeholder` | string | null | Paragraph text, Will try to use children content if text attribute is omitted | 
-| `list` | string | null | Input list for GUI.Datalist | 
-| `className` | string | null | Custom class | 
 
 ### Section
 ```js
