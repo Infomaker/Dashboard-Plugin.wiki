@@ -1,0 +1,9 @@
+## Plugin icon S3 upload
+### Added in Dashboard-Plugin version 1.1.8
+From this version it is possible to add an icon.png to the project root directory. Then on script upload:s3 this icon will be uploaded to the plugin S3 destination and the manifest will be automatically updated.
+
+## Size
+The plugin icon should be 600x600px.
+
+## Good to know
+If the icon is uploaded after the plugin has been installed you will need to update your plugin in the Dashboard so the latest manifest will containing the icon url can be fetched.
