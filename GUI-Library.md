@@ -33,7 +33,6 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [menu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#menu-wrapped)
 * [paragraph](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#paragraph)
 * [section](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#section)
-* [small cursive text](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#smallcursivetext)
 * [span](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#span)
 * [switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
 * [textarea](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#textarea)
@@ -552,16 +551,6 @@ const items = [
     // Section content
 </GUI.Section>
 ```
-
-### SmallCursiveText
-```js
-<GUI.SmallCursiveText text="my-text" />
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `text` | string | null | Small cursive text |  
-| `className` | string | null | Custom class | 
 
 ### Span
 ```js
