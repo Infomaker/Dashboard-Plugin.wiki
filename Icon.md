@@ -6,7 +6,7 @@ From this version it is possible to add an icon.png to the project root director
 The plugin icon should be 600x600px.
 
 ## Good to know
-If the icon is uploaded after the plugin has been installed you will need to update your plugin in the Dashboard so the latest manifest will containing the icon url can be fetched.
+If the icon is uploaded after the plugin has been installed you will need to update your plugin in the Dashboard so that the latest manifest containing the icon url can be fetched.
 
 ## Lazy update for plugins < 1.1.8
 It is possible to download the updated [s3.js](https://github.com/Infomaker/Dashboard-Plugin/blob/master/s3.js) and replace your previous s3.js file to enable the icon upload.
