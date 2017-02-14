@@ -37,7 +37,6 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [span](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#span)
 * [switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
 * [textarea](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#textarea)
-* [time picker](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#timepicker)
 * [title](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#title)
 * [widget button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#widgetbutton-wrapped)
 * [wrapper](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#wrapper)
@@ -587,16 +586,6 @@ const items = [
 ### Textarea 
 ```js
 <GUI.Textarea onChange={myFunction()} />
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `onChange` | function | null | OnChange callback function |  
-| `className` | string | null | Custom class |  
-
-### TimePicker
-```js
-<GUI.TimePicker onChange={myFunction()} />
 ```
 
 | Attr | Type | Default | Description |      
