@@ -19,7 +19,6 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [confirm](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#confirm-wrapped)
 * [data list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#datalist)
 * [drop menu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#dropmenu-wrapped)
-* [form](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#form-wrapped)
 * [gallery](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#gallery-wrapped)
 * [header](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#header)
 * [heading](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#heading)
@@ -250,19 +249,6 @@ const items = [
 ```
 
 We create a dropmenu with two items. First item defines a custom component for it's title and an on click callback for the whole item. The second item defines a normal text content.
-
-### Form (wrapped)
-```js
-<GUI.Form  belongsTo=''form 1' text={myText} placeholder='type here' />
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `belongsTo` | string | null | Belongs To htmlFor value |  
-| `text` | string | null | Text in label |  
-| `placeholder` | string | null | Input placeholder text |  
-| `onClick` | function | null | OnClick callback function  |  
- 
  
 ### Gallery (wrapped)
 ```js
