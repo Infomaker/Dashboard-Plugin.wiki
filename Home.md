@@ -25,3 +25,4 @@
 * [OpenContent Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/OpenContent-Agent)
 * [Live Content API Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/LCA-Agent)
 * [Webview](https://github.com/Infomaker/Dashboard-Plugin/wiki/Webview)
+* [Writer](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer)
