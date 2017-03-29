@@ -1,0 +1,10 @@
+Writer Plugin
+
+### Good to know
+If you have any questions, issues or want to know more about the Writer go to [https://infomaker.github.io/NPWriterDevelopers/](https://infomaker.github.io/NPWriterDevelopers/).
+
+### Description
+Embed the Infomaker Writer directly into your Dashboard.
+
+### Install
+```https://plugins-prod.s3.amazonaws.com/se-infomaker-writer```
