@@ -215,7 +215,7 @@ We got an plugin talking to an API, list the items and a details view with only 
 		}
 
 		componentDidMount() {
-			this.send('krisinformation:getdata', {})
+			this.send('krisinformation:getdata')
 		}
 
 		render() {
