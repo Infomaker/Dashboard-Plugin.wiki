@@ -99,9 +99,7 @@ class PluginWidget extends Dashboard.Widget {
 	}
 
 	componentDidMount() {
-		this.on("pluginName:status", userData => {
-			this.setState({connected: userData.connected})
-		})
+		this.on("pluginName:status", userData => this.setState({connected: userData.connected}))
 	}
 
 	render() {
