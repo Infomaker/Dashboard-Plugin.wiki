@@ -15,7 +15,7 @@
 ### GUI
 * [GUI Library](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library)
 
-## Modal
+### Modal
 * [Modal](https://github.com/Infomaker/Dashboard-Plugin/wiki/Modal)
 
 ### Helpers & Tools
