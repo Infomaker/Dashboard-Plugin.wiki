@@ -1,6 +1,5 @@
 # Writer Plugin
-
-If you have any questions, issues or want to know more about the Writer go to [https://infomaker.github.io/NPWriterDevelopers/](https://infomaker.github.io/NPWriterDevelopers/).
+The Writer is not developed by the Dashboard team, so if you have any questions, issues or want to know more about the Writer go to [https://infomaker.github.io/NPWriterDevelopers/](https://infomaker.github.io/NPWriterDevelopers/).
 
 ### Description
 Embed the Infomaker Writer directly into your Dashboard.
