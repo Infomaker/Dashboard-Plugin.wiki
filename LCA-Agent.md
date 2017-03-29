@@ -6,7 +6,7 @@ The LCA Agent Plugin is a easy way to listen to LCA and get push notifications v
 
 ### Installing
 Install Path
-`https://dashboard-plugins.s3.amazonaws.com/se-infomaker-lcaagent`
+`https://plugins-prod.s3.amazonaws.com/se-infomaker-lcaagent`
 
 The plugin needs to be configured in the plugin settings with an endpoint. The protocol and port should be included in the endpoint. When installed, activated and configured its ready to use from other plugins.
 
