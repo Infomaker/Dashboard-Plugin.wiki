@@ -12,9 +12,13 @@
 ### Events
 * [Event dispatcher](https://github.com/Infomaker/Dashboard-Plugin/wiki/Event-dispatcher)
 
-### Helpers & Tools
-* [Modal](https://github.com/Infomaker/Dashboard-Plugin/wiki/Modal)
+### GUI
 * [GUI Library](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library)
+
+## Modal
+* [Modal](https://github.com/Infomaker/Dashboard-Plugin/wiki/Modal)
+
+### Helpers & Tools
 * [Placeholder tags](https://github.com/Infomaker/Dashboard-Plugin/wiki/Placeholder-tags)
 
 ### Misc
