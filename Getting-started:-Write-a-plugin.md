@@ -125,7 +125,7 @@ this.on('krisinformation:update', userData => {
 })
 ```
 
-To let the Agent know that a application instance has been setup lets add a new React default method called `componentDidMount()` and send a `krisinformation:getdata` event. This is useful because the application could be on multiple workspaces and be loaded and added at a different time than the agent. There is no need to send any data so just add an empty object.
+To let the Agent know that a application instance has been setup lets add a new React default method called `componentDidMount()` and send a `krisinformation:getdata` event. This is useful because the application could be on multiple workspaces and be loaded and added at a different time than the agent.
 ```js
 componentDidMount() {
 	this.send('krisinformation:getdata')
