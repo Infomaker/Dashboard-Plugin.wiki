@@ -608,7 +608,6 @@ Use Wrapper to wrap your content when your return multiple children in a render 
 ## GUI Helpers
 
 ### Clear
-Ye' old reliable clearfix
 ```js
 <GUI.Helpers.Clear />
 ```
