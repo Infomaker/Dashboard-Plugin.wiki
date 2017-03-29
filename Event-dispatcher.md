@@ -27,7 +27,7 @@ this.send({
 ```js
 this.send({
 	name: "pluginName:eventName", // Name of the event
-	targetUUID: "i23n4jhb4j5j23jhb42j3bh4", // The UUID of the target type (more info in **listen to events**)
+	targetUUID: "da23b9dd-1e43-487e-81b1-570a4da8288a", // The UUID of the target type (more info in **listen to events**)
 	userData: {
 		status: true
 	}
