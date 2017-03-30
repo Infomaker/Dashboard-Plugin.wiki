@@ -16,6 +16,9 @@
 ### Modal
 * [Modal](https://github.com/Infomaker/Dashboard-Plugin/wiki/Modal)
 
+### Storage (store and cache)
+* [Storage](https://github.com/Infomaker/Dashboard-Plugin/wiki/Storage)
+
 ### Helpers & Tools
 * [Placeholder tags](https://github.com/Infomaker/Dashboard-Plugin/wiki/Placeholder-tags)
 
