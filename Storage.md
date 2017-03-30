@@ -14,8 +14,8 @@ First parameter is the key value for your stored data. The second parameter is t
 
 ### Retrieve persistent data
 ```
-this.store("myKeyValue", data => {
-    // got data
+this.store("myKeyValue", response => {
+    console.log(response.data)
 })
 ```
 
@@ -36,7 +36,7 @@ First parameter is the key value for your cached data. The second parameter is t
 ### Retrieve cached data
 ```
 this.cache("myKeyValue", data => {
-    // got data
+    console.log(data)
 })
 ```
 
