@@ -1,5 +1,5 @@
 ### Dev enivornment
-[dev.dashboard.infomaker.io](dev.dashboard.infomaker.io)
+[http://dev.dashboard.infomaker.io](dev.dashboard.infomaker.io)
 
 ### The Basics
 * [The anatomy of a plugin](https://github.com/Infomaker/Dashboard-Plugin/wiki/The-anatomy-of-a-plugin)
