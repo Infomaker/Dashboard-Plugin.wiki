@@ -1,4 +1,4 @@
-### Dev enivornment
+### Dev environment
 [http://dev.dashboard.infomaker.io](http://dev.dashboard.infomaker.io)
 
 ### The Basics
