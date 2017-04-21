@@ -57,7 +57,9 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | `disabled` | boolean | false | If button should be disabled |  
 | `size` | string | "normal" | Size of button, can be "small", "normal", "large" |  
 | `submit` | boolean | false |  Will render a submit button if set to true or just declared on the button tag |  
-| `reset` | boolean | false | Will render a reset button if set to true or just declared on the button tag  |    
+| `reset` | boolean | false | Will render a reset button if set to true or just declared on the button tag  | 
+| `primary` | boolean | false | Button will get the primary action style  | 
+| `warning` | boolean | false | Button will get the warning style  |    
 
 *If none of submit or reset is declared button will render as a normal button. If both submit and reset is declared button will be rendered as a submit button.*  
 
