@@ -445,12 +445,12 @@ We create a gallery with two pictures and two videos. First two items display a 
 ### Full list example
 ```js
 const items = [{
-    id: "9348984",
+    id: Dashboard.createUUID(),
     title: <MyCustomTitle text="title 1" />,
     content: "content 1",
     image: { src: "list-item-image.png" }
 }, {
-    id: Dashboard.createUUID()
+    id: Dashboard.createUUID(),
     title: "title 2",
     content: <MyCustomContent text="content 2" onClick={() => {}} />,
     image: { src: "list-item-image.png" }
