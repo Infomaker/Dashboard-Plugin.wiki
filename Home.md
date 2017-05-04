@@ -11,7 +11,7 @@
 * [Widget](https://github.com/Infomaker/Dashboard-Plugin/wiki/Widget)
 
 ### Requests
-* [Request](https://github.com/Infomaker/Dashboard-Plugin/wiki/Request)
+* [Make proxy requests](https://github.com/Infomaker/Dashboard-Plugin/wiki/Request)
 
 ### Events
 * [Event dispatcher](https://github.com/Infomaker/Dashboard-Plugin/wiki/Event-dispatcher)
