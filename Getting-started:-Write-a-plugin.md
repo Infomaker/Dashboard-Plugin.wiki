@@ -112,10 +112,10 @@ class Widget extends Dashboard.Widget {
 ```
 
 ### Step 6: The Application
-For our Application class the example loads in config as default and sets them to the default state, this plugin does not have any applications settings so the config key can be replaces with a items key and the value to an empty array.
+For our Application class the example loads in config as default and sets them to the default state, this plugin does not have any applications settings so the config key can be replaced with a items key and the value to an empty array.
 ```js
 this.state = {
-	item: []
+	items: []
 }
 ```
 
