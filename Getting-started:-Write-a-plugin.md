@@ -20,6 +20,7 @@ The information about the plugin is in the `manifest.json` file in the root of t
 {
   "bundle": "se.infomaker.Krisinformation",
   "name": "Krisinformation",
+  "description" : "Krisinformation plugin",
   "author": {
     "name": "Joacim Ståhl",
     "email": "joacim.stahl@infomaker.se",
