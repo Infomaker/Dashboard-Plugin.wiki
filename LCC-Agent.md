@@ -67,7 +67,29 @@ onLccReadyStateChange(lccReady){
 ```
 
 ## Open Content
+To query open content you call `lcc.opencontent()` with the name of content provider you want to use (from config), search and suggest is enabled on this instance. The functions returns a promise, if you'd rather use callbacks, pass one along as a parameter.
 ### Search
+```js
+let searchQuery = {
+    q: {
+        contenttype: 'Article'
+    }
+};
+lcc.opencontent({{config provider from config}}).search(searchQuery).then(searchResult => {
+    console.log(searchResult);
+});
+```
+
 ### Suggest
+```js
+let suggestQuery = {
+    'field': ['Author', 'PubStatus'],
+    'incompleteWord': ['John', 'John'],
+    'type': 'ngram'
+};
+lcc.opencontent({{config provider from config}}).suggest(suggestQuery).then(suggestResult => {
+    console.log(suggestResult);
+});
+```
 
 ## Setup stream in QS
