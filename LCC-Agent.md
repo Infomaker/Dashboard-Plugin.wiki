@@ -44,7 +44,7 @@ Example config:
 ```
 # Using LCC Agent
 ## Getting started
-The first thing you need to do is to request a helper LCC class to aid you when performing OC queried or streaming QueryStreamer events. 
+The first thing you need to do is to request a helper LCC class to aid you when performing Open Content queries or streaming QueryStreamer events. 
 
 Wait for the LCC plugin to be ready and then send the event `io.infomaker.lcc:getLCCLib`. You'll get an `io.infomaker.lcc:LCCLib` event containing the LCC class in reply. Instantiate the new LCC and hit `start()`.
 ```js
@@ -61,7 +61,7 @@ this.ready('io.infomaker.lcc', () =>
 });
 ```
 
-When LCC is ready the `onLccReadyStateChange()` callback will be called with `true` or `false` as a single argument. 
+When the state of LCC change the `onLccReadyStateChange()` callback will be called with `true` or `false` as a single argument. 
 
 ```js
 onLccReadyStateChange(lccReady){
@@ -72,7 +72,7 @@ onLccReadyStateChange(lccReady){
 ```
 
 ## Open Content
-To query open content you call `lcc.opencontent()` with the name of content provider you want to use (from config), search and suggest is enabled on this instance. The functions returns promises, if you'd rather use callbacks, pass one along as a parameter.
+To query Open Content you call `lcc.opencontent()` with the name of content provider you want to use (from config), search and suggest is enabled on this instance. The functions returns promises, but if you'd rather use callbacks, just pass one along as the second parameter. It will work, we promise.
 
 ### Search
 ```js
@@ -121,10 +121,14 @@ this.lcc.opencontent('im-demo').suggest(suggestQuery, () => {
 ```
 
 ## QueryStreamer
+To handle streams in QueryStreamer you call `lcc.querystreamer()` with the name of content provider you want to use (from config), createStream and deleteStream is enabled on this instance. 
+
 ### Cleanup
-**When a stream is no longer needed, delete it. Please don't forget to do this in your `componentWillUnmount`.**
+**When a stream is no longer needed, delete it. Please don't forget call `deleteStream(streamId)` in your `componentWillUnmount`.**
 
 ### Create stream
+When calling create stream, pass a request object and a callback function as parameters. This will return a promise that resolves with a stream ID. New events will land in the callback function you provided.
+
 ```js
 const BUNDLE = "@plugin_bundle";
 const VERSION = "@plugin_version";
