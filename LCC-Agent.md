@@ -1,6 +1,6 @@
 # Live Content Cloud Agent Plugin
 
-The LCC Agent Plugin is an easy way to search Open Content and setup/receive notifications from QueryStreamer.
+The LCC Agent Plugin is an easy way to search Open Content and setup/receive notifications from QueryStreamer vid Infocaster.
 
 # Installation & Configuration
 
