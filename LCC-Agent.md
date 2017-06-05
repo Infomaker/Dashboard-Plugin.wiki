@@ -76,7 +76,7 @@ let searchQuery = {
         contenttype: 'Article'
     }
 };
-lcc.opencontent('im-demo').search(searchQuery).then(searchResult => {
+this.lcc.opencontent('im-demo').search(searchQuery).then(searchResult => {
     console.log(searchResult);
 });
 ```
@@ -87,7 +87,7 @@ let searchQuery = {
         contenttype: 'Article'
     }
 };
-lcc.opencontent('im-demo').search(searchQuery, () => {
+this.lcc.opencontent('im-demo').search(searchQuery, () => {
     console.log(searchResult);
 });
 ```
@@ -99,7 +99,7 @@ let suggestQuery = {
     'incompleteWord': ['John', 'John'],
     'type': 'ngram'
 };
-lcc.opencontent('im-demo').suggest(suggestQuery).then(suggestResult => {
+this.lcc.opencontent('im-demo').suggest(suggestQuery).then(suggestResult => {
     console.log(suggestResult);
 });
 ```
@@ -110,7 +110,7 @@ let suggestQuery = {
     'incompleteWord': ['John', 'John'],
     'type': 'ngram'
 };
-lcc.opencontent('im-demo').suggest(suggestQuery, () => {
+this.lcc.opencontent('im-demo').suggest(suggestQuery, () => {
     console.log(suggestResult);
 });
 ```
