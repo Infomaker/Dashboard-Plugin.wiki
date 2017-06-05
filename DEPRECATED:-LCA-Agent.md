@@ -1,3 +1,5 @@
+# DEPRECATED: Use [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/LCC-Agent) instead
+
 # Live Content API Agent Plugin
 
 The LCA Agent Plugin is a easy way to listen to LCA and get push notifications via websockets.
