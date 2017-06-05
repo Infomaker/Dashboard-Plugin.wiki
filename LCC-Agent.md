@@ -115,4 +115,59 @@ this.lcc.opencontent('im-demo').suggest(suggestQuery, () => {
 });
 ```
 
-## Setup stream in QS
+## QueryStreamer
+### Create stream
+```js
+const BUNDLE = "@plugin_bundle";
+const VERSION = "@plugin_version";
+
+const onStreamEvent = (event) => {
+    const streamEvent = event.data.payload.result
+    const eventType = streamEvent.eventtype
+    const UUID = streamEvent.uuid
+
+    switch (eventType) {
+        case 'DELETE':
+            console.log('Delete event: ', event);
+            break
+
+        case 'UPDATE':
+            const noLongerMatching = event.data.payload.parameters.noLongerMatchingQuery
+            console.log('Delete event: ', event);
+            console.log('No longer matching: ', noLongerMatching)
+            break
+
+        case 'ADD':
+            console.log('Add event: ', event);
+            break
+
+        default:
+            console.log("Unrecognized event");
+    }
+}
+
+const req = {
+    query : {
+        match_all: []
+    },
+    config : {
+        'notifyOnNoLongerMatchingQuery' : true
+    },
+    meta : {
+        origin : {  // Add bundle and version to meta.origin. This helps when troubleshooting.
+            bundle : BUNDLE,
+            version : VERSION
+        }
+    }
+}
+
+const querystreamer = this.lcc.querystreamer('im-demo');
+return querystreamer.createStream(req, onStreamEvent).then(res => {
+    console.log(res.streamId);
+});
+```
+
+### Delete stream
+```js
+this.lcc.querystreamer('im-demo').deleteStream(streamId);
+```
