@@ -4,6 +4,11 @@ The LCC Agent Plugin is an easy way to search Open Content and setup/receive not
 
 # Installation & Configuration
 
+## Prerequisites for new customers
+* Add customer configuration to QueryStreamer. Also, add a catch-all property-notify rule in OpenContent Notifier that will notify QS. Talk to the backend team about this.
+* Configure customer access to Infocaster. Talk to the backend team about this. 
+* If no auth-config should be stored in Dashboard plugin configs, proxies that add basic auth must be setup (and limited to customer and Infomaker IPs). Talk to the backend team about this. 
+
 ## Install path
 * Dev: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
 * Stage: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
@@ -116,34 +121,17 @@ this.lcc.opencontent('im-demo').suggest(suggestQuery, () => {
 ```
 
 ## QueryStreamer
+### Cleanup
+**When a stream is no longer needed, delete it. Please don't forget to do this in your `componentWillUnmount`.**
+
 ### Create stream
 ```js
 const BUNDLE = "@plugin_bundle";
 const VERSION = "@plugin_version";
 
 const onStreamEvent = (event) => {
-    const streamEvent = event.data.payload.result
-    const eventType = streamEvent.eventtype
-    const UUID = streamEvent.uuid
-
-    switch (eventType) {
-        case 'DELETE':
-            console.log('Delete event: ', event);
-            break
-
-        case 'UPDATE':
-            const noLongerMatching = event.data.payload.parameters.noLongerMatchingQuery
-            console.log('Delete event: ', event);
-            console.log('No longer matching: ', noLongerMatching)
-            break
-
-        case 'ADD':
-            console.log('Add event: ', event);
-            break
-
-        default:
-            console.log("Unrecognized event");
-    }
+    const ocEvent = event.data.payload.result
+    const noLongerMatching = event.data.payload.parameters.noLongerMatchingQuery
 }
 
 const req = {
@@ -163,11 +151,11 @@ const req = {
 
 const querystreamer = this.lcc.querystreamer('im-demo');
 return querystreamer.createStream(req, onStreamEvent).then(res => {
-    console.log(res.streamId);
+    this.streamId = res.streamId;
 });
 ```
 
 ### Delete stream
 ```js
-this.lcc.querystreamer('im-demo').deleteStream(streamId);
+this.lcc.querystreamer('im-demo').deleteStream(this.streamId);
 ```
