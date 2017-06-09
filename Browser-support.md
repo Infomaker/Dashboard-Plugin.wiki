@@ -4,4 +4,3 @@
 | --- | --- |    
 | Chrome | 54 > |  
 | Firefox | 49 > |  
-| Safari | 9 > | 
