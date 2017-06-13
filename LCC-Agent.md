@@ -10,6 +10,9 @@ The LCC Agent Plugin is an easy way to search Open Content and setup/receive not
 * If no auth-config should be stored in Dashboard plugin configs, proxies that add basic auth must be setup (and limited to customer and Infomaker IPs). Talk to the backend team about this. 
 
 ## Install path
+
+Recommended version: 1-0-3
+
 * Dev: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
 * Stage: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
 * Prod: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
