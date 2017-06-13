@@ -6,8 +6,8 @@ The LCC Agent Plugin is an easy way to search Open Content and setup/receive not
 
 ## Prerequisites for new customers
 * Add customer configuration to QueryStreamer. Also, add a catch-all property-notify rule in OpenContent Notifier that will notify QS. Talk to the backend team about this.
-* Configure customer access to Infocaster. Talk to the backend team about this. 
-* If no auth-config should be stored in Dashboard plugin configs, proxies that add basic auth must be setup (and limited to customer and Infomaker IPs). Talk to the backend team about this. 
+* Configure customer access to Infocaster. Talk to the backend team about this.
+* If no auth-config should be stored in Dashboard plugin configs, proxies that add basic auth must be setup (and limited to customer and Infomaker IPs). Talk to the backend team about this.
 
 ## Install path
 
@@ -20,7 +20,7 @@ Recommended version: `1-0-3`
 ## Configuration
 The plugin needs to be configured with endpoints and credentials for InfoCaster, Open Content and QueryStreamer.
 
-Example config: 
+Example config:
 ```json
 {
   "infocaster" : {
@@ -47,16 +47,16 @@ Example config:
 ```
 # Using LCC Agent
 ## Getting started
-The first thing you need to do is to request a helper LCC class to aid you when performing Open Content queries or streaming QueryStreamer events. 
+The first thing you need to do is to request a helper LCC class to aid you when performing Open Content queries or streaming QueryStreamer events.
 
 Wait for the LCC plugin to be ready and then send the event `io.infomaker.lcc:getLCCLib`. You'll get an `io.infomaker.lcc:LCCLib` event containing the LCC class in reply. Instantiate the new LCC and hit `start()`.
 ```js
 this.ready('io.infomaker.lcc', () =>
-    this.on('io.infomaker.lcc:LCCLib', userData => {      
-       let LCC = userData.LCC;                                          
-       this.lcc = new LCC({                                          
+    this.on('io.infomaker.lcc:LCCLib', userData => {
+       let LCC = userData.LCC;
+       this.lcc = new LCC({
            plugin : this,
-           onLccReadyStateChange : this.onLccReadyStateChange.bind(this) 
+           onLccReadyStateChange : this.onLccReadyStateChange.bind(this)
         });
         this.lcc.start();
     });
@@ -64,7 +64,7 @@ this.ready('io.infomaker.lcc', () =>
 });
 ```
 
-When the state of LCC change the `onLccReadyStateChange()` callback will be called with `true` or `false` as a single argument. 
+When the state of LCC change the `onLccReadyStateChange()` callback will be called with `true` or `false` as a single argument.
 
 ```js
 onLccReadyStateChange(lccReady){
@@ -75,7 +75,11 @@ onLccReadyStateChange(lccReady){
 ```
 
 ## Open Content
-To query Open Content you call `lcc.opencontent()` with the name of content provider you want to use (from config), search and suggest is enabled on this instance. The functions returns promises, but if you'd rather use callbacks, just pass one along as the second parameter. It will work, we promise.
+To access Open Content you call `lcc.opencontent()` with the name of content provider you want to use (from config).
+Access to `search` and `suggest` is simplified by two helper functions, but any OC REST API endpoint can be reached using the `request` function.
+The functions returns promises.
+
+[Open Content API Documentation](http://xlibris.demo.oc.imit.infomaker.io:8080/opencontent/apidocs/)
 
 ### Search
 ```js
@@ -85,17 +89,6 @@ let searchQuery = {
     }
 };
 this.lcc.opencontent('im-demo').search(searchQuery).then(searchResult => {
-    console.log(searchResult);
-});
-```
-
-```js
-let searchQuery = {
-    q: {
-        contenttype: 'Article'
-    }
-};
-this.lcc.opencontent('im-demo').search(searchQuery, () => {
     console.log(searchResult);
 });
 ```
@@ -112,19 +105,27 @@ this.lcc.opencontent('im-demo').suggest(suggestQuery).then(suggestResult => {
 });
 ```
 
+
+### Generic OC API request
 ```js
-let suggestQuery = {
-    'field': ['Author', 'PubStatus'],
-    'incompleteWord': ['John', 'John'],
-    'type': 'ngram'
+let params = {
+    'endpoint': 'eventlog',
+    'method': 'GET',
+    'qs': {
+      'event' : 12345
+    }
 };
-this.lcc.opencontent('im-demo').suggest(suggestQuery, suggestResult => {
-    console.log(suggestResult);
+this.lcc.opencontent('im-demo').request(params).then(eventlogRes => {
+    console.log(eventlogRes);
 });
 ```
 
 ## QueryStreamer
-To handle streams in QueryStreamer you call `lcc.querystreamer()` with the name of content provider you want to use (from config), createStream and deleteStream is enabled on this instance. 
+To handle streams in QueryStreamer you call `lcc.querystreamer()` with the name of content provider you want to use (from config), createStream and deleteStream is enabled on this instance.
+
+[QueryStreamer API Documentation](https://querystreamer.lcc.infomaker.io/documentation)
+
+[ElasticSearch Query Format Documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/_introducing_the_query_language.html)
 
 ### Cleanup
 **When a stream is no longer needed, delete it. Please don't forget call `deleteStream(streamId)` in your `componentWillUnmount`.**
