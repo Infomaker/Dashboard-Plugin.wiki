@@ -118,7 +118,7 @@ let suggestQuery = {
     'incompleteWord': ['John', 'John'],
     'type': 'ngram'
 };
-this.lcc.opencontent('im-demo').suggest(suggestQuery, () => {
+this.lcc.opencontent('im-demo').suggest(suggestQuery, suggestResult => {
     console.log(suggestResult);
 });
 ```
