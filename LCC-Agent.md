@@ -11,7 +11,7 @@ The LCC Agent Plugin is an easy way to search Open Content and setup/receive not
 
 ## Install path
 
-Recommended version: 1-0-3
+Recommended version: `1-0-3`
 
 * Dev: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
 * Stage: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
