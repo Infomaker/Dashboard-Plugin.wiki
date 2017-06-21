@@ -29,6 +29,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#input)
 * [label](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#label)
 * [list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list)
+* [dropdown](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#dropdown-wrapped)
 * [menu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#menu-wrapped)
 * [paragraph](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#paragraph)
 * [section](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#section)
@@ -200,7 +201,7 @@ constructor(props) {
 ```js
 {
     value: 'my option1',
-    id: '999-222-3344'
+    id: '63a43aa4-29b5-4e84-b0d2-52de5adfd1ef'
 }
 ```
 
@@ -266,8 +267,8 @@ We create a dropmenu with two items. First item defines a custom component for i
 #### Gallery item structure
 ```js
 {
-	original: 'http://lorempixel.com/1000/600/nature/1/',
-	thumbnail: 'http://lorempixel.com/250/150/nature/1/',
+	original: 'PATH_TO_FULL_SIZE_IMAGE',
+	thumbnail: 'PATH_TO_THUMBNAIL',
 	description: 'Optional description...',
 	sizes: { width: '200px', height: '150px'}
 },
@@ -286,23 +287,23 @@ We create a dropmenu with two items. First item defines a custom component for i
 ```js
 const items = [
     {
-		original: 'http://lorempixel.com/1000/600/nature/1/',
-		thumbnail: 'http://lorempixel.com/250/150/nature/1/',
+		original: 'PATH_TO_FULL_SIZE_IMAGE',
+	    thumbnail: 'PATH_TO_THUMBNAIL',
 		sizes: { width: '150px', height: '200px'},
 		description: 'IMAGE NUMBER 1',
 	},
 	{
-		original: 'http://lorempixel.com/1000/600/nature/2/',
-		thumbnail: 'http://lorempixel.com/250/150/nature/2/',
+		original: 'PATH_TO_FULL_SIZE_IMAGE',
+	    thumbnail: 'PATH_TO_THUMBNAIL',
 		description: 'IMAGE NUMBER 2',
 	},
 	{
-		embedUrl: 'https://www.youtube.com/embed/iNJdPyoqt8U?autoplay=0&showinfo=0',
+		embedUrl: 'VIDEO_URL',
 		description: 'VIDEO NUMBER 1',
 		video: true
 	},
 	{
-		embedUrl: 'https://www.youtube.com/embed/4pSzhZ76GdM?autoplay=0&showinfo=0',
+		embedUrl: 'VIDEO_URL',
 		description: 'VIDEO NUMBER 2',
 		video: true
 	}
@@ -425,7 +426,7 @@ We create a gallery with two pictures and two videos. First two items display a 
 #### List item structure
 ```js
 {
-    id: "9348984",
+    id: "2b42d026-e5cb-4731-8fc0-2f87fde06b38",
     title: "list item title",
     content: "list item content",
     image: { src: "list-item-image.png" },
@@ -445,12 +446,12 @@ We create a gallery with two pictures and two videos. First two items display a 
 ### Full list example
 ```js
 const items = [{
-    id: Dashboard.createUUID(),
+    id: "e797cee6-a632-4a2f-80a2-84ccf598038e",
     title: <MyCustomTitle text="title 1" />,
     content: "content 1",
     image: { src: "list-item-image.png" }
 }, {
-    id: Dashboard.createUUID(),
+    id: "b9017dd2-1348-4674-9b54-d7be12d18e2a",
     title: "title 2",
     content: <MyCustomContent text="content 2" onClick={() => {}} />,
     image: { src: "list-item-image.png" }
@@ -460,6 +461,24 @@ const items = [{
 ```
 
 We create a list with two items. First item defines a custom component for it's title and an on click callback for the whole item. The second item defines a custom content component with it's own on click callback. Second item misses an id, so we create a new uuid and assign that as an id.
+
+### Dropdown
+```js
+<GUI.DropDown items={[]} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `items` | array | null | Array of items. |  
+| `selectedItem` | object | null | One of the items in the items array, will be selected at start. |  
+
+#### Dropdown item structure
+```js
+{
+    id: "4eb0dba3-ce28-45f1-b753-ee705c667daf",
+    content: "dropdown item value"
+}
+```
 
 ### Menu (wrapped)
 ```js
