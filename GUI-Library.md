@@ -462,7 +462,7 @@ const items = [{
 
 We create a list with two items. First item defines a custom component for it's title and an on click callback for the whole item. The second item defines a custom content component with it's own on click callback. Second item misses an id, so we create a new uuid and assign that as an id.
 
-### Dropdown
+### Dropdown (wrapped)
 ```js
 <GUI.DropDown items={[]} />
 ```
