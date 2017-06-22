@@ -35,11 +35,12 @@ this.send('Dashboard:addNotification', {
 ### Parameters to `Dashboard:addNotification`
 
 an object named "notification" with these props:
+
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `message` | string | "" | Message of the notification |  
 | `level` | string | "info" | Level of the notification. Available: success, error, warning and info |   
-| `autoDismiss ` | int | 0 | Delay in seconds for the notification go away. 0 for not auto-dismiss the notification |  
+| `autoDismiss ` | int | 0 | Delay in seconds for the notification go away. 0 for not auto-dismiss the notification |
 | `uid ` | int/string | null | Notification won't be display without  the uid. Notifications with same uid won't be displayed. |  
 
 ### Parameters to `Dashboard:removeNotification`
