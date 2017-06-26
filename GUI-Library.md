@@ -13,11 +13,12 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
 * [checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#checkbox)
 * [config checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configcheckbox-wrapped)
+* [config dropDown](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configdropdown-wrapped)
 * [config input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configinput-wrapped)
 * [config password](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configpassword-wrapped)
 * [config textarea](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configtextarea-wrapped)
 * [confirm](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#confirm-wrapped)
-* [data list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#datalist)
+* [drop down](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#dropdown-wrapped)
 * [drop menu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#dropmenu-wrapped)
 * [gallery](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#gallery-wrapped)
 * [header](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#header)
@@ -27,11 +28,12 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
 * [img](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#img)
 * [input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#input)
+* [input data list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#inputdatalist)
 * [label](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#label)
 * [list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list)
-* [dropdown](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#dropdown-wrapped)
 * [menu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#menu-wrapped)
 * [paragraph](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#paragraph)
+* [search](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#search)
 * [section](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#section)
 * [span](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#span)
 * [switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
@@ -62,6 +64,8 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | `primary` | boolean | false | Button will get the primary action style  | 
 | `warning` | boolean | false | Button will get the warning style  |    
 
+### Example
+![GUI.Button](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Button.png)
 *If none of submit or reset is declared button will render as a normal button. If both submit and reset is declared button will be rendered as a submit button.*  
 
 ### Checkbox
@@ -74,11 +78,14 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | `onChange` | function | null | On change callback function. Returns checked boolean | 
 | `className` | string | null | Custom class | 
 | `label` | string | null | Will render a label component |   
+| `inline` | boolean | false | For display inline |   
 
+### Example
+![GUI.Checkbox](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Checkbox.png)
 
 ### ConfigCheckbox (wrapped)
 ```js
-<GUI.ConfigCheckbox ref="configRef" name="config text" />
+<GUI.ConfigCheckbox ref="configRef" label="config text" />
 ```
 
 | Attr | Type | Default | Description |      
@@ -94,8 +101,47 @@ constructor(props) {
 		myConfig: props.config.myCheckboxConfig
 	}
 }
+,
+<GUI.ConfigCheckbox ref="myCheckboxConfig" label="My Checkbox Config" />
+```
 
-<GUI.ConfigCheckbox ref="myCheckboxConfig" name="My Checkbox Config" />
+### ConfigDropDown (wrapped)
+```js
+<GUI.ConfigDropDown items={items} ref="configRef" />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `ref` | string | null | Reference to config dropdown Key. |  
+| `items` | array | null | Array of items. |  
+| `onSelect` | function | null | Return selected item. |  
+| `selectedItem` | object | null | One of the items in the items array, will be selected at start. |  
+ 
+ ### Full ConfigDropDown example
+```js
+constructor(props) {
+	super(props)
+	this.state = {
+		myConfig: props.config.myDropDownConfig
+	}
+}
+
+const items = [
+    {
+        iconClass: 'rocket',
+        iconSize: 'large',
+        content: 'My content 1',
+        id: '22334455'
+    },
+    {
+        iconClass: 'star',
+        iconSize: 'normal',
+        content: 'My content 2',
+        id: '11225566,
+    }
+]
+,
+<GUI.ConfigDropDown ref="myDropDownConfig" items={items} />
 ```
 
 ### ConfigInput (wrapped)
@@ -117,9 +163,10 @@ constructor(props) {
 		myConfig: props.config.myConfig
 	}
 }
-
-<GUI.ConfigInput ref="myConfig" name="My Config" validation={['required']} />
+,
+<GUI.ConfigInput ref="myConfig" name="My Config Input" validation={['required']} />
 ```
+![GUI.ConfigInput](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigInput.png)
 
 ### ConfigPassword (wrapped)
 ```js
@@ -140,9 +187,10 @@ constructor(props) {
 		myConfig: props.config.myPasswordConfig
 	}
 }
-
-<GUI.ConfigPassword ref="myPasswordConfig" name="My Password Config" validation={['required']} />
+,
+<GUI.ConfigPassword ref="myPasswordConfig" name="My Password Config Input" validation={['required']} />
 ```
+![GUI.ConfigPassword](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigPassword.png)
 
 ### ConfigTextarea (wrapped)
 ```js
@@ -164,31 +212,14 @@ constructor(props) {
 		myConfig: props.config.myTextareaConfig
 	}
 }
-
-<GUI.ConfigTextarea ref="myTextareaConfig" name="My Textarea Config" validation={['required']} />
+,
+<GUI.ConfigTextarea ref="myTextareaConfig" name="My Textarea Config Input" validation={['required']} />
 ```
+![GUI.ConfigTextarea](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigTextarea.png)
 
-### Confirm (wrapped)
+### InputDatalist 
 ```js
-<GUI.Confirm  onConfirm={confirmFunction()} onCancel={cancelFunction()}/>
-```
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `message` | string | null | Confirm Message  |  
-| `width` | string | 500 | Confirm width  |  
-| `onConfirm` | function | null | OnConfirm callback function on confirm |  
-| `onCancel` | function | null | OnCancel callback function on cancel |  
-| `buttonTexts` | array | [0] = 'cancel' , [1] = 'ok' | Button text in confirm message |  
- 
- ### Full Confirm example
-```js
-<GUI.Confirm buttonTexts={['Accept', 'Cancel']} onConfirm={confirmFunction()} onCancel={cancelFunction()} />
-```
-
-### Datalist 
-```js
-<GUI.Datalist id={} options={}/>
+<GUI.InputDatalist id={} options={}/>
 ```
 
 | Attr | Type | Default | Description |      
@@ -197,13 +228,35 @@ constructor(props) {
 | `options` | array | null | An array with option item objects to display|  
 | `className` | string | null | Custom class |  
 
-#### Datalist Options item structure
+#### InputDatalist Options item structure
 ```js
 {
     value: 'my option1',
     id: '63a43aa4-29b5-4e84-b0d2-52de5adfd1ef'
 }
 ```
+
+### Full InputDataList example
+```js
+const items = [
+	{
+		id: "4eb0dba3ss-ce28-45f1-b753-ee705c667daf",
+		value: "apple"
+	},
+	{
+		id: "4e0dddba3-ce28-43f1-b753-ee705c667daf",
+		value: "anything!"
+	},
+	{
+		id: "4eb0db23a3-ce28-4511-b753-ee705c667daf",
+		value: "option 1"
+	}
+]
+
+<GUI.Input list={'123-23-009'} />
+<GUI.InputDataList id={'123-23-009'} items={items} />
+```
+![GUI.InputDataList](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.InputDataList.gif)
 
 ### DropMenu (wrapped)
 ```js           
@@ -213,6 +266,16 @@ constructor(props) {
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `items` | array | null | Array of DropMenu items. |  
+| `title` | string | null | Title of DropMenu items. |  
+| `customIcon` | element | null | Custom icon element. |  
+| `iconClass` | string | normal | Name of icon. Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/). |  
+| `iconSize` | string | null | Title of DropMenu items. |  
+| `align` | string | center | Align of DropMenu icon, left, center and right. |  
+| `width` | int | auto | Width of DropMenu. |  
+| `maxWidth` | int | 250 | Max width of DropMenu. |  
+| `maxHight` | int | 300 | Max hight of DropMenu. |  
+| `border` | boolean | true | Border of DropMenu. |  
+| `disabled` | boolean | false | . |  
 
 
 #### DropMenu item structure
@@ -229,27 +292,41 @@ constructor(props) {
 | Prop | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `iconClass` | string | null | Name of icon. Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/). |  
-| `content` | string or element | null | Can be a string or a element. Pass an element to override the default class |   
+| `content` | string or element | null | Can be a string or an element. Pass an element to override the default class |   
+| `disabled` | boolean | false | Disable the item |   
 | `onClick` | function | null | On click callback function for click on the whole item, returns react wrapped event | 
+| `className` | string | null | Custom class |  
 
-### Full dropmenu example
+### Full DropMenu example
 ```js
 const items = [
-    {
-      iconClass: 'rocket',
-      content: <MyCustomTitle text="title 1" />,
-      onClick: () => {
-        //Do Something 
-      }
-    },
-    {
-      iconClass: 'star',
-      content: 'My title',
-    }
+	{
+		iconClass: "network-1",
+		content: "dropmenu item content 1",
+		onClick: () => {
+			//Do Something.             
+		}
+	},
+	{
+		iconClass: "network-2",
+		content: "dropmenu item content 2",
+		disabled: true,
+		onClick: () => {
+			//Do Something.             
+		}
+	},
+	{
+		iconClass: "network-3",
+		content: "dropmenu item content 3",
+		onClick: () => {
+			//Do Something.             
+		}
+	}
 ]
-
+,
 <GUI.DropMenu items={items} />
 ```
+![GUI.DropMenu](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.DropMenu.gif)
 
 We create a dropmenu with two items. First item defines a custom component for it's title and an on click callback for the whole item. The second item defines a normal text content.
  
@@ -286,31 +363,27 @@ We create a dropmenu with two items. First item defines a custom component for i
 ### Full Gallery example
 ```js
 const items = [
-    {
-		original: 'PATH_TO_FULL_SIZE_IMAGE',
-	    thumbnail: 'PATH_TO_THUMBNAIL',
+	{
+		original: 'https://static.ewtest.infomaker.io/wp-content/uploads/sites/2/2017/03/22081303/icon-writer.png',
 		sizes: { width: '150px', height: '200px'},
 		description: 'IMAGE NUMBER 1',
 	},
 	{
-		original: 'PATH_TO_FULL_SIZE_IMAGE',
-	    thumbnail: 'PATH_TO_THUMBNAIL',
+		original: 'https://static.ewtest.infomaker.io/wp-content/uploads/sites/2/2017/03/22081344/icon-everyware.png',
 		description: 'IMAGE NUMBER 2',
 	},
 	{
-		embedUrl: 'VIDEO_URL',
+		embedUrl: 'https://www.youtube.com/embed/2ul5GTBYCd0',
 		description: 'VIDEO NUMBER 1',
-		video: true
-	},
-	{
-		embedUrl: 'VIDEO_URL',
-		description: 'VIDEO NUMBER 2',
 		video: true
 	}
 ]
-
-<GUI.Gallery items={items} />
+,
+<GUI.Wrapper style={{width: '100%', height: '500px'}}>
+	<GUI.Gallery items={items} />
+</GUI.Wrapper>
 ```
+![GUI.Gallery](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Gallery.gif)
 
 We create a gallery with two pictures and two videos. First two items display a nature pic, And the secound two item a nature videos from youtube.
 
@@ -326,6 +399,9 @@ We create a gallery with two pictures and two videos. First two items display a 
 | `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
 | `onClick` | function | null | OnClick callback function | 
 
+### Example 
+![GUI.Header](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Header.png)
+
 ### Heading
 ```js
 <GUI.Heading level="3" text="My h3 title" />
@@ -339,6 +415,12 @@ We create a gallery with two pictures and two videos. First two items display a 
 | `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
 | `onClick` | function | null | OnClick callback function | 
 
+### Example 
+```js
+<GUI.Heading level="3" text="My h3 title" />
+```
+![GUI.Heading](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Heading.png)
+
 ### HTML 
 ```js
 <GUI.HTML  htmlValue={__html} />
@@ -348,6 +430,14 @@ We create a gallery with two pictures and two videos. First two items display a 
 | --- | --- | --- | --- |    
 | `htmlValue` | string | null | Dangerously Set InnerHTML value |  
 | `className` | string | null | Custom class |  
+
+### Example
+```js
+const htmlValue = "<h1>Hi there!</h1>"
+
+<GUI.HTML htmlValue={htmlValue} />
+```
+![GUI.HTML](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.HTML.png)
 
 ### Icon
 ```js
@@ -364,6 +454,14 @@ We create a gallery with two pictures and two videos. First two items display a 
 | `size` | string | "normal" | Size of button, can be small", "normal", "large" | 
 | `color` | string | "white" | Color of icon and text, can be "black", "#333" | 
 
+### Icon Example
+```js
+<GUI.Icon iconClass="star" text="My star icon" iconColor={"gray"}/>
+<GUI.Icon iconClass="graph-bar" iconColor={"blue"}/>
+<GUI.Icon iconClass="cloud" text="My cloud icon" iconColor={"red"}/>
+```
+![GUI.Icon](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Icon.png)
+
 ### Iframe
 ```js
 <GUI.Iframe src={'my url src'} />
@@ -376,6 +474,14 @@ We create a gallery with two pictures and two videos. First two items display a 
 | `height` | string | 100% | The height for iframe |  
 | `className` | string | null | Custom class |  
 
+### Iframe Example
+```js
+const url = "https://www.infomaker.se/"
+,
+<GUI.Iframe src={url} height={"600px"}/>
+```
+![GUI.Iframe](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Iframe.gif)
+
 ### Img
 ```js
 <GUI.Img src={'my url img'} />
@@ -386,6 +492,14 @@ We create a gallery with two pictures and two videos. First two items display a 
 | `width` | string | 100% | The width for image |  
 | `height` | string | 100% | The height for image |  
 | `className` | string | null | Custom class |  
+
+### Img Example 
+```js
+const url = "https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/Infomaker+logo.png"
+,
+<GUI.Img src={url} />
+```
+![GUI.Img](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Img.png)
 
 ### Input
 ```js
@@ -403,6 +517,13 @@ We create a gallery with two pictures and two videos. First two items display a 
 | `disabled` | boolean | false | If input should be disabled |  
 | `autoFocus` | boolean | false | Boolean if input should get focus on render | 
 
+
+### Input Example 
+```js
+<GUI.Input placeholder="My input placeholder text" onChange={value => {console.log(value)}} />
+```
+![GUI.Input](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Input.png)
+
 ### Label
 ```js
 <GUI.Label className="custom class" htmlFor={htmlForValue} text={myText} />
@@ -413,6 +534,14 @@ We create a gallery with two pictures and two videos. First two items display a 
 | `text` | string | null | Label text | 
 | `htmlFor` | string | null | HtmlFor value |   
 | `className` | string | null | Custom class | 
+
+### Label Example 
+```js
+const myText = "My label text"
+,
+<GUI.Label htmlFor={'1233009'} text={myText} />
+```
+![GUI.Label](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Label.png)
 
 ### List
 ```js
@@ -460,6 +589,8 @@ const items = [{
 <GUI.List items={items} />
 ```
 
+![GUI.List](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.List.png)
+
 We create a list with two items. First item defines a custom component for it's title and an on click callback for the whole item. The second item defines a custom content component with it's own on click callback. Second item misses an id, so we create a new uuid and assign that as an id.
 
 ### Dropdown (wrapped)
@@ -471,14 +602,59 @@ We create a list with two items. First item defines a custom component for it's 
 | --- | --- | --- | --- |    
 | `items` | array | null | Array of items. |  
 | `selectedItem` | object | null | One of the items in the items array, will be selected at start. |  
+| `maxHeight` | int | 300 | Max height for the drop down list. |  
+| `filterable` | boolean | false | Filter the DropDown items. |
 
 #### Dropdown item structure
 ```js
 {
     id: "4eb0dba3-ce28-45f1-b753-ee705c667daf",
+    iconClass: "network-1",
+    iconSize: "large",
+    style: {
+      color: 'gray'  
+    },
     content: "dropdown item value"
 }
 ```
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `iconClass` | string | null | Icon class for the item. |  
+| `iconSize` | string | small | Icon size for the item. |  
+| `style` | object | null | To style the item's icon. |  
+
+### Full DropDown example
+```js
+const items = [
+		{
+			id: "4eb0dba3-ce28-45f1-b753-ee705c667daf",
+			iconClass: "network-1",
+			content: "Dropdown item 1",
+			style: {
+				color: 'gray'
+			}
+		},
+		{
+			id: "4eb0dba3-ce28-43f1-b753-ee705c667daf",
+			iconClass: "network-2",
+			content: "Dropdown item 2",
+			style: {
+				color: 'red'
+			}
+		},
+		{
+			id: "4eb0dba3-ce28-4511-b753-ee705c667daf",
+			iconClass: "network-3",
+			content: "Dropdown item 3",
+			style: {
+				color: 'blue'
+			}
+		}
+	]
+
+<GUI.DropDown items={items} />
+```
+![GUI.DropDown](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.DropDown.gif)
 
 ### Menu (wrapped)
 ```js
@@ -488,7 +664,7 @@ We create a list with two items. First item defines a custom component for it's 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `items` | array | null | List items to render inside menu |  
-| `iconClass` | string | null | Custom icon class | 
+| `iconClass` | string | null | Name of icon. Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/). | 
 | `showText` | boolean | false | Show or hide text prop |  
 | `link` | string | null | Link url text |  
 | `className` | string | null | Custom class |  
@@ -504,21 +680,27 @@ We create a list with two items. First item defines a custom component for it's 
 ### Full menu example
 ```js
 const items = [
-    {
-        iconClass: 'rocket',
-        text: 'My title text',
-        link: 'www.google.com',
-        showText: true
-    },
-    {
-        iconClass: 'star',
-        text: 'Title 2',
-        showText: false,
-    }
+	{
+		iconClass: 'rocket',
+		iconColor: 'black',
+		text: 'My title text',
+		link: 'https://www.infomaker.se',
+		showText: true,
+		id: '123'
+	},
+	{
+		iconClass: 'star',
+		iconColor: 'black',
+		text: 'Title 2',
+		link: 'https://www.google.se',
+		showText: true,
+		id: '321'
+	}
 ]
-
+,
 <GUI.Menu items={items} />
 ```
+![GUI.Menu](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Menu.png)
 
 ### Paragraph
 ```js
@@ -530,6 +712,12 @@ const items = [
 | `text` | string | null | Paragraph text, Will try to use children content if text attribute is omitted. Children content should only contain text and no html | 
 | `className` | string | null | Custom class | 
 | `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
+
+### Paragraph Example 
+```js
+<GUI.Paragraph text="My paragraph text" />
+```
+![GUI.Paragraph](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Paragraph.png)
 
 ### Paragraph example with children content instead of text attribute
 ```js
@@ -558,6 +746,16 @@ const items = [
     // Section content
 </GUI.Section>
 ```
+### Full Section example
+```js
+const myButtons =  [
+	<GUI.Button text="first button" />,
+	<GUI.Button text="second button" />
+]
+,
+<GUI.Section title="my-section" buttons={myButtons} />
+```
+![GUI.Section](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Section.png)
 
 ### Span
 ```js
