@@ -767,6 +767,12 @@ const myButtons =  [
 | `text` | string | null | Span text |  
 | `className` | string | null | Custom class | 
 
+### Span Example
+```js
+<GUI.Span text="my-span" />
+```
+![GUI.Span](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Span.png)
+
 ### SwitchButton (wrapped)
 ```js
 <GUI.SwitchButton onChange={checked => {}} />
@@ -775,9 +781,21 @@ const myButtons =  [
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `onChange` | function | null | On change callback function |  
+| `label` | string or object | null | SwitchButton title |  
 | `className` | string | null | Custom class |  
 
-### Textarea 
+### Full SwitchButton example
+```js
+const myLabel = {
+    left: 'Disable',
+    right: 'Enable'
+}
+,
+<GUI.SwitchButton label={myLabel} />
+```
+![GUI.SwitchButton](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.SwitchButton.gif)
+
+### Textarea
 ```js
 <GUI.Textarea onChange={myFunction()} />
 ```
@@ -786,6 +804,9 @@ const myButtons =  [
 | --- | --- | --- | --- |    
 | `onChange` | function | null | OnChange callback function |  
 | `className` | string | null | Custom class |  
+
+### Textarea example
+![GUI.Textarea](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Textarea.png)
 
 ### Title
 ```js
@@ -798,9 +819,12 @@ const myButtons =  [
 | `className` | string | null | Custom class | 
 | `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
 
+### Title example
+![GUI.Title](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Title.png)
+
 ### WidgetButton (wrapped)
 ```js
-<GUI.WidgetButton text="My button" onClick={() => {}} />
+<GUI.WidgetButton text="My button" />
 ```
 
 | Attr | Type | Default | Description |      
@@ -809,6 +833,9 @@ const myButtons =  [
 | `text` | string | null | Icon text, will render a span text for the icon if declared |  
 | `className` | string | null | Custom class |  
 | `disabled` | boolean | false | If button should be disabled | 
+
+### WidgetButton example
+![GUI.WidgetButton](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.WidgetButton.png)
 
 ### Wrapper
 ```js
