@@ -16,6 +16,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [config dropDown](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configdropdown-wrapped)
 * [config input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configinput-wrapped)
 * [config password](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configpassword-wrapped)
+* [config switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configswitchbutton-wrapped)
 * [config textarea](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configtextarea-wrapped)
 * [confirm](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#confirm-wrapped)
 * [drop down](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#dropdown-wrapped)
@@ -191,6 +192,31 @@ constructor(props) {
 <GUI.ConfigPassword ref="myPasswordConfig" name="My Password Config Input" validation={['required']} />
 ```
 ![GUI.ConfigPassword](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigPassword.png)
+
+### ConfigSwitchButton (wrapped)
+```js
+<GUI.ConfigSwitchButton ref="configRef" label="Config SwitchButton" />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `ref` | string | null | Reference to config switch button Key |  
+| `name` | string or object | null | Config label text, {left: 'left text', right: 'right text'} |  
+| `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
+ 
+ ### Full ConfigSwitchButton example
+```js
+constructor(props) {
+	super(props)
+	this.state = {
+		myConfig: props.config.mySwitchButtonConfig
+	}
+}
+,
+<GUI.ConfigSwitchButton ref="mySwitchButtonConfig" label="My SwitchButton Config Input" validation={['required']} />
+```
+![GUI.ConfigSwitchButton](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigSwitchButton.png)
+
 
 ### ConfigTextarea (wrapped)
 ```js
