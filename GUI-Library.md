@@ -64,7 +64,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | `primary` | boolean | false | Button will get the primary action style  | 
 | `warning` | boolean | false | Button will get the warning style  |    
 
-### Example
+### Button example
 ![GUI.Button](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Button.png)
 *If none of submit or reset is declared button will render as a normal button. If both submit and reset is declared button will be rendered as a submit button.*  
 
@@ -80,7 +80,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | `label` | string | null | Will render a label component |   
 | `inline` | boolean | false | For display inline |   
 
-### Example
+### Checkbox example
 ![GUI.Checkbox](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Checkbox.png)
 
 ### ConfigCheckbox (wrapped)
@@ -137,7 +137,7 @@ const items = [
         iconClass: 'star',
         iconSize: 'normal',
         content: 'My content 2',
-        id: '11225566,
+        id: '11225566
     }
 ]
 ,
@@ -399,7 +399,7 @@ We create a gallery with two pictures and two videos. First two items display a 
 | `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
 | `onClick` | function | null | OnClick callback function | 
 
-### Example 
+### example 
 ![GUI.Header](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Header.png)
 
 ### Heading
@@ -415,7 +415,7 @@ We create a gallery with two pictures and two videos. First two items display a 
 | `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
 | `onClick` | function | null | OnClick callback function | 
 
-### Example 
+### example 
 ```js
 <GUI.Heading level="3" text="My h3 title" />
 ```
@@ -431,7 +431,7 @@ We create a gallery with two pictures and two videos. First two items display a 
 | `htmlValue` | string | null | Dangerously Set InnerHTML value |  
 | `className` | string | null | Custom class |  
 
-### Example
+### example
 ```js
 const htmlValue = "<h1>Hi there!</h1>"
 
@@ -454,7 +454,7 @@ const htmlValue = "<h1>Hi there!</h1>"
 | `size` | string | "normal" | Size of button, can be small", "normal", "large" | 
 | `color` | string | "white" | Color of icon and text, can be "black", "#333" | 
 
-### Icon Example
+### Icon example
 ```js
 <GUI.Icon iconClass="star" text="My star icon" iconColor={"gray"}/>
 <GUI.Icon iconClass="graph-bar" iconColor={"blue"}/>
@@ -474,7 +474,7 @@ const htmlValue = "<h1>Hi there!</h1>"
 | `height` | string | 100% | The height for iframe |  
 | `className` | string | null | Custom class |  
 
-### Iframe Example
+### Iframe example
 ```js
 const url = "https://www.infomaker.se/"
 ,
@@ -493,7 +493,7 @@ const url = "https://www.infomaker.se/"
 | `height` | string | 100% | The height for image |  
 | `className` | string | null | Custom class |  
 
-### Img Example 
+### Img example 
 ```js
 const url = "https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/Infomaker+logo.png"
 ,
@@ -518,7 +518,7 @@ const url = "https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshot
 | `autoFocus` | boolean | false | Boolean if input should get focus on render | 
 
 
-### Input Example 
+### Input example 
 ```js
 <GUI.Input placeholder="My input placeholder text" onChange={value => {console.log(value)}} />
 ```
@@ -535,7 +535,7 @@ const url = "https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshot
 | `htmlFor` | string | null | HtmlFor value |   
 | `className` | string | null | Custom class | 
 
-### Label Example 
+### Label example 
 ```js
 const myText = "My label text"
 ,
@@ -713,7 +713,7 @@ const items = [
 | `className` | string | null | Custom class | 
 | `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
 
-### Paragraph Example 
+### Paragraph example 
 ```js
 <GUI.Paragraph text="My paragraph text" />
 ```
@@ -767,7 +767,7 @@ const myButtons =  [
 | `text` | string | null | Span text |  
 | `className` | string | null | Custom class | 
 
-### Span Example
+### Span example
 ```js
 <GUI.Span text="my-span" />
 ```
