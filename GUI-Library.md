@@ -105,6 +105,7 @@ constructor(props) {
 ,
 <GUI.ConfigCheckbox ref="myCheckboxConfig" label="My Checkbox Config" />
 ```
+![GUI.ConfigCheckbox](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigCheckbox.png)
 
 ### ConfigDropDown (wrapped)
 ```js
@@ -128,22 +129,23 @@ constructor(props) {
 }
 
 const items = [
-    {
-        iconClass: 'rocket',
-        iconSize: 'large',
-        content: 'My content 1',
-        id: '22334455'
-    },
-    {
-        iconClass: 'star',
-        iconSize: 'normal',
-        content: 'My content 2',
-        id: '11225566
-    }
+   {
+		iconClass: 'rocket',
+		iconColor: 'gray',
+		content: 'My content 1',
+		id: '22334455'
+	},
+	{
+		iconClass: 'star',
+		iconColor: 'gray',
+		content: 'My content 2',
+		id: '1235544'
+	}
 ]
 ,
 <GUI.ConfigDropDown ref="myDropDownConfig" items={items} />
 ```
+![GUI.ConfigDropDown](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigDropDown.gif)
 
 ### ConfigInput (wrapped)
 ```js
@@ -425,7 +427,7 @@ We create a gallery with two pictures and two videos. First two items display a 
 | `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
 | `onClick` | function | null | OnClick callback function | 
 
-### example 
+### Header example 
 ![GUI.Header](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Header.png)
 
 ### Heading
@@ -441,7 +443,7 @@ We create a gallery with two pictures and two videos. First two items display a 
 | `direction` | string | "ltr" | Text direction, can be "ltr", "rtl" | 
 | `onClick` | function | null | OnClick callback function | 
 
-### example 
+### Heading example 
 ```js
 <GUI.Heading level="3" text="My h3 title" />
 ```
@@ -457,7 +459,7 @@ We create a gallery with two pictures and two videos. First two items display a 
 | `htmlValue` | string | null | Dangerously Set InnerHTML value |  
 | `className` | string | null | Custom class |  
 
-### example
+### HTML example
 ```js
 const htmlValue = "<h1>Hi there!</h1>"
 
@@ -602,13 +604,12 @@ const myText = "My label text"
 ```js
 const items = [{
     id: "e797cee6-a632-4a2f-80a2-84ccf598038e",
-    title: <MyCustomTitle text="title 1" />,
-    content: "content 1",
-    image: { src: "list-item-image.png" }
+    title: 'Title 1',
+    content: "content 1"
 }, {
     id: "b9017dd2-1348-4674-9b54-d7be12d18e2a",
     title: "title 2",
-    content: <MyCustomContent text="content 2" onClick={() => {}} />,
+    content: <GUI.Header text="content 2" onClick={() => {}} />,
     image: { src: "list-item-image.png" }
 }]
 
