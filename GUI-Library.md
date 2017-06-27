@@ -8,6 +8,8 @@ const GUI = Dashboard.GUI
 ## Wrapped GUI components
 A wrapped GUI component is a component that is wrapped by an extra element. This is to support components to render for example Icons or other children content inside of them. A wrapped component is marked with (wrapped) in the following documentation.
 
+## All GUI components are tested and works well 😉
+
 ## GUI components  
 
 * [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
@@ -94,7 +96,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | `ref` | string | null | Reference to config checkbox Key |  
 | `label` | string | null | Config name text |  
  
- ### Full ConfigCheckbox example
+### Full ConfigCheckbox example
 ```js
 constructor(props) {
 	super(props)
@@ -119,7 +121,7 @@ constructor(props) {
 | `onSelect` | function | null | Return selected item. |  
 | `selectedItem` | object | null | One of the items in the items array, will be selected at start. |  
  
- ### Full ConfigDropDown example
+### Full ConfigDropDown example
 ```js
 constructor(props) {
 	super(props)
@@ -158,7 +160,7 @@ const items = [
 | `name` | string | null | Config name text |  
 | `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
  
- ### Full ConfigInput example
+### Full ConfigInput example
 ```js
 constructor(props) {
 	super(props)
@@ -182,7 +184,7 @@ constructor(props) {
 | `name` | string | null | Config name text |  
 | `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
  
- ### Full ConfigPassword example
+### Full ConfigPassword example
 ```js
 constructor(props) {
 	super(props)
@@ -206,7 +208,7 @@ constructor(props) {
 | `name` | string or object | null | Config label text, {left: 'left text', right: 'right text'} |  
 | `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
  
- ### Full ConfigSwitchButton example
+### Full ConfigSwitchButton example
 ```js
 constructor(props) {
 	super(props)
