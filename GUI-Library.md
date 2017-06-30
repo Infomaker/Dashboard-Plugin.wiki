@@ -31,7 +31,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
 * [img](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#img)
 * [input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#input)
-* [input data list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#inputdatalist)
+* [data list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#datalist)
 * [label](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#label)
 * [list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list)
 * [menu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#menu-wrapped)
@@ -247,9 +247,9 @@ constructor(props) {
 ```
 ![GUI.ConfigTextarea](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigTextarea.png)
 
-### InputDatalist 
+### Datalist 
 ```js
-<GUI.InputDatalist id={} options={}/>
+<GUI.Datalist id={} options={}/>
 ```
 
 | Attr | Type | Default | Description |      
@@ -258,7 +258,7 @@ constructor(props) {
 | `options` | array | null | An array with option item objects to display|  
 | `className` | string | null | Custom class |  
 
-#### InputDatalist Options item structure
+#### Datalist Options item structure
 ```js
 {
     value: 'my option1',
@@ -266,7 +266,7 @@ constructor(props) {
 }
 ```
 
-### Full InputDataList example
+### Full DataList example
 ```js
 const items = [
 	{
@@ -284,9 +284,9 @@ const items = [
 ]
 
 <GUI.Input list={'123-23-009'} />
-<GUI.InputDataList id={'123-23-009'} items={items} />
+<GUI.DataList id={'123-23-009'} items={items} />
 ```
-![GUI.InputDataList](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.InputDataList.gif)
+![GUI.DataList](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.DataList.gif)
 
 ### DropMenu (wrapped)
 ```js           
