@@ -526,7 +526,8 @@ const url = "https://www.infomaker.se/"
 ### Img example 
 ```js
 const url = "https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/Infomaker+logo.png"
-,
+```
+```js
 <GUI.Img src={url} />
 ```
 ![GUI.Img](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Img.png)
