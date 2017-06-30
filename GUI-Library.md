@@ -104,7 +104,7 @@ constructor(props) {
 		myConfig: props.config.myCheckboxConfig
 	}
 }
-,
+
 <GUI.ConfigCheckbox ref="myCheckboxConfig" label="My Checkbox Config" />
 ```
 ![GUI.ConfigCheckbox](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigCheckbox.png)
@@ -144,7 +144,7 @@ const items = [
 		id: '1235544'
 	}
 ]
-,
+
 <GUI.ConfigDropDown ref="myDropDownConfig" items={items} />
 ```
 ![GUI.ConfigDropDown](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigDropDown.gif)
@@ -168,7 +168,7 @@ constructor(props) {
 		myConfig: props.config.myConfig
 	}
 }
-,
+
 <GUI.ConfigInput ref="myConfig" name="My Config Input" validation={['required']} />
 ```
 ![GUI.ConfigInput](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigInput.png)
@@ -192,7 +192,7 @@ constructor(props) {
 		myConfig: props.config.myPasswordConfig
 	}
 }
-,
+
 <GUI.ConfigPassword ref="myPasswordConfig" name="My Password Config Input" validation={['required']} />
 ```
 ![GUI.ConfigPassword](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigPassword.png)
@@ -216,7 +216,7 @@ constructor(props) {
 		myConfig: props.config.mySwitchButtonConfig
 	}
 }
-,
+
 <GUI.ConfigSwitchButton ref="mySwitchButtonConfig" label="My SwitchButton Config Input" validation={['required']} />
 ```
 ![GUI.ConfigSwitchButton](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigSwitchButton.png)
@@ -242,7 +242,7 @@ constructor(props) {
 		myConfig: props.config.myTextareaConfig
 	}
 }
-,
+
 <GUI.ConfigTextarea ref="myTextareaConfig" name="My Textarea Config Input" validation={['required']} />
 ```
 ![GUI.ConfigTextarea](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigTextarea.png)
@@ -353,7 +353,7 @@ const items = [
 		}
 	}
 ]
-,
+
 <GUI.DropMenu items={items} />
 ```
 ![GUI.DropMenu](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.DropMenu.gif)
@@ -408,7 +408,7 @@ const items = [
 		video: true
 	}
 ]
-,
+
 <GUI.Wrapper style={{width: '100%', height: '500px'}}>
 	<GUI.Gallery items={items} />
 </GUI.Wrapper>
@@ -507,7 +507,7 @@ const htmlValue = "<h1>Hi there!</h1>"
 ### Iframe example
 ```js
 const url = "https://www.infomaker.se/"
-,
+
 <GUI.Iframe src={url} height={"600px"}/>
 ```
 ![GUI.Iframe](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Iframe.gif)
@@ -568,7 +568,7 @@ const url = "https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshot
 ### Label example 
 ```js
 const myText = "My label text"
-,
+
 <GUI.Label htmlFor={'1233009'} text={myText} />
 ```
 ![GUI.Label](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Label.png)
@@ -726,7 +726,7 @@ const items = [
 		id: '321'
 	}
 ]
-,
+
 <GUI.Menu items={items} />
 ```
 ![GUI.Menu](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Menu.png)
@@ -781,7 +781,7 @@ const myButtons =  [
 	<GUI.Button text="first button" />,
 	<GUI.Button text="second button" />
 ]
-,
+
 <GUI.Section title="my-section" buttons={myButtons} />
 ```
 ![GUI.Section](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Section.png)
@@ -819,7 +819,7 @@ const myLabel = {
     left: 'Disable',
     right: 'Enable'
 }
-,
+
 <GUI.SwitchButton label={myLabel} />
 ```
 ![GUI.SwitchButton](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.SwitchButton.gif)
