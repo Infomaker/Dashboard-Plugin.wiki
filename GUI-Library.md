@@ -266,7 +266,7 @@ constructor(props) {
 }
 ```
 
-### Full DataList example
+### Full Datalist example
 ```js
 const items = [
 	{
@@ -284,9 +284,9 @@ const items = [
 ]
 
 <GUI.Input list={'123-23-009'} />
-<GUI.DataList id={'123-23-009'} items={items} />
+<GUI.Datalist id={'123-23-009'} options={items} />
 ```
-![GUI.DataList](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.DataList.gif)
+![GUI.Datalist](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Datalist.gif)
 
 ### DropMenu (wrapped)
 ```js           
