@@ -8,8 +8,6 @@ const GUI = Dashboard.GUI
 ## Wrapped GUI components
 A wrapped GUI component is a component that is wrapped by an extra element. This is to support components to render for example Icons or other children content inside of them. A wrapped component is marked with (wrapped) in the following documentation.
 
-## All GUI components are tested and works well 😉
-
 ## GUI components  
 
 * [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
