@@ -376,7 +376,7 @@ We create a dropmenu with two items. First item defines a custom component for i
 	thumbnail: 'PATH_TO_THUMBNAIL',
 	description: 'Optional description...',
 	sizes: { width: '200px', height: '150px'}
-},
+}
 ```
 
 | Prop | Type | Default | Description |      
