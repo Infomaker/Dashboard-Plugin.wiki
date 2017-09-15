@@ -18,7 +18,8 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [config password](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configpassword-wrapped)
 * [config switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configswitchbutton-wrapped)
 * [config textarea](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configtextarea-wrapped)
-* [confirm](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#confirm-wrapped)
+* [data list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#datalist)
+* [date picker](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#datepicker)
 * [drop down](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#dropdown-wrapped)
 * [drop menu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#dropmenu-wrapped)
 * [gallery](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#gallery-wrapped)
@@ -29,7 +30,6 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
 * [img](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#img)
 * [input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#input)
-* [data list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#datalist)
 * [label](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#label)
 * [list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list)
 * [menu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#menu-wrapped)
@@ -39,8 +39,11 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [span](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#span)
 * [switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
 * [textarea](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#textarea)
+* [text button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#textbutton)
 * [title](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#title)
+* [upload button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#uploadbutton-wrapped)
 * [widget button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#widgetbutton-wrapped)
+* [widget icon](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#widgeticon-wrapped)
 * [wrapper](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#wrapper)
 
 ## GUI helpers
@@ -285,6 +288,12 @@ const items = [
 <GUI.Datalist id={'123-23-009'} options={items} />
 ```
 ![GUI.Datalist](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Datalist.gif)
+
+### DatePicker (wrapped)
+```js           
+<GUI.DatePicker />
+```
+![GUI.DatePicker](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.DatePicker.gif)
 
 ### DropMenu (wrapped)
 ```js           
@@ -835,6 +844,14 @@ const myLabel = {
 ### Textarea example
 ![GUI.Textarea](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Textarea.png)
 
+### TextButton
+```js
+<GUI.TextButton text={'Text Button Only'} onClick={() => {/* Do something... */} />
+```
+
+### Textarea example
+![GUI.TextButton](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.TextButton.png)
+
 ### Title
 ```js
 <GUI.Title text="My h1 title" />
@@ -848,6 +865,31 @@ const myLabel = {
 
 ### Title example
 ![GUI.Title](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Title.png)
+
+### UploadButton (wrapped)
+```js
+<GUI.UploadButton text='Upload file' size='large' onSuccess={file => /* Do something with the file */} onError={err => console.log(err)}/>
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `onSuccess` | function | null | On file uploaded success callback, return uploaded file |   
+| `onError` | function | null | On error file uploaded event callback, return the error |   
+| `parseJson` | boolean | false | If the file has a json format | 
+| `text` | string | null | UploadButton text to display |  
+| `size` | string | normal | Upload Button size |  
+| `className` | string | null | Custom class |  
+| `disabled` | boolean | false | If button should be disabled | 
+
+### UploadButton example
+```js
+...
+    <GUI.UploadButton text='Upload file' size='large' onSuccess={file => this.setState({imgSrc: file})}/>
+    <GUI.Img src={this.state.imgSrc} width='300px' height='300px'/>
+...
+```
+![GUI.UploadButton](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.UploadButton.gif)
+
 
 ### WidgetButton (wrapped)
 ```js
@@ -864,6 +906,25 @@ const myLabel = {
 ### WidgetButton example
 ![GUI.WidgetButton](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.WidgetButton.png)
 
+### WidgetIcon (wrapped)
+```js
+<GUI.WidgetIcon iconClass={'my-icon-class'}/>
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `iconClass` | string | normal | Name of icon. Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/). |
+| `onClick` | function | null | On click callback function |
+| `style` | object | null | Style that will be applied to the button |
+
+### WidgetIcon example
+```js
+    <GUI.WidgetIcon iconClass={'store'} iconColor={'red'} />
+	<GUI.WidgetIcon iconClass={'web'} iconColor={'black'} />
+	<GUI.WidgetIcon iconClass={'shopping-bag'} iconColor={'gray'} />
+```
+![GUI.WidgetIcon](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.WidgetIcon.png)
+
 ### Wrapper
 ```js
 <GUI.Wrapper>
@@ -874,9 +935,11 @@ const myLabel = {
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `onClick` | function | null | On click callback function |
-| `style` | object | null | Style that will be applied to the wrapper.
+| `style` | object | null | Style that will be applied to the wrapper. |
 
 Use Wrapper to wrap your content when your return multiple children in a render return statement. It is also possible to pass a style object to style the wrapper with, and by this way affect the children.
+
+
 
 ## GUI Helpers
 
