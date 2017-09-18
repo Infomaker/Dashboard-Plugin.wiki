@@ -13,6 +13,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
 * [checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#checkbox)
 * [config checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configcheckbox-wrapped)
+* [config editor](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configeditor-wrapped)
 * [config dropDown](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configdropdown-wrapped)
 * [config input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configinput-wrapped)
 * [config password](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configpassword-wrapped)
@@ -149,6 +150,47 @@ const items = [
 <GUI.ConfigDropDown ref="myDropDownConfig" items={items} />
 ```
 ![GUI.ConfigDropDown](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigDropDown.gif)
+
+### ConfigEditor (wrapped)
+```js
+<GUI.ConfigEditor /> 
+```
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `options` | object | ConfigEditor options | Editor options like theme fontSize and language | 
+| `height` | number | 700 | The hight of the editor in pixles 'px' | 
+| `value` | string | null | The value: `code` for the editor, will be the defualt when the editor Did Mount | 
+| `onChange` | function | null | On change callback function | 
+| `editorWillMount` | function | null | Callback function when the editor Will Mount | 
+| `editorDidMount` | function | null | Callback function when the editor Did Mount | 
+
+#### ConfigEditor Options
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `theme` | string | 'vs' | The editor theme, available Light: `vs`, Dark: `vs-dark`|  
+| `fontSize` | number | 18 | The font size in the editor |  
+
+>| `language` | string | 'json' | The editor language, no languages supported else json right now |  
+ 
+### Full ConfigEditor example
+```js
+...
+const options = {
+    theme: 'vs',
+    fontSize: 20
+}
+...
+<GUI.ConfigEditor
+    options={options}
+    value={this.state.myConfig}
+    onChange={value => this.setState({myConfig: value})}
+    height={500}
+    editorWillMount={() => {/* Do something before mounting */}}
+    editorDidMount={() => {/* Do something after mounting */}}
+/>
+```
+![GUI.ConfigEditor](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigEditor.gif)
 
 ### ConfigInput (wrapped)
 ```js
