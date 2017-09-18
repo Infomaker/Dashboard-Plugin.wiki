@@ -159,7 +159,7 @@ const items = [
 | --- | --- | --- | --- |    
 | `options` | object | ConfigEditor options | Editor options like theme fontSize and language | 
 | `height` | number | 700 | The hight of the editor in pixles 'px' | 
-| `value` | string | null | The value: `code` for the editor, will be the defualt when the editor Did Mount | 
+| `value` | string | null | The value: `code` for the editor, will be the default when the editor Did Mount | 
 | `onChange` | function | null | On change callback function | 
 | `editorWillMount` | function | null | Callback function when the editor Will Mount | 
 | `editorDidMount` | function | null | Callback function when the editor Did Mount | 
