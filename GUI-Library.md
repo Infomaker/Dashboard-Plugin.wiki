@@ -153,10 +153,11 @@ const items = [
 
 ### ConfigEditor (wrapped)
 ```js
-<GUI.ConfigEditor /> 
+<GUI.ConfigEditor ref="configEditorRef"/> 
 ```
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
+| `ref` | string | null | Reference to config Key | 
 | `width` | string | '100%' | The hight of the editor 'px'||'%' | 
 | `height` | string | '700px' | The hight of the editor 'px'||'%' | 
 | `className` | string | null | Custom class | 
