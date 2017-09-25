@@ -162,7 +162,7 @@ const items = [
 | `className` | string | null | Custom class | 
  
 ### ConfigEditor example
-![GUI.ConfigEditor](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigEditor.gif)
+![GUI.ConfigEditor](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigEditor.png)
 
 ### ConfigInput (wrapped)
 ```js
