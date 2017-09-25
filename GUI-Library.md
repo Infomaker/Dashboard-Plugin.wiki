@@ -157,39 +157,11 @@ const items = [
 ```
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `options` | object | ConfigEditor options | Editor options like theme fontSize and language | 
-| `height` | number | 700 | The hight of the editor in pixles 'px' | 
-| `value` | string | null | The value: `code` for the editor, will be the default when the editor Did Mount | 
-| `onChange` | function | null | On change callback function | 
-| `editorWillMount` | function | null | Callback function when the editor Will Mount | 
-| `editorDidMount` | function | null | Callback function when the editor Did Mount | 
-
-#### ConfigEditor Options
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `theme` | string | 'vs' | The editor theme, available Light: `vs`, Dark: `vs-dark`|  
-| `fontSize` | number | 18 | The font size in the editor |  
-
->| `language` | string | 'json' | The editor language, no languages supported else json right now |  
+| `width` | string | '100%' | The hight of the editor 'px'||'%' | 
+| `height` | string | '700px' | The hight of the editor 'px'||'%' | 
+| `className` | string | null | Custom class | 
  
-### Full ConfigEditor example
-```js
-...
-const options = {
-    theme: 'vs',
-    fontSize: 20
-}
-...
-<GUI.ConfigEditor
-    options={options}
-    value={this.state.myConfig}
-    onChange={value => this.setState({myConfig: value})}
-    height={500}
-    editorWillMount={() => {/* Do something before mounting */}}
-    editorDidMount={() => {/* Do something after mounting */}}
-/>
-```
+### ConfigEditor example
 ![GUI.ConfigEditor](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigEditor.gif)
 
 ### ConfigInput (wrapped)
