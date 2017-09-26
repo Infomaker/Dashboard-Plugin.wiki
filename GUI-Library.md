@@ -158,8 +158,8 @@ const items = [
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `ref` | string | null | Reference to config Key | 
-| `width` | string | '100%' | The hight of the editor 'px'||'%' | 
-| `height` | string | '700px' | The hight of the editor 'px'||'%' | 
+| `width` | string | '100%' | The hight of the editor. 'px' or '%' | 
+| `height` | string | '700px' | The hight of the editor. 'px' or '%' | 
 | `className` | string | null | Custom class | 
  
 ### ConfigEditor example
