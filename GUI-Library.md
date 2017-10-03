@@ -308,6 +308,12 @@ const items = [
 ```js           
 <GUI.DatePicker />
 ```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `className` | string | null | Custom class | 
+| `onChange` | function | null | On change callback function. Returns current value | 
+
 ![GUI.DatePicker](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.DatePicker.gif)
 
 ### DropMenu (wrapped)
@@ -324,8 +330,9 @@ const items = [
 | `iconSize` | string | null | Title of DropMenu items. |  
 | `align` | string | center | Align of DropMenu icon, left, center and right. |  
 | `width` | int | auto | Width of DropMenu. |  
-| `maxWidth` | int | 250 | Max width of DropMenu. |  
-| `maxHight` | int | 300 | Max hight of DropMenu. |  
+| `height` | string | auto | Height of DropMenu, 'to-bottom' or 'auto' |  
+| `maxWidth` | int | 700 | Max width of DropMenu. |  
+| `maxHight` | int | 300 | Max hight of DropMenu, will be ignored if the height='to-bottom' |  
 | `border` | boolean | true | Border of DropMenu. |  
 | `disabled` | boolean | false | . |  
 
@@ -776,6 +783,40 @@ const items = [
    My paragraph <strong>text</strong>
 <GUI.Paragraph>
 ```
+
+### Popover (wrapped)
+```js           
+<GUI.Popover  />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |
+| `content` | element | null | Custom element or a react compnent to be rendered in the popover. |  
+| `trigger` | element | <GUI.Icon /> | To trigger a custom element or a react compnent to display a popover. |  
+| `arrow` | boolean | true | Display arrow with the popover. |  
+| `hold` | boolean - object | false | An hold functionality to display the popover after hold on the trigger. defualt timeout = 500 ms, hold={{timeout: 2000}} |  
+| `onClick` | function | null | OnClick callback function. | 
+| `align` | string | center | Align of Popover icon, left, center and right. |  
+| `width` | int | auto | Width of Popover. |  
+| `height` | string | auto | Height of Popover, 'to-bottom' or 'auto' |  
+| `maxWidth` | int | 700 | Max width of Popover. |  
+| `maxHight` | int | 300 | Max hight of Popover, will be ignored if the height='to-bottom' |  
+| `border` | boolean | true | Border of Popover. |
+
+### Full Popover example
+```js
+<GUI.Popover content={<MyCustomContentComponent />} trigger={<MyCustomTriggerComponent />} hold={{timeout: 300}} arrow={false} />
+```
+##### Popover (hold)
+
+> Click and hold the trigger to dipslay popover
+
+![GUI.Popover-hold](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Popover-hold.gif)
+##### Popover (hover)
+
+> Hover the trigger to dipslay popover
+
+![GUI.Popover-hover](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Popover-hover.gif)
 
 ### Section
 ```js
