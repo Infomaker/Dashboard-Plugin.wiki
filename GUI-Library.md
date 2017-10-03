@@ -804,17 +804,18 @@ const items = [
 | `maxHight` | int | 300 | Max hight of Popover, will be ignored if the height='to-bottom' |  
 | `border` | boolean | true | Border of Popover. |
 
-### Full Popover example
+## Full Popover example
+#### Popover (hold)
 ```js
-<GUI.Popover content={<MyCustomContentComponent />} trigger={<MyCustomTriggerComponent />} hold={{timeout: 300}} arrow={false} />
+<GUI.Popover content={<MyCustomImportComponent />} trigger={<MyCustomPlusIcon />} hold={{timeout: 300}} arrow={false} />
 ```
-##### Popover (hold)
-
 > Click and hold the trigger to dipslay popover
 
 ![GUI.Popover-hold](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Popover-hold.gif)
-##### Popover (hover)
-
+#### Popover (hover)
+```js
+<GUI.Popover content={<MyCustomMenuComponent />} trigger={<MyCustomMenuIconElement />} />
+```
 > Hover the trigger to dipslay popover
 
 ![GUI.Popover-hover](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Popover-hover.gif)
