@@ -54,8 +54,7 @@ It is also possible to inject props (object) into an modal when you open it. Thi
 this.openModal(MyModal, injectedProps)
 ```
 
-Pass the injected props as the second or third parameter. The Dashboard will figure out by itself which of the parameters is injected props or on render callback.
-
+Pass the injected props as the second or third parameter. The Dashboard will figure out by itself which of the parameters is injected props or the callback.
 ```js
 this.openModal(MyModal, injectedProps, () => {})
 ```
