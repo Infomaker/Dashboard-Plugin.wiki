@@ -47,4 +47,17 @@ class MyApplication extends Dashboard.Application {
 
 ```
 
+It is also possible to inject props (object) into an modal when you open it. This props will be added to the component native props.
+
+### Injected props
+```js
+this.openModal(MyModal, injectedProps)
+```
+
+Pass the injected props as the second or third parameter. The Dashboard will figure out by itself which of the parameters is injected props or on render callback.
+
+```js
+this.openModal(MyModal, injectedProps, () => {})
+```
+
 **Good to know:** Your should not initialize the modal class by yourself. Instead pass it as the parameter to the [openModal](https://github.com/Infomaker/Dashboard-Plugin/wiki/Application#openmodal) function in your application.
