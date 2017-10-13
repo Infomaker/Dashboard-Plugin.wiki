@@ -611,6 +611,8 @@ const myText = "My label text"
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `items` | array | null | Array of list items. |  
+| `grid` | boolean | false | List view "list - grid". |  
+| `items` | array | null | Array of list items. |  
 
 #### List item structure
 ```js
@@ -628,11 +630,13 @@ const myText = "My label text"
 | `id` | string or integer | null | Id for list item. An item without an id will **not** be rendered. If your objects don't have an id just call Dashboard.createUUID() |  
 | `title` | string or element | null | Can be a string or a element. Pass an element to override the default class |  
 | `content` | string or element | null | Can be a string or a element. Pass an element to override the default class |  
-| `image` | object | null | Object with a src property representing the image |  
+| `style` | object | null | Inline style for the item. |  
+| `image` | object | null | Object with a src and size property representing the image |  
 | `author` | string or element | null | Can be a string or a element. Pass an element to override the default class |  
 | `onClick` | function | null | On click callback function for click on the whole item, returns react wrapped event | 
 
 ### Full list example
+#### LIST-VIEW
 ```js
 const items = [{
     id: "e797cee6-a632-4a2f-80a2-84ccf598038e",
@@ -650,7 +654,39 @@ const items = [{
 
 ![GUI.List](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.List.png)
 
-We create a list with two items. First item defines a custom component for it's title and an on click callback for the whole item. The second item defines a custom content component with it's own on click callback. Second item misses an id, so we create a new uuid and assign that as an id.
+#### GRID-VIEW
+
+```js
+const items = [
+	{
+		id: "e797cee6-a632-4a2f-80a2-84ccf598038e",
+		title: 'Title 1',
+		content: "We create a list with 3 items. The second item defines an Image content.",
+		author: 'Hamzah Al Hariri',
+		onClick: () => {}
+	},
+	{
+		id: "b9017dd2-1348-4674-9b54-d7be12d18e2a",
+		title: "I'm Dash-Bot",
+		content: 'Infomaker Dashboard Bot .....',
+		author: 'Hamzah Al Hariri',
+		image: { src: "https://s3-eu-west-1.amazonaws.com/dashboard-graphics/dashbot.png", size: 200 },
+		onClick: () => {}
+	},
+	{
+		id: "rew664-a63222-d4a2f-ds80a2-85s0ds38e",
+		title: 'Title 2',
+		content: "content 2",
+		author: 'Hamzah Al Hariri',
+		onClick: () => {}
+	},
+]
+
+<GUI.List items={items} grid={true}/>
+```
+
+![GUI.List](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.List-grid.gif)
+
 
 ### Dropdown (wrapped)
 ```js
