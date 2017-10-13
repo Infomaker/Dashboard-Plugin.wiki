@@ -580,7 +580,7 @@ const url = "https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshot
 
 ### Input example 
 ```js
-<GUI.Input placeholder="My input placeholder text" onChange={value => {console.log(value)}} />
+<GUI.Input placeholder="My input placeholder text" onChange={value => console.log(value)} />
 ```
 ![GUI.Input](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Input.png)
 
@@ -599,7 +599,7 @@ const url = "https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshot
 ```js
 const myText = "My label text"
 
-<GUI.Label htmlFor={'1233009'} text={myText} />
+<GUI.Label htmlFor={'my-example-input'} text={myText} />
 ```
 ![GUI.Label](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Label.png)
 
@@ -636,7 +636,6 @@ const myText = "My label text"
 | `onClick` | function | null | On click callback function for click on the whole item, returns react wrapped event | 
 
 ### Full list example
-#### LIST-VIEW
 ```js
 const items = [{
     id: "e797cee6-a632-4a2f-80a2-84ccf598038e",
@@ -654,34 +653,9 @@ const items = [{
 
 ![GUI.List](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.List.png)
 
-#### GRID-VIEW
+You can also display your list as a grid by passing  ```grid={true}```
 
 ```js
-const items = [
-	{
-		id: "e797cee6-a632-4a2f-80a2-84ccf598038e",
-		title: 'Title 1',
-		content: "We create a list with 3 items. The second item defines an Image content.",
-		author: 'Hamzah Al Hariri',
-		onClick: () => {}
-	},
-	{
-		id: "b9017dd2-1348-4674-9b54-d7be12d18e2a",
-		title: "I'm Dash-Bot",
-		content: 'Infomaker Dashboard Bot .....',
-		author: 'Hamzah Al Hariri',
-		image: { src: "https://s3-eu-west-1.amazonaws.com/dashboard-graphics/dashbot.png", size: 200 },
-		onClick: () => {}
-	},
-	{
-		id: "rew664-a63222-d4a2f-ds80a2-85s0ds38e",
-		title: 'Title 2',
-		content: "content 2",
-		author: 'Hamzah Al Hariri',
-		onClick: () => {}
-	},
-]
-
 <GUI.List items={items} grid={true}/>
 ```
 
