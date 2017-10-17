@@ -513,7 +513,8 @@ const htmlValue = "<h1>Hi there!</h1>"
 | `className` | string | null | Custom class |  
 | `disabled` | boolean | false | If icon should be disabled |  
 | `size` | string | "normal" | Size of button, can be small", "normal", "large" | 
-| `color` | string | "white" | Color of icon and text, can be "black", "#333" | 
+| `iconColor` | string | "white" | Color of icon, can be e.g "black" or "#333" | 
+| `textColor` | string | "white" | Color of text, can be e.g "black" or "#333" | 
 
 ### Icon example
 ```js
