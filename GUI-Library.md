@@ -523,7 +523,7 @@ const htmlValue = "<h1>Hi there!</h1>"
 ```
 ![GUI.Icon](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Icon.png)
 
-### IconSwitch
+### IconSwitch (wrapped)
 ```js
 <GUI.IconSwitch icons={myIcons} onClick={() => { /* Do something */ }} onChange={item => {console.log(item)}} />
 ```
