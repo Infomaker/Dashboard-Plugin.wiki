@@ -28,6 +28,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [heading](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#heading)
 * [html](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#html)
 * [icon](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#icon)
+* [icon switch](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iconswitch-wrapped)
 * [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
 * [img](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#img)
 * [input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#input)
@@ -521,6 +522,48 @@ const htmlValue = "<h1>Hi there!</h1>"
 <GUI.Icon iconClass="cloud" text="My cloud icon" iconColor={"red"}/>
 ```
 ![GUI.Icon](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Icon.png)
+
+### IconSwitch
+```js
+<GUI.IconSwitch icons={myIcons} onClick={() => { /* Do something */ }} onChange={item => {console.log(item)}} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- | 
+| `onChange` | function | null | On change callback function, return the icon OBJ. | 
+| `onClick` | function | null | On click callback function | 
+| `className` | string | null | Custom class |  
+| `disabled` | boolean | false | If icon should be disabled |  
+
+### IconsSwitch item structure
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- | 
+| `iconClass` | string | null | Name of icon. Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/). |  
+| `id` | string-number | null | An id for the icon, *required won't be displayed with out an id | 
+| `className` | string | null | Custom class for the icon |  
+| `any other custom properties` | any | null | Custom properties will be returned with onChange callback |  
+
+### IconSwitch example
+```js
+const icons = [
+    {
+        id: 'my-lock-icon-switch-id',
+        iconClass: 'lock',
+        locked: true
+    },
+    {
+        id: 'my-unlock-icon-switch-id',
+        iconClass: 'lock-open',
+        locked: false
+    }
+]
+<GUI.IconSwitch icons={icons} onClick={() => console.log('Clicked !')} onChange={item => console.log(item)}/>
+```
+> **Callbacks:**
+![GUI.IconSwitch-callback-1](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.IconSwitch-callback-1.png)
+![GUI.IconSwitch-callback-2](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.IconSwitch-callback-2.png)
+
+![GUI.IconSwitch](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.IconSwitch.gif)
 
 ### Iframe
 ```js
