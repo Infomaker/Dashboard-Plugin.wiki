@@ -139,13 +139,13 @@ const items = [
 		iconClass: 'rocket',
 		iconColor: 'gray',
 		content: 'My content 1',
-		id: '22334455'
+		id: 'my-custom-id-1'
 	},
 	{
 		iconClass: 'star',
 		iconColor: 'gray',
 		content: 'My content 2',
-		id: '1235544'
+		id: 'my-custom-id-1'
 	}
 ]
 
@@ -288,21 +288,21 @@ constructor(props) {
 ```js
 const items = [
 	{
-		id: "4eb0dba3ss-ce28-45f1-b753-ee705c667daf",
+		id: "my-custom-id-1",
 		value: "apple"
 	},
 	{
-		id: "4e0dddba3-ce28-43f1-b753-ee705c667daf",
+		id: "my-custom-id-2",
 		value: "anything!"
 	},
 	{
-		id: "4eb0db23a3-ce28-4511-b753-ee705c667daf",
+		id: "my-custom-id-3",
 		value: "option 1"
 	}
 ]
 
-<GUI.Input list={'123-23-009'} />
-<GUI.Datalist id={'123-23-009'} options={items} />
+<GUI.Input list={'my-input-list-id'} />
+<GUI.Datalist id={'my-input-list-id'} options={items} />
 ```
 ![GUI.Datalist](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Datalist.gif)
 
@@ -681,11 +681,11 @@ const myText = "My label text"
 ### Full list example
 ```js
 const items = [{
-    id: "e797cee6-a632-4a2f-80a2-84ccf598038e",
+    id: "my-custom-list-id-1",
     title: 'Title 1',
     content: "content 1"
 }, {
-    id: "b9017dd2-1348-4674-9b54-d7be12d18e2a",
+    id: "my-custom-list-id-2",
     title: "title 2",
     content: <GUI.Header text="content 2" onClick={() => {}} />,
     image: { src: "list-item-image.png" }
@@ -720,7 +720,7 @@ You can also display your list as a grid by passing  ```grid={true}```
 #### Dropdown item structure
 ```js
 {
-    id: "4eb0dba3-ce28-45f1-b753-ee705c667daf",
+    id: "my-custom-dropdown-id",
     iconClass: "network-1",
     iconSize: "large",
     style: {
@@ -739,7 +739,7 @@ You can also display your list as a grid by passing  ```grid={true}```
 ```js
 const items = [
 		{
-			id: "4eb0dba3-ce28-45f1-b753-ee705c667daf",
+			id: "my-custom-dropdown-id-1",
 			iconClass: "network-1",
 			content: "Dropdown item 1",
 			style: {
@@ -747,7 +747,7 @@ const items = [
 			}
 		},
 		{
-			id: "4eb0dba3-ce28-43f1-b753-ee705c667daf",
+			id: "my-custom-dropdown-id-2",
 			iconClass: "network-2",
 			content: "Dropdown item 2",
 			style: {
@@ -755,7 +755,7 @@ const items = [
 			}
 		},
 		{
-			id: "4eb0dba3-ce28-4511-b753-ee705c667daf",
+			id: "my-custom-dropdown-id-3",
 			iconClass: "network-3",
 			content: "Dropdown item 3",
 			style: {
@@ -798,7 +798,7 @@ const items = [
 		text: 'My title text',
 		link: 'https://www.infomaker.se',
 		showText: true,
-		id: '123'
+		id: "my-custom-menu-id-1",
 	},
 	{
 		iconClass: 'star',
@@ -806,7 +806,7 @@ const items = [
 		text: 'Title 2',
 		link: 'https://www.google.se',
 		showText: true,
-		id: '321'
+		id: "my-custom-dropdown-id-2",
 	}
 ]
 
