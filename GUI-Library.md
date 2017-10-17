@@ -535,7 +535,7 @@ const htmlValue = "<h1>Hi there!</h1>"
 | `className` | string | null | Custom class |  
 | `disabled` | boolean | false | If icon should be disabled |  
 
-### IconsSwitch item structure
+### IconSwitch item structure
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- | 
 | `iconClass` | string | null | Name of icon. Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/). |  
