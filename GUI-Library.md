@@ -560,9 +560,6 @@ const icons = [
 ]
 <GUI.IconSwitch icons={icons} onClick={() => console.log('Clicked !')} onChange={item => console.log(item)}/>
 ```
-> **Callbacks:**
-![GUI.IconSwitch-callback-1](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.IconSwitch-callback-1.png)
-![GUI.IconSwitch-callback-2](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.IconSwitch-callback-2.png)
 
 ![GUI.IconSwitch](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.IconSwitch.gif)
 
