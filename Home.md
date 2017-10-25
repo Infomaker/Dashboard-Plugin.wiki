@@ -10,6 +10,9 @@
 * [Application](https://github.com/Infomaker/Dashboard-Plugin/wiki/Application)
 * [Widget](https://github.com/Infomaker/Dashboard-Plugin/wiki/Widget)
 
+### React
+* [Dashboard and React](https://github.com/Infomaker/Dashboard-Plugin/wiki/React)
+
 ### Requests
 * [Make proxy requests](https://github.com/Infomaker/Dashboard-Plugin/wiki/Request)
 
