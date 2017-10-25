@@ -52,15 +52,18 @@ Wait for the LCC plugin to be ready and then send the event `io.infomaker.lcc:ge
 ```js
 this.ready('io.infomaker.lcc', () =>
     this.on('io.infomaker.lcc:LCCLib', userData => {
-       let LCC = userData.LCC;
+       let LCC = userData.LCC
+
        this.lcc = new LCC({
            plugin : this,
            onLccReadyStateChange : this.onLccReadyStateChange.bind(this)
-        });
-        this.lcc.start();
-    });
-    this.send('io.infomaker.lcc:getLCCLib', {v:1});
-});
+        })
+
+        this.lcc.start()
+    })
+
+    this.send('io.infomaker.lcc:getLCCLib', {v:1})
+})
 ```
 
 When the state of LCC change the `onLccReadyStateChange()` callback will be called with `true` or `false` as a single argument.
@@ -86,10 +89,11 @@ let searchQuery = {
     q: {
         contenttype: 'Article'
     }
-};
+}
+
 this.lcc.opencontent('im-demo').search(searchQuery).then(searchResult => {
-    console.log(searchResult);
-});
+    console.log(searchResult)
+})
 ```
 
 ### Suggest
@@ -98,10 +102,11 @@ let suggestQuery = {
     'field': ['Author', 'PubStatus'],
     'incompleteWord': ['John', 'John'],
     'type': 'ngram'
-};
+}
+
 this.lcc.opencontent('im-demo').suggest(suggestQuery).then(suggestResult => {
     console.log(suggestResult);
-});
+})
 ```
 
 
@@ -113,10 +118,11 @@ let params = {
     'qs': {
       'event' : 12345
     }
-};
+}
+
 this.lcc.opencontent('im-demo').request(params).then(eventlogRes => {
-    console.log(eventlogRes);
-});
+    console.log(eventlogRes)
+})
 ```
 
 ## QueryStreamer
@@ -156,13 +162,14 @@ const req = {
     }
 }
 
-const querystreamer = this.lcc.querystreamer('im-demo');
+const querystreamer = this.lcc.querystreamer('im-demo')
+
 return querystreamer.createStream(req, onStreamEvent).then(res => {
-    this.streamId = res.streamId;
-});
+    this.streamId = res.streamId
+})
 ```
 
 ### Delete stream
 ```js
-this.lcc.querystreamer('im-demo').deleteStream(this.streamId);
+this.lcc.querystreamer('im-demo').deleteStream(this.streamId)
 ```
