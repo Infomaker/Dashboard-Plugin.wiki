@@ -50,7 +50,7 @@ The first thing you need to do is to request a helper LCC class to aid you when 
 
 Wait for the LCC plugin to be ready and then send the event `io.infomaker.lcc:getLCCLib`. You'll get an `io.infomaker.lcc:LCCLib` event containing the LCC class in reply. Instantiate the new LCC and hit `start()`.
 ```js
-this.ready('io.infomaker.lcc', () =>
+this.ready('io.infomaker.lcc', () => {
     this.on('io.infomaker.lcc:LCCLib', userData => {
        let LCC = userData.LCC
 
