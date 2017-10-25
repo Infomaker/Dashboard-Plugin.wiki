@@ -9,7 +9,10 @@ yarn build:prod
 ```
 
 The plugin path will be formatted as following
+
 [S3_URL_PATH]/[PLUGIN_BUNDLE]/v[VERSION]
+
+⚠️ The (major) version property from the manifest file will be used when building the path. So see to that it is correct.
 
 Example of manifest path
 ```
