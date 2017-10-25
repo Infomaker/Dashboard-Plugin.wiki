@@ -1,11 +1,17 @@
 ## Command
+```sh
 yarn upload:s3 accessKeyId="YOUR_ACCESS_KEY_ID" secretAccessKey="YOUR_SECRET_ACCESS_KEY" bucket="YOUR_BUCKET"
+```
 
 This will first execute
-	yarn build:prod
+```sh
+yarn build:prod
+```
 
-The plugin bundle from the manifest file will be added as part of the key. Example:
-    se-infomaker-dashboard-plugin/manifest.json
+The plugin path will be formatted as following
+[S3_URL_PATH]/[PLUGIN_BUNDLE]/v[VERSION]
 
-So your plugin manifest path will be:
-    S3_URL_PATH/se-infomaker-dashboard-plugin/manifest.json
+Example of manifest path
+```
+https://s3-eu-west-1.amazonaws.com/you-bucket/se-infomaker-dashboard-plugin/v1/manifest.json
+```
