@@ -86,9 +86,7 @@ The functions returns promises.
 ### Search
 ```js
 let searchQuery = {
-    q: {
-        contenttype: 'Article'
-    }
+    q: "*:*"
 }
 
 this.lcc.opencontent('im-demo').search(searchQuery).then(searchResult => {
