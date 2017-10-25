@@ -1,6 +1,6 @@
 ## s3.js
 
-In the root of the plugin project you will find a script file named s3.js. This script can upload all of the plugin files to a S3 bucket of your choosing. Run the following command to upload you plugin:
+In the root of the plugin project you will find a script file named s3.js. This script can upload all of the plugin files to a S3 bucket of your choosing. Run the following command to upload your plugin
 
 ```sh
 yarn upload:s3 accessKeyId="YOUR_ACCESS_KEY_ID" secretAccessKey="YOUR_SECRET_ACCESS_KEY" bucket="YOUR_BUCKET"
