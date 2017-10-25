@@ -26,6 +26,7 @@
 * [Storage](https://github.com/Infomaker/Dashboard-Plugin/wiki/Storage)
 
 ### Helpers & Tools
+* [S3 upload script](https://github.com/Infomaker/Dashboard-Plugin/wiki/S3-upload)
 * [Placeholder tags](https://github.com/Infomaker/Dashboard-Plugin/wiki/Placeholder-tags)
 
 ### Misc
