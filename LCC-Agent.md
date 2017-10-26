@@ -147,7 +147,9 @@ const onStreamEvent = (event) => {
 
 const req = {
     query : {
-        match_all: []
+        query_string: {
+            query : '*:*'
+        }
     },
     config : {
         'notifyOnNoLongerMatchingQuery' : true
