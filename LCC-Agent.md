@@ -114,7 +114,7 @@ let params = {
     'endpoint': 'eventlog',
     'method': 'GET',
     'qs': {
-      'event' : 12345
+      'event' : -1
     }
 }
 
