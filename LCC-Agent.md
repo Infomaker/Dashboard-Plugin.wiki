@@ -97,8 +97,8 @@ this.lcc.opencontent('im-demo').search(searchQuery).then(searchResult => {
 ### Suggest
 ```js
 let suggestQuery = {
-    'field': ['Author', 'PubStatus'],
-    'incompleteWord': ['John', 'John'],
+    'field': ['Authors'],
+    'incompleteWord': ['P'],
     'type': 'ngram'
 }
 
