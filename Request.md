@@ -44,8 +44,11 @@ Both callbacks and promises is supported so it is all about which approach you w
     }
 ```
 
-### 💡 Callback responses
-When working with callbacks the request component will always try to parse the response as ```json```. If you want to handle that yourself and parse as something else than json ```promise``` is more suitable.
+### Callback responses
+
+***
+💁🏻 When working with callbacks the request component will always try to parse the response as ```json```. If you want to handle that yourself and parse as something else than json ```promise``` is more suitable.
+***
 
 ### Example (with promise)
 ```js
@@ -87,3 +90,5 @@ Following examples uses callbacks but it works perfectly fine to use promises in
         }
     }
 ```
+
+***
