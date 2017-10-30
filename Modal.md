@@ -50,9 +50,7 @@ Use events to communicate and pass data between your plugin and the modal. Why y
 
 
 ***
-
 💁🏻  _Use injected props if you have data when you initialise your modal. Otherwise use events. You can of course combine the two._
-
 ***
 
 
