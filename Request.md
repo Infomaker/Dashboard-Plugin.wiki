@@ -3,7 +3,9 @@
 Agents can make proxy request to come around CORS issues with the ```request``` function.
 Both callbacks and promises is supported so it is all about which approach you will want to take.
 
-💡 ```GET``` is the default request method
+***
+💁🏻 ```GET``` is the default request method.
+***
 
 ### Example (with callback)
 ```js
@@ -90,5 +92,3 @@ Following examples uses callbacks but it works perfectly fine to use promises in
         }
     }
 ```
-
-***
