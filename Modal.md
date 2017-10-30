@@ -46,8 +46,15 @@ class MyApplication extends Dashboard.Application {
 }
 
 ```
+Use events to communicate and pass data between your plugin and the modal. Why you don't get a reference to the initialised class is because the modal is rendered out of your plugin context. But it is possible to inject props (object) into an modal when you open it. This props will be added to the component native props.
 
-It is also possible to inject props (object) into an modal when you open it. This props will be added to the component native props.
+
+***
+
+💁🏻  _Use injected props if you have data when you initialise your modal. Otherwise use events. You can of course combine the two._
+
+***
+
 
 ### Injected props
 ```js
