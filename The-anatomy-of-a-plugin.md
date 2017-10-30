@@ -23,7 +23,12 @@ Best practise* is to wrap all of your style in a reverse domain name style.
 **For the time be this is just a recommendation. This can change to a requirement and plugin that don't follow will then be invalid.*
 
 ### manifest.json
-The manifest is a important file. It should contain at least the following properties 
+***
+
+💁🏻 The manifest is a important file. A plugin cannot be installed without a correct formatted manifest.json file with the following properties.
+
+***
+
 
 ```json
 {
@@ -51,8 +56,6 @@ The manifest is a important file. It should contain at least the following prope
 
 #### Optional manifest properties
 * **graphic_url** - plugin image displayed in Dashboard, defaults to default placeholder image if not defined
-
-*A plugin cannot be installed without a correct formatted manifest.json file.*
 
 # How Dashboard loads and initialize plugins
 
