@@ -42,4 +42,4 @@
 * [Writer](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer)
 
 ### Dashboard release notes
-* [RC](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-RC---release-notes)
+* [Release notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-RC)
