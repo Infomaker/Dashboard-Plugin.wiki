@@ -1082,6 +1082,6 @@ this.send({
     }
 )
 
-<GUI.Popover eventId={'my-popover-eventId} />
+<GUI.Popover eventId={'my-popover-eventId'} />
 ```
 
