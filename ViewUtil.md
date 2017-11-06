@@ -10,8 +10,8 @@ const ViewUtil = Dashboard.ViewUtil
 ## ViewUtil components
 
 
-* [EnhanceWithClickOutside](link)
-* [QueryEventWrapper](link)
+* [EnhanceWithClickOutside](https://github.com/Infomaker/Dashboard-Plugin/wiki/ViewUtil#enhancewithclickoutside)
+* [QueryEventWrapper](https://github.com/Infomaker/Dashboard-Plugin/wiki/ViewUtil#queryeventwrapper)
 
 ### EnhanceWithClickOutside
 ```js
