@@ -1064,7 +1064,7 @@ Use Wrapper to wrap your content when your return multiple children in a render 
 
 ## GUI Events Listner
 
-### event listener
+### EventListener
 >Each GUI component should has an `eventId` prop to pass it to GUI-Listener to listen to that GUI component
 
 | GUI Components | Events name | Description |      
