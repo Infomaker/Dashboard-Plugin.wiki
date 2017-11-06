@@ -1,6 +1,7 @@
 # Dashboard/plugins browser support
 
-| Browser | Version |    
-| --- | --- |    
-| Chrome | 54 > |  
-| Firefox | 49 > |  
+| Browser | Version |
+| --- | --- |
+| Chrome | 54 > |
+| Firefox | 49 > |
+| Safari | 10 > |
