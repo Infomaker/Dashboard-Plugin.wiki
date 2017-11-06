@@ -847,6 +847,7 @@ const items = [
 | `trigger` | element | <GUI.Icon /> | To trigger a custom element or a react compnent to display a popover. |  
 | `arrow` | boolean | true | Display arrow with the popover. |  
 | `hold` | boolean - object | false | An hold functionality to display the popover after hold on the trigger. defualt timeout = 500 ms, hold={{timeout: 2000}} |  
+| `hover` | boolean | false | Open Popover on mouse hover the trigger instead of onClick |  
 | `onClick` | function | null | OnClick callback function. | 
 | `align` | string | center | Align of Popover icon, left, center and right. |  
 | `width` | int | auto | Width of Popover. |  
@@ -857,19 +858,17 @@ const items = [
 
 ## Full Popover example
 #### Popover (hold)
+> Click and hold the trigger to dipslay popover
 ```js
 <GUI.Popover content={<MyCustomImportComponent />} trigger={<MyCustomPlusIcon />} hold={{timeout: 300}} arrow={false} />
 ```
-> Click and hold the trigger to dipslay popover
+
+> Hover the trigger to dipslay popover
+```js
+<GUI.Popover hover content={<MyCustomMenuComponent />} trigger={<MyCustomMenuIconElement />} />
+```
 
 ![GUI.Popover-hold](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Popover-hold.gif)
-#### Popover (hover)
-```js
-<GUI.Popover content={<MyCustomMenuComponent />} trigger={<MyCustomMenuIconElement />} />
-```
-> Hover the trigger to dipslay popover
-
-![GUI.Popover-hover](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Popover-hover.gif)
 
 ### Section
 ```js
