@@ -53,6 +53,8 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 * [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear) 
 
+## GUI events listener
+* [event listener](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#eventlistener) 
 
 ### Button (wrapped)
 ```js
@@ -1052,10 +1054,34 @@ Use Wrapper to wrap your content when your return multiple children in a render 
 ## GUI Helpers
 
 ### Clear
-```js
-<GUI.Helpers.Clear />
-```
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `space` | integer | 0 | Optional you can add a space value that will be used as a margin bottom on the clearfix |  
+
+```js
+<GUI.Helpers.Clear />
+```
+
+## GUI Events Listner
+
+### event listener
+>Each GUI component should has an `eventId` prop to pass it to GUI-Listener to listen to that GUI component
+
+| GUI Components | Events name | Description |      
+| --- | --- | --- |  
+| `Popover` | open, close | `Open`: to open Popover by dispatching an event with eventName: 'open', `Close`: to close Popover by dispatching an event with eventName: 'close' |  
+| `DropMenu` | close | `Close`: to close DropMenu by dispatching an event with eventName: 'close' |  
+
+### Event Listener example
+```js
+this.send({
+    name: 'GUI:Popover',
+    userData: {
+        eventName: 'close',
+        eventId: 'my-popover-eventId'
+    }
+)
+
+<GUI.Popover eventId={'my-popover-eventId} />
+```
 
