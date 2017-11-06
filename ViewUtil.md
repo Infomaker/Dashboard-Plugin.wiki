@@ -39,6 +39,6 @@ or
 | Attr | Type | Default | Description |
 | --- | --- | --- | --- |
 | `qsInstance` | object | null | a instance of LCC QueryStreamer object |
-| `search` | string | null | a valid lucene query to listen for events on |
+| `search` | string | null | a valid OC query to listen for events on |
 | `onStreamEvent` | function | null | callback when a event has occurred |
 
