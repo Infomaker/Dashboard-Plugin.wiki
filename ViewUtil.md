@@ -27,7 +27,9 @@ const ViewUtil = Dashboard.ViewUtil
 
 ### QueryEventWrapper
 ```js
-<ViewUtil.QueryEventWrapper qsInstance={this.qsInstance} search={"query"} onStreamEvent={(event) => {}} />
+<ViewUtil.QueryEventWrapper qsInstance={this.qsInstance} search={"query"} onStreamEvent={(event) => {}}>
+    <ChildComponent/>
+</ViewUtil.QueryEventWrapper>
 ```
 or
 ```js
