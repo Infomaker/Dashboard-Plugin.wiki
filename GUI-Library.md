@@ -959,7 +959,7 @@ const myLabel = {
 <GUI.TextButton text={'Text Button Only'} onClick={() => {/* Do something... */} />
 ```
 
-### Textarea example
+### TextButton example
 ![GUI.TextButton](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.TextButton.png)
 
 ### Title
