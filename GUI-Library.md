@@ -941,6 +941,112 @@ const myLabel = {
 ```
 ![GUI.SwitchButton](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.SwitchButton.gif)
 
+
+### SuggestSearch
+```js
+<GUI.SuggestSearch title={} ocInstance={} config={} onSearch={} cacheKey={} />
+```
+
+| Attr | Type | Default | Description |
+| --- | --- | --- | --- |
+| `title` | string | null | A title string represented in upper left corner |
+| `ocInstance` | object | null | A instance of LCC open content object|
+| `config` | object | object | config object |
+| `onSearch` | function | null | callback function when a search has occurred |
+| `cachekey` | string | null | string added to the cache key in order for either have same saved queries for each application or unique ones |
+
+### Full SuggestSearch example
+```js
+constructor(props) {
+    super(props)
+
+    this.lcc = null
+    this.ocInstance = null
+
+     this.state = {
+        title: "Example",
+        config: {
+            suggestFields: ['PubStatus', 'Tags', 'Authors'],
+            suggestLabels: {'PubStatus': 'Status', 'Tags': 'Tagg', 'Authors': 'Författare'},
+            searchOptions: {
+                start: 0,
+                limit: 10,
+                property: ['uuid', 'PubStatus', 'Tag', 'Authors'],
+                defaultQuery: '*:* NOT PubStatus:draft',
+                filterQuery: 'contenttype:Article',
+                sortField: 'updated',
+                sortAscending: false
+            },
+            initialSearch: [
+                {
+                    "value": "Dans",
+                    "field": "Tags",
+                }, {
+                    "value": "Mat och dryck",
+                    "field": "Tags",
+                }, {
+                    "value": "John Doe",
+                    "field": "Authors",
+                    "operator": "AND"
+                }
+            ]
+        }
+    }
+}
+
+const LCC_BUNDLE = 'io.infomaker.lcc';
+const LCC_GET_LIB = `${LCC_BUNDLE}:getLCCLib`;
+const LCC_LIB = `${LCC_BUNDLE}:LCCLib`;
+componentDidMount() {
+    try {
+        this.ready(LCC_BUNDLE, () => {
+            this.on(LCC_LIB, userData => {
+                let LCC = userData.LCC
+
+                this.lcc = new LCC({
+                    plugin : this,
+                    onLccReadyStateChange : this.onLccReadyStateChange.bind(this)
+                })
+
+                this.lcc.start()
+            })
+
+            this.send(LCC_GET_LIB, {v:1})
+        });
+    } catch(err) {
+        console.warn(err)
+    }
+}
+
+onLccReadyStateChange(lccReady) {
+    this.ocInstance = this.lcc.opencontent("my-opencontent-provider")
+}
+
+onSearch(result) {
+    /**
+        result === {
+            items: [...],
+            search: {
+               start: 0,
+               limit: 10,
+               property: [...list of properties to fetch],
+               q: '(Tags: "Dans" OR Tags: "Mat och dryck") AND Authors: "John Doe" AND contenttype:Article',
+               sort.indexfield: "updated",
+               sort.updated.ascending: false
+            },
+            suggestionSeach: [{value:"Dans", field:"Tags", operator:null}, {value:"Mat och dryck", field:"Tags", operator:null}, {value:"John Doe", field:"Authors", operator:"AND"}],
+            totalHits: 0
+        }
+     */
+}
+
+render() {
+    return (
+        <GUI.SuggestSearch title={this.state.title} ocInstance={this.ocInstance} config={this.state.config} onSearch={this.onSearch} cacheKey={"my-cache-key"} />
+    )
+}
+```
+
 ### Textarea
 ```js
 <GUI.Textarea onChange={myFunction()} />
@@ -1050,22 +1156,10 @@ const myLabel = {
 Use Wrapper to wrap your content when your return multiple children in a render return statement. It is also possible to pass a style object to style the wrapper with, and by this way affect the children.
 
 
-
-## GUI Helpers
-
-### Clear
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `space` | integer | 0 | Optional you can add a space value that will be used as a margin bottom on the clearfix |  
-
-```js
-<GUI.Helpers.Clear />
-```
-
-## GUI Events Listner
+## GUI Events Listener
 
 ### EventListener
->Each GUI component should has an `eventId` prop to pass it to GUI-Listener to listen to that GUI component
+>Each GUI component should have an `eventId` prop to pass it to GUI-Listener to listen to that GUI component
 
 | GUI Components | Events name | Description |      
 | --- | --- | --- |  
@@ -1074,14 +1168,17 @@ Use Wrapper to wrap your content when your return multiple children in a render 
 
 ### Event Listener example
 ```js
+<GUI.Popover eventId={'unique-event-id'} />
+
+```
+
+### Trigger GUI event
+```js
 this.send({
     name: 'GUI:Popover',
     userData: {
         eventName: 'close',
-        eventId: 'my-popover-eventId'
+        eventId: 'unique-event-id'
     }
 )
-
-<GUI.Popover eventId={'my-popover-eventId'} />
 ```
-
