@@ -994,9 +994,10 @@ constructor(props) {
     }
 }
 
-const LCC_BUNDLE = 'io.infomaker.lcc';
-const LCC_GET_LIB = `${LCC_BUNDLE}:getLCCLib`;
-const LCC_LIB = `${LCC_BUNDLE}:LCCLib`;
+const LCC_BUNDLE = 'io.infomaker.lcc'
+const LCC_GET_LIB = `${LCC_BUNDLE}:getLCCLib`
+const LCC_LIB = `${LCC_BUNDLE}:LCCLib`
+
 componentDidMount() {
     try {
         this.ready(LCC_BUNDLE, () => {
@@ -1004,15 +1005,15 @@ componentDidMount() {
                 let LCC = userData.LCC
 
                 this.lcc = new LCC({
-                    plugin : this,
-                    onLccReadyStateChange : this.onLccReadyStateChange.bind(this)
+                    plugin: this,
+                    onLccReadyStateChange: this.onLccReadyStateChange.bind(this)
                 })
 
                 this.lcc.start()
             })
 
             this.send(LCC_GET_LIB, {v:1})
-        });
+        })
     } catch(err) {
         console.warn(err)
     }
