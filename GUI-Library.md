@@ -41,7 +41,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [section](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#section)
 * [span](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#span)
 * [switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
-* [suggest search](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#suggestsearch)
+* [tabs](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#tabs)
 * [textarea](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#textarea)
 * [text button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#textbutton)
 * [title](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#title)
@@ -942,112 +942,124 @@ const myLabel = {
 ```
 ![GUI.SwitchButton](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.SwitchButton.gif)
 
-
-### SuggestSearch
+### Tabs
 ```js
-<GUI.SuggestSearch title={} ocInstance={} config={} onSearch={} cacheKey={} />
+<GUI.Tabs tabs={myTabs} />
 ```
 
-| Attr | Type | Default | Description |
-| --- | --- | --- | --- |
-| `title` | string | null | A title string represented in upper left corner |
-| `ocInstance` | object | null | A instance of LCC open content object|
-| `config` | object | object | config object |
-| `onSearch` | function | null | callback function when a search has occurred |
-| `cachekey` | string | null | string added to the cache key in order for either have same saved queries for each application or unique ones |
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `className` | string | null | Custom class. | 
+| `style` | object | null | Inline style for Tabs component. |  
+| `border` | boolean | false | Render a custom border style around Tabs component.| 
+| `onSelect` | function | null | OnSelect tab callback function, return: `selectedTab, clickEvent`. | 
+| `forceRender` | boolean | false | By set it to `true` all tabs contents will be rendered in the DOM even the not active tabs. | 
 
-### Full SuggestSearch example
+#### Tab item structure
 ```js
-constructor(props) {
-    super(props)
-
-    this.lcc = null
-    this.ocInstance = null
-
-     this.state = {
-        title: "Example",
-        config: {
-            suggestFields: ['PubStatus', 'Tags', 'Authors'],
-            suggestLabels: {'PubStatus': 'Status', 'Tags': 'Tagg', 'Authors': 'Författare'},
-            searchOptions: {
-                start: 0,
-                limit: 10,
-                property: ['uuid', 'PubStatus', 'Tag', 'Authors'],
-                defaultQuery: '*:* NOT PubStatus:draft',
-                filterQuery: 'contenttype:Article',
-                sortField: 'updated',
-                sortAscending: false
-            },
-            initialSearch: [
-                {
-                    "value": "Dans",
-                    "field": "Tags",
-                }, {
-                    "value": "Mat och dryck",
-                    "field": "Tags",
-                }, {
-                    "value": "John Doe",
-                    "field": "Authors",
-                    "operator": "AND"
-                }
-            ]
-        }
-    }
-}
-
-const LCC_BUNDLE = 'io.infomaker.lcc'
-const LCC_GET_LIB = `${LCC_BUNDLE}:getLCCLib`
-const LCC_LIB = `${LCC_BUNDLE}:LCCLib`
-
-componentDidMount() {
-    try {
-        this.ready(LCC_BUNDLE, () => {
-            this.on(LCC_LIB, userData => {
-                let LCC = userData.LCC
-
-                this.lcc = new LCC({
-                    plugin: this,
-                    onLccReadyStateChange: this.onLccReadyStateChange.bind(this)
-                })
-
-                this.lcc.start()
-            })
-
-            this.send(LCC_GET_LIB, {v:1})
-        })
-    } catch(err) {
-        console.warn(err)
-    }
-}
-
-onLccReadyStateChange(lccReady) {
-    this.ocInstance = this.lcc.opencontent("my-opencontent-provider")
-}
-
-onSearch(result) {
-    /**
-        result === {
-            items: [...],
-            search: {
-               start: 0,
-               limit: 10,
-               property: [...list of properties to fetch],
-               q: '(Tags: "Dans" OR Tags: "Mat och dryck") AND Authors: "John Doe" AND contenttype:Article',
-               sort.indexfield: "updated",
-               sort.updated.ascending: false
-            },
-            suggestionSeach: [{value:"Dans", field:"Tags", operator:null}, {value:"Mat och dryck", field:"Tags", operator:null}, {value:"John Doe", field:"Authors", operator:"AND"}],
-            totalHits: 0
-        }
-     */
-}
-
-render() {
-    return (
-        <GUI.SuggestSearch title={this.state.title} ocInstance={this.ocInstance} config={this.state.config} onSearch={this.onSearch} cacheKey={"my-cache-key"} />
-    )
+{
+    id: "2b42d026-e5cb-4731-8fc0-2f87fde06b38",
+    title: "My tab title",
+    content: 'My tab content'
 }
 ```
+
+| Prop | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `id` | string or integer | null | Id for tab item. A tab without an id will **not** be rendered. If your objects don't have an id just call Dashboard.createUUID() `id: Dashboard.createUUID()` |  
+| `title` | string or element | null | Can be a string or a element. Pass an element to override the default class. |  
+| `content` | string or element or component | null | Can be a string or an element or a component. |  
+| `style` | object | null | Inline style for the tab. |  
+| `disabled` | boolean | false | If it passed `true` the tab will be rendered in the header but it won't be active and won't be clickable. | 
+> you can pass any other custom property with the tab object and it will be bassed with onSelect tab callback
+***example:*** 
+   `const tabs = [
+        {
+            id: 'my-tab-id',
+            title: 'Tab1',
+            content: myTab1Content,
+            myCustomProperty: myCustomProperty
+        }
+    ]`
+
+### Tabs example
+> Normal tabs:
+```js
+tabs: [
+	{
+		id: 'my-tsab-1-id',
+		title: 'Tab 1',
+		content: <Tab1 myTitle={'i am a custom component inside Tab 1'}/>
+	},
+	{
+		id: 'my-tsab-2-id',
+		title: 'Tab 2',
+		content: 'I am just a string 🙃'
+	},
+	{
+		id: 'my-tsab-3-id',
+		title: 'Tab 3',
+		content: 'tab 3 content'
+	}
+]
+<GUI.Tabs tabs={myTabs} />
+```
+![GUI.Tabs](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Tabs.png)
+
+> Advanced tabs:
+```js
+class Tab1 extends React.Component {
+	constructor(props) {
+		super(props)
+	}
+
+	render() {
+		return <GUI.Wrapper>
+			<GUI.Header text={this.props.myTitle} />
+		</GUI.Wrapper>
+	}
+}
+	
+class Application extends Dashboard.Application {
+    constructor(props) {
+    	super(props)
+    
+    	this.state = {
+    		tabs: [
+    			{
+    				id: 'my-tsab-1-id',
+    				title: 'Tab 1',
+    				content: <Tab1 myTitle={'i am a custom component inside Tab 1'}/>
+    			},
+    			{
+    				id: 'my-tsab-2-id',
+    				title: 'Tab 2',
+    				content: 'I am just a string 🙃'
+    			},
+    			{
+    				id: 'my-tsab-3-id',
+    				title: 'you can close me >>>>>>>>>>',
+    				content: 'I am a closeable tab 😎',
+    				onClose: newTabs => {
+    					console.log(newTabs) //return an Array with the new tabs without the closed one, here you should update you state with the new tabs 😊
+    				}
+    			}
+    		]
+    	}
+    }
+    <GUI.Tabs tabs={this.state.tabs} onSelect={(index, event) => console.log(index, event)} onAdd={() => this.setState({
+    	tabs: [
+    		...this.state.tabs,
+    		{
+    			id: 'my-tab-4-id',
+    			title: 'New tab',
+    			content: 'NEW TAB 🎉'
+    		}
+    	]
+    })}/>
+}
+```
+![GUI.AdvancedTabs](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Tabs.gif)
 
 ### Textarea
 ```js
@@ -1152,16 +1164,41 @@ render() {
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `onClick` | function | null | On click callback function |
+| `className` | string | null | Custom class |  
 | `style` | object | null | Style that will be applied to the wrapper. |
+| `onClick` | function | null | On click callback function |
+| `draggable` | boolean | false | Set to `true` to be able to drag |
+| `onDragStart` | function | null | On drag start callback function return `null` |
+| `onDragEnd` | function | null | On drag end callback function return `null` |
+| `onDragOver` | function | null | On drag over callback function return `null` |
+| `onDragLeave` | function | null | On drag leave callback function return `null` |
+| `onDrag` | function | null | On dragging callback function firring while wrapper is dragging |
+| `dragData` | object | null | Object include custom data, will be droped on drop wrapper |
+| `onDrop` | function | null | On drop callback function return `dragData` object from draged wrapper|
+| `infoZone` | boolean | false | Custom blue area style |
+| `dangerZone` | boolean | false | Custom red area style |
+| `dropZone` | boolean | false | Custom drop area style when an item be doped in|
 
 Use Wrapper to wrap your content when your return multiple children in a render return statement. It is also possible to pass a style object to style the wrapper with, and by this way affect the children.
 
+### Wrapper example
+![GUI.Wrapper](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Wrapper.gif)
 
-## GUI Events Listener
+## GUI Helpers
+
+### Clear
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `space` | integer | 0 | Optional you can add a space value that will be used as a margin bottom on the clearfix |  
+
+```js
+<GUI.Helpers.Clear />
+```
+
+## GUI Events Listner
 
 ### EventListener
->Each GUI component should have an `eventId` prop to pass it to GUI-Listener to listen to that GUI component
+>Each GUI component should has an `eventId` prop to pass it to GUI-Listener to listen to that GUI component
 
 | GUI Components | Events name | Description |      
 | --- | --- | --- |  
@@ -1170,17 +1207,14 @@ Use Wrapper to wrap your content when your return multiple children in a render 
 
 ### Event Listener example
 ```js
-<GUI.Popover eventId={'unique-event-id'} />
-
-```
-
-### Trigger GUI event
-```js
 this.send({
     name: 'GUI:Popover',
     userData: {
         eventName: 'close',
-        eventId: 'unique-event-id'
+        eventId: 'my-popover-eventId'
     }
 )
+
+<GUI.Popover eventId={'my-popover-eventId'} />
 ```
+
