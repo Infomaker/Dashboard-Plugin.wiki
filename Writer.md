@@ -1,3 +1,4 @@
+![dashboard-writer-icon](https://s3-eu-west-1.amazonaws.com/plugins-prod/se-infomaker-writer/icon.png | width=100)
 # Writer Plugin
 The Writer is not developed by the Dashboard team, so if you have any questions, issues or want to know more about the Writer go to [https://infomaker.github.io/NPWriterDevelopers/](https://infomaker.github.io/NPWriterDevelopers/).
 
