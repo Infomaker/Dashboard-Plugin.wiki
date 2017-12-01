@@ -50,10 +50,6 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [widget icon](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#widgeticon-wrapped)
 * [wrapper](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#wrapper)
 
-## GUI helpers
-
-* [clear](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#clear) 
-
 ## GUI events listener
 * [event listener](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#eventlistener) 
 
@@ -68,9 +64,11 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | `text` | string | null | Icon text, will render a span text for the icon if declared |  
 | `className` | string | null | Custom class |  
 | `disabled` | boolean | false | If button should be disabled |  
+| `spinner` | boolean | false | Render spinner icon inside button if true |  
 | `size` | string | "normal" | Size of button, can be "small", "normal", "large" |  
 | `submit` | boolean | false |  Will render a submit button if set to true or just declared on the button tag |  
 | `reset` | boolean | false | Will render a reset button if set to true or just declared on the button tag  | 
+| `inverted` | boolean | false | Will render with inverted style if true. For example a button with border without background |    
 | `primary` | boolean | false | Button will get the primary action style  | 
 | `warning` | boolean | false | Button will get the warning style  |    
 
@@ -80,7 +78,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 ### Checkbox
 ```js
-<GUI.Checkbox className="custom class" onChange={checked => {}} />
+<GUI.Checkbox className="custom-class" onChange={checked => {}} />
 ```
 
 | Attr | Type | Default | Description |      
@@ -88,7 +86,8 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | `onChange` | function | null | On change callback function. Returns checked boolean | 
 | `className` | string | null | Custom class | 
 | `label` | string | null | Will render a label component |   
-| `inline` | boolean | false | For display inline |   
+| `inline` | boolean | false | For display inline |  
+| `disabled` | boolean | false | Disables checkbox if true |  
 
 ### Checkbox example
 ![GUI.Checkbox](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Checkbox.png)
@@ -325,13 +324,14 @@ const items = [
 ```js           
 <GUI.DropMenu items={[]} />
 ```
+Dropmenu is rendered inside a Popover GUI component. It will pass on all props to the Popover so you can also use Popover functionality.
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `items` | array | null | Array of DropMenu items. |  
 | `title` | string | null | Title of DropMenu items. |  
 | `customIcon` | element | null | Custom icon element. |  
-| `iconClass` | string | normal | Name of icon. Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/). |  
+| `iconClass` | string | normal | Class for icon |  
 | `iconSize` | string | null | Title of DropMenu items. |  
 | `align` | string | center | Align of DropMenu icon, left, center and right. |  
 | `width` | int | auto | Width of DropMenu. |  
@@ -715,7 +715,11 @@ You can also display your list as a grid by passing  ```grid={true}```
 | --- | --- | --- | --- |    
 | `items` | array | null | Array of items. |  
 | `selectedItem` | object | null | One of the items in the items array, will be selected at start. |  
-| `maxHeight` | int | 300 | Max height for the drop down list. |  
+| `filterable` | boolean | false | Will insert Search component if true to enable filtering of items |  
+| `compact` | boolean | false | True of false if the dropdown should have a compact layout |  
+| `maxHeight` | number | 300 | The max height of the dropdown, px will automatically be appended |  
+| `onSelect` | string, object | - | Will return id for selected item, recieves object reference as second parameter. It is also possible to add a onSelect callback to each item |  
+| `style` | object | null | Add inlinestyle to the dropdown |  
 | `filterable` | boolean | false | Filter the DropDown items. |
 
 #### Dropdown item structure
@@ -1183,17 +1187,6 @@ Use Wrapper to wrap your content when your return multiple children in a render 
 
 ### Wrapper example
 ![GUI.Wrapper](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Wrapper.gif)
-
-## GUI Helpers
-
-### Clear
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `space` | integer | 0 | Optional you can add a space value that will be used as a margin bottom on the clearfix |  
-
-```js
-<GUI.Helpers.Clear />
-```
 
 ## GUI Events Listner
 
