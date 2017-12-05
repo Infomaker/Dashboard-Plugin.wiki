@@ -1181,7 +1181,7 @@ class Application extends Dashboard.Application {
 | `onDrop` | function | null | On drop callback function return `dragData` object from draged wrapper|
 | `infoZone` | boolean | false | Custom blue area style |
 | `dangerZone` | boolean | false | Custom red area style |
-| `dropZone` | boolean | false | Custom drop area style when an item be doped in|
+| `dropZone` | boolean | false | Custom drop area style when an item be dropped in|
 
 Use Wrapper to wrap your content when your return multiple children in a render return statement. It is also possible to pass a style object to style the wrapper with, and by this way affect the children.
 
