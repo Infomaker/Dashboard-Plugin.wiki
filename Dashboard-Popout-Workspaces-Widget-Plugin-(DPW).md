@@ -2,7 +2,7 @@
 
 With Dashboard Popout Workspaces you can work on multiple workspaces in the same time, you can popout any workspace you want in a new window or you can even Mirror the Dashboard Workspaces in a new window so you can display it in another monitor or cast it by Chromecast.
 
-> "Develop"
+> "Development"
 
 ## Getting started
 * [extend your workspaces](https://github.com/Infomaker/Dashboard/wiki/Dashboard-Popout-Workspaces-Widget-Plugin-(DPW)#popout-current-workspace)
