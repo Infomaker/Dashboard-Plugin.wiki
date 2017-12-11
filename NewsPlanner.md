@@ -1,0 +1,1 @@
+# NewsPlanner Plugin
