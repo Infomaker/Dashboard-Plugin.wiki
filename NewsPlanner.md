@@ -5,7 +5,7 @@
 
 List and search articles and content based on 'Newsplanner' configuration using LCC.
 
-![dashboard-newsplanner](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/NewsPlanner.png)
+![dashboard-newsplanner](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/newsplanner.png)
 ### Installing
 in your dashboard go to > plugins > install plugin >
 > `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/v1`
