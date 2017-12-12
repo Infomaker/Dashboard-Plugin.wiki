@@ -12,4 +12,4 @@ in your dashboard go to > plugins > install plugin >
 - and then click on add button beside Webview plugin
 - go to applications settings > add your url to display.
 
-![dashboard-webview-plugin](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/webview-plugin.gif)
+![dashboard-webview-plugin](https://dashboard-graphics.s3.amazonaws.com/webview-plugin.gif)
