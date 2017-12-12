@@ -648,6 +648,7 @@ const url = "https://www.infomaker.se/"
 | --- | --- | --- | --- |    
 | `width` | string | 100% | The width for image |  
 | `height` | string | 100% | The height for image |  
+| `onClick` | function | null | On click callback function returns Img src |  
 | `className` | string | null | Custom class |  
 
 ### Img example 
@@ -773,7 +774,7 @@ You can also display your list as a grid by passing  ```grid={true}```
 | `maxHeight` | number | 300 | The max height of the dropdown, px will automatically be appended |  
 | `onSelect` | string, object | - | Will return id for selected item, recieves object reference as second parameter. It is also possible to add a onSelect callback to each item |  
 | `style` | object | null | Add inlinestyle to the dropdown |  
-| `filterable` | boolean | false | Filter the DropDown items. |
+| `className` | string | null | Custom class | 
 
 #### Dropdown item structure
 ```js
@@ -843,6 +844,7 @@ const items = [
 ```js
 {
     iconClass: 'rocket',
+    id: 'my-menu-item-id',
     text: 'My title text',
     showText: true
 }
