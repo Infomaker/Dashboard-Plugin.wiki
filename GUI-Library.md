@@ -979,7 +979,7 @@ const myButtons =  [
 
 ### SuggestSearch
 ```js
-<GUI.Span text="my-span" />
+<GUI.SuggestSearch title={} ocInstance={} config={} onSearch={} cacheKey={} />
 ```
 
 | Attr | Type | Default | Description |      
