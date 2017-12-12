@@ -1,111 +1,34 @@
-# Dashboard-Notifications Agent Plugin (DNA)
-<img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent/icon.png" width="100">
+# Dashboard-Popout-Workspaces DPW (Widget)
+<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dpw-widget/icon.png" width="100">
 
-The DNA Plugin is an Agent to deliver all the Notifications from the Plugins to Dashboard. You communicate with the plugin using events on the namespace `Dashboard:`. There is prebuilt events to `addNotification` and `removeNotification`.
+With Dashboard Popout Workspaces you can work on multiple workspaces in the same time, you can popout any workspace you want in a new window or you can even Mirror the Dashboard Workspaces in a new window so you can display it in another monitor or cast it by Chromecast.
+
+## Installing
+in your dashboard go to > plugins > install plugin >
+> `https://plugins-prod.s3.amazonaws.com/se-infomaker-dpw-widget`
+### Configure with presentation interval
+- go to Plugins > DPW plugin > settings
+- set your interval time to switch to next Workspace
+
+![dashboard-dpw-widget](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/dpw-widget.gif)
 
 ## Getting started
+* [extend your workspaces](https://github.com/Infomaker/Dashboard/wiki/Dashboard-Popout-Workspaces-Widget-Plugin-(DPW)#popout-current-workspace)
+* [present your workspaces](https://github.com/Infomaker/Dashboard/wiki/Dashboard-Popout-Workspaces-Widget-Plugin-(DPW)#popout-workspaces-presentation)
+* [mirror your workspaces](https://github.com/Infomaker/Dashboard/wiki/Dashboard-Popout-Workspaces-Widget-Plugin-(DPW)#mirror-dashboar-workspaces)
+![GUI.Heading](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/PopoutWorkspaces/popout-workspace-icon.png)
 
-### Installing
-in your dashboard go to > plugins > install plugin >
->`https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent`
+### Extend your workspaces
+##### Popout current workspace
+![GUI.Heading](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/PopoutWorkspaces/popout-workspace-current.png)
+Popout current workspace give you the ability to extend the current workspace in a new window to work on it while you can keep working in another different workspace in the same time.
 
-- go to DNA plugin > settings
-- and then activeate show notification slider.
+##### Popout Workspaces Presentation
+![GUI.Heading](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/PopoutWorkspaces/popout-workspace-presentation.png)
+Popout workspace presentation give you the ability to present all your worksapces in a new window and switching between them with a custom time.
 
-![dashboard-dna-agent](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/dna-agent.gif)
+##### Mirror Dashboar Workspaces
+![GUI.Heading](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/PopoutWorkspaces/popout-workspace-mirror.png)
+Mirror Dashboard Workspaces is casting Dashboard workspaces in a new window (the active Workspace), any workspace you work on it in Dashboard will be the same in the mirror window
 
-The plugin needs to be configured in the plugin settings with an slide the switch button to Show Notifications. When installed, activate it and configure it and then its ready to use from other plugins.
-
-
-## Using DNA Agent
-
-### Waiting for the DNA Agent
-The plugins load in different order so if you want to start talking to DNA directly the best practice is to use the `ready`method on the dispatcher.
-```js
-this.ready("se.infomaker.DNA-Agent", () => {
-    // Now the DNA Agent is loaded and ready
-})
-```
-
-## Send Notification
-To send a notification in DNA use the event name `Dashboard:addNotification`
-
-### Examples
-```js
-<GUI.Button size='large' text='Success' primary onClick={() => this.send('Dashboard:addNotification', {
-	notification: {
-		message: 'My first success notification 🙃',
-		level: 'success',
-		uid: 'my-success-notification-id'
-	}
-})}/>
-
-<GUI.Button size='large' text='Error' warning onClick={() => this.send('Dashboard:addNotification', {
-	notification: {
-		message: 'My first error notification 😕',
-		level: 'error',
-		uid: 'my-error-notification-id'
-	}
-})}/>
-
-<GUI.Button size='large' text='Info' onClick={() => this.send('Dashboard:addNotification', {
-	notification: {
-		message: 'My first info notification 🤓',
-		level: 'info',
-		uid: 'my-info-notification-id'
-	}
-})}/>
-```
-> ![Dashboard:addNotification](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Dashboard.addNotification.gif)
-
-#### Confirm Notifications
-You can display a confirm notifiaction with a GUI.Button or with a Dashboard:addNotification event:
-```js
-<GUI.Button style={{margin: '5px auto'}} size='large' text='Button Confirm' confirm={{
-	uid: 'my-button-confirm-notification-id',
-	message: 'My first Button confirm notification 😎',
-	onConfirm: () => console.log('Confirmed 😄'),
-	onCancel: () => console.log('Canceled 😐'),
-	buttonTexts: ['Deny', 'Confirm']
-}}/>
-
-<GUI.Button style={{margin: '5px auto'}} size='large' text='Event Confirm' onClick={() => this.send('Dashboard:addNotification', {
-	notification: {
-		message: 'My first Event confirm notification 😎',
-		level: 'warning',
-		uid: 'my-event-confirm-notification-id',
-		confirm: {
-			onConfirm: () => console.log('Confirmed 😄'),
-			onCancel: () => console.log('Canceled 😐')
-		}
-	}
-})}/>
-```
-> ![Dashboard:addNotification](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Dashboard.addNotification.Confirm.gif)
-
-### Parameters to `Dashboard:addNotification`
-
-an object named "notification" with these props:
-
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `message` | string | null | Message of the notification, won't be displayed with out a message. |  
-| `level` | string | "info" | Level of the notification. Available: success, error, warning and info |   
-| `autoDismiss ` | int | 0 | Delay in seconds for the notification go away. 0 for not auto-dismiss the notification |
-| `uid ` | int/string | null | Notification won't be display without  the uid. Notifications with same uid won't be displayed. |  
-| `confirm ` | object | null | An confirm object includes onConfirm and onCancel callbak functions and buttonTexts array  |  
-
-### Parameters to `Dashboard:removeNotification`
-same "notification" object that you want to remove it.
-Be sure you pass the same "Notification" object with the same "uid" 
-
-### Example
-```js
-this.send('Dashboard:removeNotification', {
-	notification: {
-           message: 'My custom message !',
-           level: 'success',
-           uid: 'my-notification-id'
-        }
-})
-```
+ enjoy 😁
