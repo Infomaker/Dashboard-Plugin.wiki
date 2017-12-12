@@ -1,36 +1,61 @@
-# Dashboard-Popout-Workspaces DPW (Widget)
-<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dpw-widget/icon.png" width="100">
+# Dashboard Notifications Agent (DNA)
+<img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent/icon.png" width="100">
 
 >`Version: 1.0.0`
 
-With Dashboard Popout Workspaces you can work on multiple workspaces in the same time, you can popout any workspace you want in a new window or you can even Mirror the Dashboard Workspaces in a new window so you can display it in another monitor or cast it by Chromecast.
-
-## Installing
-in your dashboard go to > plugins > install plugin >
-> `https://plugins-prod.s3.amazonaws.com/se-infomaker-dpw-widget`
-### Configure with presentation interval
-- go to Plugins > DPW plugin > settings
-- set your interval time to switch to next Workspace
-
-![dashboard-dpw-widget](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/dpw-widget.gif)
+The DNA Plugin is an Agent to deliver all the Notifications from the Plugins to Dashboard. You communicate with the plugin using events on the namespace `Dashboard:`. There is prebuilt events to `addNotification` and `removeNotification`.
 
 ## Getting started
-* [extend your workspaces](https://github.com/Infomaker/Dashboard/wiki/Dashboard-Popout-Workspaces-Widget-Plugin-(DPW)#popout-current-workspace)
-* [present your workspaces](https://github.com/Infomaker/Dashboard/wiki/Dashboard-Popout-Workspaces-Widget-Plugin-(DPW)#popout-workspaces-presentation)
-* [mirror your workspaces](https://github.com/Infomaker/Dashboard/wiki/Dashboard-Popout-Workspaces-Widget-Plugin-(DPW)#mirror-dashboar-workspaces)
-![GUI.Heading](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/PopoutWorkspaces/popout-workspace-icon.png)
-
-### Extend your workspaces
-##### Popout current workspace
-![GUI.Heading](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/PopoutWorkspaces/popout-workspace-current.png)
-Popout current workspace give you the ability to extend the current workspace in a new window to work on it while you can keep working in another different workspace in the same time.
-
-##### Popout Workspaces Presentation
-![GUI.Heading](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/PopoutWorkspaces/popout-workspace-presentation.png)
-Popout workspace presentation give you the ability to present all your worksapces in a new window and switching between them with a custom time.
-
-##### Mirror Dashboar Workspaces
-![GUI.Heading](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/PopoutWorkspaces/popout-workspace-mirror.png)
-Mirror Dashboard Workspaces is casting Dashboard workspaces in a new window (the active Workspace), any workspace you work on it in Dashboard will be the same in the mirror window
-
- enjoy 😁
+### Installing
+Install Path		
+`https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent/icon.png`
+		
+The plugin needs to be configured in the plugin settings with an slide the switch button to Show Notifications. When installed, activated and configured its ready to use from other plugins.		
+		
+### Waiting for the DNA Agent		
+The plugins load in different order so if you want to start talking to DNA directly the best practice is to use the `ready`method on the dispatcher.		
+```js		
+this.ready("se.infomaker.DNA-Agent", () => {		
+    // Now the DNA Agent is loaded and ready		
+})		
+```		
+		
+## Send Notification		
+To send a notification in DNA use the event name `Dashboard:addNotification`		
+		
+### Example		
+```js		
+this.send('Dashboard:addNotification', {		
+	notification: {		
+           message: 'Your message',		
+           level: 'success',		
+           uid: 503392020		
+        }		
+})		
+```		
+		
+### Parameters to `Dashboard:addNotification`		
+		
+an object named "notification" with these props:		
+		
+| Attr | Type | Default | Description |      		
+| --- | --- | --- | --- |    		
+| `message` | string | "" | Message of the notification |        		
+| `level` | string | "info" | Level of the notification. Available: success, error, warning and info |   		
+| `autoDismiss ` | int | 0 | Delay in seconds for the notification go away. 0 for not auto-dismiss the notification |		
+| `uid ` | int/string | null | Notification won't be display without  the uid. Notifications with same uid won't be displayed. |  		
+		
+### Parameters to `Dashboard:removeNotification`		
+same "notification" object that you want to remove it.		
+Be sure you pass the same "Notification" object with the same "uid" 		
+		
+### Example		
+```js		
+this.send('Dashboard:removeNotification', {		
+	notification: {		
+           message: 'Your message',		
+           level: 'success',		
+           uid: 503392020		
+        }		
+})		
+```
