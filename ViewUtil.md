@@ -12,6 +12,8 @@ const ViewUtil = Dashboard.ViewUtil
 
 * [EnhanceWithClickOutside](https://github.com/Infomaker/Dashboard-Plugin/wiki/ViewUtil#enhancewithclickoutside)
 * [QueryEventWrapper](https://github.com/Infomaker/Dashboard-Plugin/wiki/ViewUtil#queryeventwrapper)
+* [Portal](https://github.com/Infomaker/Dashboard-Plugin/wiki/ViewUtil#portal)
+* [Scrollable](https://github.com/Infomaker/Dashboard-Plugin/wiki/ViewUtil#scrollable)
 
 ### EnhanceWithClickOutside
 ```js
@@ -23,7 +25,42 @@ const ViewUtil = Dashboard.ViewUtil
 | `handleClickOutside` | function | null | callback when a click outside is triggered |
 
 
+### Scrollable example
+```js
+class MyComponent extends Dashboard.Application {
+    render() {
+        return (
+            <ViewUtil.Scrollable>
+                ...
+            </ViewUtil.Scrollable>
+        )
+    }
+}
+```
 
+### Portal
+| Attr | Type | Default | Description |
+| --- | --- | --- | --- |
+| `children` | react elemnts | null | React elemnts to render them inside Portal |
+| `domNode` | doomNode element | null | domNode element to render the children inside it |
+
+> [reactJs Potals](https://reactjs.org/docs/portals.html)
+
+#### Portal example
+```js
+const ViewUtil = Dashboard.ViewUtil
+
+class MyComponent extends Dashboard.Application {
+    render() {
+        return (
+            ViewUtil.Portal(
+                children,
+                domNode
+            )
+        )
+    }
+}
+```
 
 ### QueryEventWrapper
 ```js
