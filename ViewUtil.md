@@ -25,7 +25,7 @@ const ViewUtil = Dashboard.ViewUtil
 | `handleClickOutside` | function | null | callback when a click outside is triggered |
 
 
-### Scrollable example
+### Scrollable
 ```js
 class MyComponent extends Dashboard.Application {
     render() {
