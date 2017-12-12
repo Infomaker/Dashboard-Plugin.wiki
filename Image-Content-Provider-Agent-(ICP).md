@@ -1,6 +1,8 @@
 # Image Content Provider (ICP) Agent
 <img src="https://plugins-prod.s3-eu-west-1.amazonaws.com/se-infomaker-icp/1-0-0/icon.png" width="100">
 
+>`Version: 1.0.0`
+
 ## Description
 ICP containing functionality to create specific image sources
 
