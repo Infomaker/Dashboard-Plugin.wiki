@@ -38,6 +38,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [paragraph](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#paragraph)
 * [popover](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#popover-wrapped)
 * [search](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#search)
+* [suggest search](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#suggestsearch)
 * [section](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#section)
 * [span](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#span)
 * [switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#switchbutton-wrapped)
@@ -85,6 +86,8 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | --- | --- | --- | --- |    
 | `onChange` | function | null | On change callback function. Returns checked boolean | 
 | `className` | string | null | Custom class | 
+| `style` | string | null | Custom inline style |  
+| `checked` | boolean | false | Default checked value|  
 | `label` | string | null | Will render a label component |   
 | `inline` | boolean | false | For display inline |  
 | `disabled` | boolean | false | Disables checkbox if true |  
@@ -100,7 +103,12 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `ref` | string | null | Reference to config checkbox Key |  
+| `className` | string | null | Custom class | 
+| `style` | string | null | Custom inline style |  
+| `checked` | boolean | false | Default checked value|  
 | `label` | string | null | Config name text |  
+| `inline` | boolean | false | For display inline |  
+| `disabled` | boolean | false | Disables checkbox if true |  
  
 ### Full ConfigCheckbox example
 ```js
@@ -124,6 +132,8 @@ constructor(props) {
 | --- | --- | --- | --- |    
 | `ref` | string | null | Reference to config dropdown Key. |  
 | `items` | array | null | Array of items. |  
+| `style` | string | null | Custom inline style |  
+| `className` | string | null | Custom class | 
 | `onSelect` | function | null | Return selected item. |  
 | `selectedItem` | object | null | One of the items in the items array, will be selected at start. |  
  
@@ -162,8 +172,10 @@ const items = [
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `ref` | string | null | Reference to config Key | 
+| `name` | string | null | ConfigEditor label name | 
 | `width` | string | '100%' | The hight of the editor. 'px' or '%' | 
 | `height` | string | '700px' | The hight of the editor. 'px' or '%' | 
+| `style` | string | null | Custom inline style |  
 | `className` | string | null | Custom class | 
  
 ### ConfigEditor example
@@ -178,6 +190,9 @@ const items = [
 | --- | --- | --- | --- |    
 | `ref` | string | null | Reference to config Key |  
 | `name` | string | null | Config name text |  
+| `value` | string | null | Default config input value |  
+| `style` | string | null | Custom inline style |  
+| `className` | string | null | Custom class | 
 | `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
  
 ### Full ConfigInput example
@@ -201,6 +216,8 @@ constructor(props) {
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `ref` | string | null | Reference to config password Key |  
+| `style` | string | null | Custom inline style |  
+| `className` | string | null | Custom class | 
 | `name` | string | null | Config name text |  
 | `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
  
@@ -225,8 +242,10 @@ constructor(props) {
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `ref` | string | null | Reference to config switch button Key |  
-| `name` | string or object | null | Config label text, {left: 'left text', right: 'right text'} |  
+| `label` | string or object | null | Config label text, {left: 'left text', right: 'right text'} |  
 | `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
+| `style` | string | null | Custom inline style |  
+| `className` | string | null | Custom class | 
  
 ### Full ConfigSwitchButton example
 ```js
@@ -252,6 +271,7 @@ constructor(props) {
 | `ref` | string | null | Reference to config textarea Key |  
 | `name` | string | null | Config name text |  
 | `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
+| `style` | string | null | Custom inline style |  
 | `className` | string | null | Custom class |  
  
  ### Full ConfigTextarea example
@@ -275,6 +295,7 @@ constructor(props) {
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `id` | string | null | Id to use it in GUI.Input won't render with out an id |  
+| `style` | string | null | Custom inline style |  
 | `options` | array | null | An array with option item objects to display|  
 | `className` | string | null | Custom class |  
 
@@ -309,7 +330,7 @@ const items = [
 ![GUI.Datalist](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Datalist.gif)
 
 ### DatePicker (wrapped)
-```js           
+```js
 <GUI.DatePicker />
 ```
 
@@ -317,11 +338,26 @@ const items = [
 | --- | --- | --- | --- |    
 | `className` | string | null | Custom class | 
 | `onChange` | function | null | On change callback function. Returns current value | 
+| `selected` | function | null | On select callback function. Returns selected value | 
+| `icon` | string or object | null | Render custom icon with DatePicker | 
+| `label` | string or object | null | Render custom label with DatePicker | 
+| `textMode` | boolean | false | Render DatePicker with the same style and with uneditable mood | 
+| `readOnly` | boolean | false | Disable DatePicker | 
 
+#### icon & label Attr
+```js
+const icon = {
+    position: 'right',
+    iconClass: 'calendar'
+}
+const label='My label text'
+
+<GUI.DatePicker label={label} icon={icon} />
+```
 ![GUI.DatePicker](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.DatePicker.gif)
 
 ### DropMenu (wrapped)
-```js           
+```js
 <GUI.DropMenu items={[]} />
 ```
 Dropmenu is rendered inside a Popover GUI component. It will pass on all props to the Popover so you can also use Popover functionality.
@@ -329,23 +365,23 @@ Dropmenu is rendered inside a Popover GUI component. It will pass on all props t
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `items` | array | null | Array of DropMenu items. |  
-| `title` | string | null | Title of DropMenu items. |  
-| `customIcon` | element | null | Custom icon element. |  
+| `compact` | boolean | true | Array of DropMenu items. |  
 | `iconClass` | string | normal | Class for icon |  
+| `customIcon` | element | null | Custom icon element. | 
 | `iconSize` | string | null | Title of DropMenu items. |  
 | `align` | string | center | Align of DropMenu icon, left, center and right. |  
-| `width` | int | auto | Width of DropMenu. |  
+| `width` | int | auto | Width of DropMenu. `px`|  
 | `height` | string | auto | Height of DropMenu, 'to-bottom' or 'auto' |  
 | `maxWidth` | int | 700 | Max width of DropMenu. |  
 | `maxHight` | int | 300 | Max hight of DropMenu, will be ignored if the height='to-bottom' |  
 | `border` | boolean | true | Border of DropMenu. |  
-| `disabled` | boolean | false | . |  
-
+| `disabled` | boolean | false | Disable DropMenu |  
 
 #### DropMenu item structure
 ```js
 {
     iconClass: "icon class name",
+    id: 'my-drop-menu-custom-id',
     content: "dropmenu item content",
     onClick: () => {
 	//Do Something.		    	
@@ -355,6 +391,7 @@ Dropmenu is rendered inside a Popover GUI component. It will pass on all props t
 
 | Prop | Type | Default | Description |      
 | --- | --- | --- | --- |    
+| `id` | string | null | Custom id, won't be rendered without an ID |   
 | `iconClass` | string | null | Name of icon. Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/). |  
 | `content` | string or element | null | Can be a string or an element. Pass an element to override the default class |   
 | `disabled` | boolean | false | Disable the item |   
@@ -366,6 +403,7 @@ Dropmenu is rendered inside a Popover GUI component. It will pass on all props t
 const items = [
 	{
 		iconClass: "network-1",
+		id: 'my-item-1-id',
 		content: "dropmenu item content 1",
 		onClick: () => {
 			//Do Something.             
@@ -373,6 +411,7 @@ const items = [
 	},
 	{
 		iconClass: "network-2",
+		id: 'my-item-2-id',
 		content: "dropmenu item content 2",
 		disabled: true,
 		onClick: () => {
@@ -381,6 +420,7 @@ const items = [
 	},
 	{
 		iconClass: "network-3",
+		id: 'my-item-3-id',
 		content: "dropmenu item content 3",
 		onClick: () => {
 			//Do Something.             
@@ -518,6 +558,7 @@ const htmlValue = "<h1>Hi there!</h1>"
 | `size` | string | "normal" | Size of button, can be small", "normal", "large" | 
 | `iconColor` | string | "white" | Color of icon, can be e.g "black" or "#333" | 
 | `textColor` | string | "white" | Color of text, can be e.g "black" or "#333" | 
+| `spin` | boolean | false | Spiner Icon | 
 
 ### Icon example
 ```js
@@ -566,25 +607,37 @@ const icons = [
 
 ![GUI.IconSwitch](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.IconSwitch.gif)
 
-### Iframe
+### Webview
 ```js
-<GUI.Iframe src={'my url src'} />
+<GUI.Webview src={'my url src'} />
 ```
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `frameBorder` | integer | 0 | The border for the frame |  
+| `onLoad` | function | null | On load callback returns: `(event, WebviewRef)` |  
+| `identifier` | string | null | Identifier for send and receiving data from/to src web page |  
+| `onReceive` | function | null | On Receive callback function works same as [onMessage](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage) returns: `receivedData`, receivedData should has identifier property same Webview identifier, won't receive any data if the identifier dosen't match  |  
 | `width` | string | 100% | The width for iframe |  
 | `height` | string | 100% | The height for iframe |  
 | `className` | string | null | Custom class |  
 
-### Iframe example
+#### Send Data
+```js
+<Webview src='my-src-url' ref={ref => this.myWebview = ref}/>
+...
+const myDataObj = {
+    // Some data to send ....
+}
+this.myWebView.sendData(myDataObj)
+```
+### Webview example
 ```js
 const url = "https://www.infomaker.se/"
 
-<GUI.Iframe src={url} height={"600px"}/>
+<GUI.Webview src={url} height={"600px"}/>
 ```
-![GUI.Iframe](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Iframe.gif)
+![GUI.Webview](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Iframe.gif)
 
 ### Img
 ```js
@@ -923,6 +976,113 @@ const myButtons =  [
 <GUI.Span text="my-span" />
 ```
 ![GUI.Span](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Span.png)
+
+### SuggestSearch
+```js
+<GUI.Span text="my-span" />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `title` | string | null | A title string represented in upper left corner |  
+| `ocInstance` | object | null | A instance of LCC open content object | 
+| `config` | object | null | A instance of LCC open content object | 
+| `onSearch` | function | null | callback function when a search has occurred | 
+| `cachekey` | string | null | string added to the cache key in order for either have same saved queries for each application or unique ones | 
+
+### Full SuggestSearch example
+```js
+constructor(props) {
+    super(props)
+
+    this.lcc = null
+    this.ocInstance = null
+
+     this.state = {
+        title: "Example",
+        config: {
+            suggestFields: ['PubStatus', 'Tags', 'Authors'],
+            suggestLabels: {'PubStatus': 'Status', 'Tags': 'Tagg', 'Authors': 'Författare'},
+            searchOptions: {
+                start: 0,
+                limit: 10,
+                property: ['uuid', 'PubStatus', 'Tag', 'Authors'],
+                defaultQuery: '*:* NOT PubStatus:draft',
+                filterQuery: 'contenttype:Article',
+                sortField: 'updated',
+                sortAscending: false
+            },
+            initialSearch: [
+                {
+                    "value": "Dans",
+                    "field": "Tags",
+                }, {
+                    "value": "Mat och dryck",
+                    "field": "Tags",
+                }, {
+                    "value": "John Doe",
+                    "field": "Authors",
+                    "operator": "AND"
+                }
+            ]
+        }
+    }
+}
+
+const LCC_BUNDLE = 'io.infomaker.lcc'
+const LCC_GET_LIB = `${LCC_BUNDLE}:getLCCLib`
+const LCC_LIB = `${LCC_BUNDLE}:LCCLib`
+
+componentDidMount() {
+    try {
+        this.ready(LCC_BUNDLE, () => {
+            this.on(LCC_LIB, userData => {
+                let LCC = userData.LCC
+
+                this.lcc = new LCC({
+                    plugin: this,
+                    onLccReadyStateChange: this.onLccReadyStateChange.bind(this)
+                })
+
+                this.lcc.start()
+            })
+
+            this.send(LCC_GET_LIB, {v:1})
+        })
+    } catch(err) {
+        console.warn(err)
+    }
+}
+
+onLccReadyStateChange(lccReady) {
+    this.ocInstance = this.lcc.opencontent("my-opencontent-provider")
+}
+
+onSearch(result) {
+    /**
+        result === {
+            items: [...],
+            search: {
+               start: 0,
+               limit: 10,
+               property: [...list of properties to fetch],
+               q: '(Tags: "Dans" OR Tags: "Mat och dryck") AND Authors: "John Doe" AND contenttype:Article',
+               sort.indexfield: "updated",
+               sort.updated.ascending: false
+            },
+            suggestionSeach: [{value:"Dans", field:"Tags", operator:null}, {value:"Mat och dryck", field:"Tags", operator:null}, {value:"John Doe", field:"Authors", operator:"AND"}],
+            totalHits: 0
+        }
+     */
+}
+
+render() {
+    return (
+        <GUI.SuggestSearch title={this.state.title} ocInstance={this.ocInstance} config={this.state.config} onSearch={this.onSearch} cacheKey={"my-cache-key"} />
+    )
+}
+```
+![GUI.SuggestSearch](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.SuggestSearch.png)
 
 ### SwitchButton (wrapped)
 ```js
