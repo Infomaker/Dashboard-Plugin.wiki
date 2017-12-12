@@ -1,7 +1,18 @@
 # Dashboard-Popout-Workspaces DPW (Widget)
+<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dpw-widget/icon.png" width="100">
+
+>`Version: 1.0.0`
 
 With Dashboard Popout Workspaces you can work on multiple workspaces in the same time, you can popout any workspace you want in a new window or you can even Mirror the Dashboard Workspaces in a new window so you can display it in another monitor or cast it by Chromecast.
 
+## Installing
+in your dashboard go to > plugins > install plugin >
+> `https://plugins-prod.s3.amazonaws.com/se-infomaker-dpw-widget`
+### Configure with presentation interval
+- go to Plugins > DPW plugin > settings
+- set your interval time to switch to next Workspace
+
+![dashboard-dpw-widget](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/dpw-widget.gif)
 
 ## Getting started
 * [extend your workspaces](https://github.com/Infomaker/Dashboard/wiki/Dashboard-Popout-Workspaces-Widget-Plugin-(DPW)#popout-current-workspace)
@@ -21,9 +32,5 @@ Popout workspace presentation give you the ability to present all your worksapce
 ##### Mirror Dashboar Workspaces
 ![GUI.Heading](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/PopoutWorkspaces/popout-workspace-mirror.png)
 Mirror Dashboard Workspaces is casting Dashboard workspaces in a new window (the active Workspace), any workspace you work on it in Dashboard will be the same in the mirror window
-
-### Installing
-in your dashboard go to > plugins > install plugin >
-> `https://plugins-dev.s3.amazonaws.com/se-infomaker-dpw-widget`
 
  enjoy 😁
