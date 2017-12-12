@@ -1,4 +1,5 @@
 # Live Content Cloud Agent Plugin
+<img src="https://plugins-prod.s3.amazonaws.com/io-infomaker-lcc/1-2-1/icon.png" width="100">
 
 The LCC Agent Plugin is an easy way to search Open Content and setup/receive notifications from QueryStreamer vid Infocaster.
 
@@ -8,13 +9,17 @@ The LCC Agent Plugin is an easy way to search Open Content and setup/receive not
 * Add customer configuration to QueryStreamer. Also, add a catch-all property-notify rule in OpenContent Notifier that will notify QS. Talk to the backend team about this.
 * Configure customer access to Infocaster. Talk to the backend team about this.
 
-## Install path
+## Installing
 
-Recommended version: `1-1-0`
+> Recommended version: `1-1-0`
 
+### LCC Agent plugin urls
 * Dev: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
 * Stage: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
 * Prod: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
+
+in your dashboard go to > plugins > install plugin >
+>`https://plugins-prod.s3.amazonaws.com/io-infomaker-lcc/1-2-1`
 
 ## Configuration
 The plugin needs to be configured with endpoints and credentials for InfoCaster, Open Content and QueryStreamer.
@@ -42,8 +47,9 @@ Example config:
     }
   }
 }
-
 ```
+![dashboard-lcc-agent](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/lcc-agent.gif)
+
 # Using LCC Agent
 ## Getting started
 The first thing you need to do is to request a helper LCC class to aid you when performing Open Content queries or streaming QueryStreamer events.
