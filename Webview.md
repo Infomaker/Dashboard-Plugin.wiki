@@ -1,6 +1,8 @@
 # Webview Plugin
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-webview/icon.png" width="100">
 
+>`Version: 1.0.0`
+
 ## Description
 Dashboard webview plugin for loading external websites
 
