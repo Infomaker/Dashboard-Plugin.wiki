@@ -32,8 +32,12 @@ this.send('Dashboard:addNotification', {
            uid: 503392020		
         }		
 })		
-```		
-		
+```
+#### Basic Notifications
+![dashboard-dna-add-notification](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Dashboard.addNotification.gif)
+#### Confirm Notifications
+![dashboard-dna-confirm-notification](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Dashboard.addNotification.Confirm.gif)
+
 ### Parameters to `Dashboard:addNotification`		
 		
 an object named "notification" with these props:		
