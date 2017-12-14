@@ -8,7 +8,9 @@ The DNA Plugin is an Agent to deliver all the Notifications from the Plugins to 
 ## Getting started
 ### Installing
 Install Path		
-`https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent/icon.png`
+`https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent`
+
+![dashboard-dna-confirm-notification](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/dna-agent.gif)
 		
 The plugin needs to be configured in the plugin settings with an slide the switch button to Show Notifications. When installed, activated and configured its ready to use from other plugins.		
 		
