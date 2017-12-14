@@ -37,7 +37,7 @@
 * [Plugin icon](https://github.com/Infomaker/Dashboard-Plugin/wiki/Icon)
 
 ### Default Plugins
-* [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/LCC-Agent)
+* [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
 * [Webview](https://github.com/Infomaker/Dashboard-Plugin/wiki/Webview)
 * [Writer](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer)
 
