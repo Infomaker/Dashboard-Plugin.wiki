@@ -5,7 +5,7 @@
 ## Getting started
 <img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/v1/icon.png" width="100">
 
->`Version: 1.2.0`
+>`Version: 1.1.0`
 
 List and search articles and content based on 'Newsplanner' configuration using LCC.
 
