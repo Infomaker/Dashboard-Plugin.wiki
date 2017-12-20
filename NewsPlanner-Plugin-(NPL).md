@@ -1,5 +1,3 @@
-# ⚠️ Under development ⚠️
-
 # NewsPlanner (NPL) Plugin
 
 ## Getting started
