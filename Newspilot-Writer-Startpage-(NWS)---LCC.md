@@ -1,5 +1,3 @@
-# ⚠️ Under development ⚠️
-
 # Newspilot Writer Startpage (NWS) Agent - (LCC)
 <img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/2-0-0/icon.png" width="100">
 
