@@ -1,5 +1,3 @@
-# ⚠️ Under development ⚠️
-
 # Writer Plugin
 <img src="https://s3-eu-west-1.amazonaws.com/plugins-prod/se-infomaker-writer/icon.png" width="100">
 
