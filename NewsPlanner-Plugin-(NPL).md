@@ -21,23 +21,23 @@ in your dashboard go to > plugins > install plugin >
 
 
 ## What's the new
-- ● Use `ICP Agent Plugin` to load all articles pictures from `OC`.
-- ● Moved `Secure Imgix Host / Secure Imgix Token` settings to `ICP Plugin`
-- ● Fix swipe articles slots with plannerInterval: `week / day`.
-- ● Fix editing article in Modal issues.
-- ● Fix hide selections buttons.
-- ● Edit article in wide Modal to have more space with editing in Writer Plugin.
-- ● Fix mouseoverProperty in config.
-- ● Added new configurable settings:
-    - ● icpProperties:
-        - ● Set `ICP Plugin` properties to fitch articles picture from `OC`
-    - ● dateSearch:
-        - ● Get today date button.
-        - ● Change date search by scrolling with mouse wheel.
-    - ● maxArticles:
-        - ● Set max articles numbers to be displayed in all articles slot.
-    - ● configVersion:
-        - ● Set config version to avoid cached config.
+- Use `ICP Agent Plugin` to load all articles pictures from `OC`.
+- Moved `Secure Imgix Host / Secure Imgix Token` settings to `ICP Plugin`
+- Fix swipe articles slots with plannerInterval: `week / day`.
+- Fix editing article in Modal issues.
+- Fix hide selections buttons.
+- Edit article in wide Modal to have more space with editing in Writer Plugin.
+- Fix mouseoverProperty in config.
+- Added new configurable settings:
+    - icpProperties:
+        - Set `ICP Plugin` properties to fitch articles picture from `OC`
+    - dateSearch:
+        - Get today date button.
+        - Change date search by scrolling with mouse wheel.
+    - maxArticles:
+        - Set max articles numbers to be displayed in all articles slot.
+    - configVersion:
+        - Set config version to avoid cached config.
 
 ## Set your new Config Settings
 ```js
