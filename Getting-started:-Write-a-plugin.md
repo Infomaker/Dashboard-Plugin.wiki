@@ -77,7 +77,7 @@ For now we will fetch new data in the time interval the user sets, in a producti
 Back to the constructor, the refreshRate is now available on the config object if the user has set one, else it will be undefined so a good practice is always using default values, in this case a 5 minute (300000 ms) interval will be good
 
 ```js
-setInterval(() => this.update(), config.refreshRate * 1000 || 300000)
+this.setInterval(() => this.update(), config.refreshRate * 1000 || 300000)
 ```
 
 The data should also be fetched when the agent is installed or a new dashboard instance is loaded so the constructor will also fire a `this.update()` instantly.
@@ -308,7 +308,7 @@ We got an plugin talking to an API, list the items and a details view with only 
 		constructor(config) {
 			super()
 
-			setInterval(() => { this.update() }, config.refreshRate*1000 || 300000)
+			this.setInterval(() => { this.update() }, config.refreshRate*1000 || 300000)
 			this.update()
 
 			this.on('krisinformation:getdata', () => {
