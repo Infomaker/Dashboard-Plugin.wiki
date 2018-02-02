@@ -18,6 +18,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [config editor](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configeditor-wrapped)
 * [config dropDown](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configdropdown-wrapped)
 * [config input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configinput-wrapped)
+* [config json tree](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configjsontree-wrapped)
 * [config password](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configpassword-wrapped)
 * [config switch button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configswitchbutton-wrapped)
 * [config textarea](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configtextarea-wrapped)
@@ -34,6 +35,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
 * [img](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#img)
 * [input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#input)
+* [json tree](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#jsontree-wrapped)
 * [label](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#label)
 * [list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list)
 * [menu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#menu-wrapped)
@@ -374,6 +376,36 @@ constructor(props) {
 <GUI.ConfigInput ref="myConfig" name="My Config Input" validation={['required']} />
 ```
 ![GUI.ConfigInput](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigInput.png)
+
+### ConfigJsonTree (wrapped)
+```js
+<GUI.ConfigJsonTree ref="configRef" name="config text" value={}/> 
+```
+
+| Attr | Type | Default | Description | 
+| --- | --- | --- | --- | 
+| `ref` | string | null | Reference to config Key | 
+| `name` | string | null | ConfigJsonTree name text | 
+| `value` | string | null | Default stringfy JSON object value | 
+| `style` | string | null | Custom inline style | 
+| `className` | string | null | Custom class | 
+| `readOnly` | boolean | false | Read only mode `can't be edit values` | 
+| `disabled` | boolean | false | Disable ConfigJsonTree if it's `true` | 
+ 
+### Full ConfigJsonTree example
+```js
+constructor(props) {
+	super(props)
+	this.state = {
+		myConfig: props.config.myConfig
+	}
+}
+
+<GUI.ConfigJsonTree ref="myConfig" name="My Config JsonTree" />
+```
+![GUI.ConfigJsonTree1](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigJsonTree1.png)
+![GUI.ConfigJsonTree2](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigJsonTree2.png)
+
 
 ### ConfigPassword (wrapped)
 ```js
@@ -848,6 +880,43 @@ const url = "https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshot
 <GUI.Input placeholder="My input placeholder text" onChange={value => console.log(value)} />
 ```
 ![GUI.Input](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Input.png)
+
+### JsonTree (wrapped)
+```js
+<GUI.JsonTree name="My JsonTree name" data={myDataObject} onChange={value => //Do stuff with modyfied DataObject} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- | 
+| `name` | string | null | JsonTree name text | 
+| `data` | object | null | JSON object data | 
+| `style` | string | null | Custom inline style | 
+| `className` | string | null | Custom class | 
+| `readOnly` | boolean | false | Read only mode `can't edit values` | 
+| `disabled` | boolean | false | Disable JsonTree if it's `true` | 
+| `onChange` | function | null | On change callback function. Returns modyfied data object | 
+
+
+### JsonTree example 
+```js
+const myDataObject = {
+    srting: 'My string',
+    object: {
+        key1: 'my key1 value',
+        key2: 'my key2 value'
+        key3: 'my key3 value'
+    },
+    array: [
+        'item1',
+        'item2',
+        'item3'
+    ],
+    boolean: true
+}
+
+<GUI.JsonTree name="Newsday Planner Config (JSON)" data={myDataObject} />
+```
+![GUI.JsonTree](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.JsonTree.gif)
 
 ### Label
 ```js
