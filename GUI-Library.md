@@ -108,6 +108,27 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | `images` | array | null | Array of images url, will be rendered in the right side of card body with a number of images | 
 | `footer` | react elemnt / string | null | Valied react element or string to be rendered on the bottom section of the card | 
 
+#### Card icon as an object
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `iconClass` | string | null | Name of icon. Dashboard leverage the awesome font set Dripicons by [Amit Jakhu](http://www.amitjakhu.com/). View all available icons [here](http://demo.amitjakhu.com/dripicons/). |  
+| `onClick` | function | null |  On click callback function | 
+```js
+const myCardIcon = {
+    iconClass: 'world',
+    onClick: () => {
+        // On icon clicked....
+    }
+}
+
+const myCard = {
+    ...
+    icon: myCardIcon,
+    ...
+}
+```
+
 
 ### Full Card example
 ```js
