@@ -1337,7 +1337,6 @@ tabs: [
 ]
 <GUI.Tabs tabs={myTabs} />
 ```
-![GUI.Tabs](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Tabs.png)
 
 > Advanced tabs:
 ```js
