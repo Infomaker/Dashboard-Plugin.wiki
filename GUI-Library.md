@@ -11,7 +11,9 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 ## GUI components  
 
 * [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
+* [card](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#card)
 * [checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#checkbox)
+* [columns layout](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#columnslayout)
 * [config checkbox](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configcheckbox-wrapped)
 * [config editor](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configeditor-wrapped)
 * [config dropDown](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#configdropdown-wrapped)
@@ -77,16 +79,62 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 ![GUI.Button](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Button.png)
 *If none of submit or reset is declared button will render as a normal button. If both submit and reset is declared button will be rendered as a submit button.*  
 
+### Card
+```js
+<GUI.Card card={myCard} />
+``` 
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `className` | string | null | Custom class | 
+| `style` | object | null | Custom inline style |  
+| `width` | string | null | Custom width style |  
+| `height` | string | null | Custom height style |  
+| `disabled` | boolean | false | Disables card if true |  
+| `onClick` | function | null | On click callback function for click on the whole card, returns passed card object | 
+
+*GUI.Card takes drag/drop props see: [GUI.Wrapper](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#wrapper) for more details.
+
+#### card item structure
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `title` | string | null | Mouse over data-tooltip title | 
+| `status` | string | null | Card handler on left side, Supported status: `draft, done, approved, withheld, usable, canceled` | 
+| `icon` | react elemnt / object | null | Valied react element to render on the right side of the card header, if it's an object will use GUI.Icon to be rendered | 
+| `header` | react elemnt / string | null | Valied react element or string to be rendered on the top section of the card | 
+| `headline` | string | null | Custom headline will be rendered in the top of the card body | 
+| `content` | react elemnt | null | Valid react element to be rendered in the body section of the card | 
+| `images` | array | null | Array of images url, will be rendered in the right side of card body with a number of images | 
+| `footer` | react elemnt / string | null | Valied react element or string to be rendered on the bottom section of the card | 
+
+
+### Full Card example
+```js
+const myCard = {
+    title: 'My card No: 1',
+    status: 'done',
+    header: myHeaderComponent,
+    headline: 'Boomers smugglas in via Helsinborgs hamn och monteras på bilar - "De ska explodera när bilen öppnas"',
+    images: ['http://www.url.se/image1.png', 'http://www.url.se/image2.png'],
+    footer: 'SVERIGE | NYHET |​​​​​​​ Mathilda Sigurdardottir'
+}
+
+<GUI.Card card={myCard} onClick={card => //Do stuff with the card....}/>
+```
+![GUI.Card](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Card.png)
+
+
 ### Checkbox
 ```js
 <GUI.Checkbox className="custom-class" onChange={checked => {}} />
-```
+``` 
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `onChange` | function | null | On change callback function. Returns checked boolean | 
 | `className` | string | null | Custom class | 
-| `style` | string | null | Custom inline style |  
+| `style` | object | null | Custom inline style |  
 | `checked` | boolean | false | Default checked value|  
 | `label` | string | null | Will render a label component |   
 | `inline` | boolean | false | For display inline |  
@@ -94,6 +142,104 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 ### Checkbox example
 ![GUI.Checkbox](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Checkbox.png)
+
+### ColumnsLayout
+```js
+<GUI.ColumnsLayout className="custom-class" columns={columns} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `id` | string | null | Id for each column, Column won't be rendered without an id | 
+| `columns` | array | null | Array encluds cloumns objects | 
+| `columnsClass` | string | null | Custom class will be applied for all columns | 
+| `rowsClass` | string | null | Custom class will be applied for all column's rows | 
+| `className` | string | null | Custom class will be applied for ColumnsLayout wrapper | 
+
+#### column item structure
+```js
+[
+    {
+        id: '63a43aa4-29b5-4e84-b0d2-52de5adfd1ef',
+        align: 'left',
+        rows: [
+            {
+                id: '12fd54-2gfd5-400e84-b0dddd2-gfdde5a41',
+                content: 'My row content'
+            }
+        ]
+    }
+]
+```
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `id` | string | null | Id for each row, Row won't be rendered without an id | 
+| `rows` | array | null | Array encluds rows objects | 
+| `content` | react elemnt | null | Valied react element or string | 
+| `className` | string | null | Custom class will be applied just for this row | 
+
+### Full ColumnsLayout example
+```js
+const columns = [
+    {
+        id: '63a43aa4-29b5-4e84-b0d2-52de5adfd1ef',
+        align: 'left',
+        rows: [
+            {
+                id: 'columns-1-rows-1-id',
+                content: 'column 1 - row 1'
+            },
+            {
+                id: 'columns-1-rows-2-id',
+                content: 'column 1 - row 2'
+            },
+            {
+                id: 'columns-1-rows-3-id',
+                content: 'column 1 - row 3'
+            }
+        ]
+    },
+    {
+        id: 'ffdf35-f3325-00sd-1cxxxa-sd2ffjj39717s',
+        align: 'center',
+        rows: [
+            {
+                id: 'columns-2-rows-1-id',
+                content: 'column 2 - row 1'
+            },
+            {
+                id: 'columns-2-rows-2-id',
+                content: 'column 2 - row 2'
+            },
+            {
+                id: 'columns-2-rows-3-id',
+                content: 'column 2 - row 3'
+            }
+        ]
+    },
+    {
+        id: '12fd54-2gfd5-400e84-b0dddd2-gfdde5a41',
+        align: 'right',
+        rows: [
+            {
+                id: 'columns-3-rows-1-id',
+                content: 'column 3 - row 1'
+            },
+            {
+                id: 'columns-3-rows-2-id',
+                content: 'column 3 - row 2'
+            },
+            {
+                id: 'columns-3-rows-3-id',
+                content: 'column 3 - row 3'
+            }
+        ]
+    }
+]
+
+<GUI.ColumnsLayout columns={columns} columnsClass={'my-custom-columns-class'} rowsClass={'my-custom-rows-class'}/>
+```
+![GUI.ColumnsLayout](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ColumnsLayout.png)
 
 ### ConfigCheckbox (wrapped)
 ```js
@@ -1372,4 +1518,3 @@ this.send({
 
 <GUI.Popover eventId={'my-popover-eventId'} />
 ```
-
