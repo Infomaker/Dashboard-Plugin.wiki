@@ -10,9 +10,8 @@ List and search articles and content based on 'Newsplanner' configuration using 
 ![dashboard-newsplanner](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/newsplanner.png)
 ### Installing
 in your dashboard go to > plugins > install plugin >
-> Dev: `https://plugins-dev.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/v1`
-> Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/v1`
-> Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/v1`
+- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/v1`
+- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/v1`
 #### Required plugins:
 > wiki urls
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
