@@ -18,7 +18,7 @@ in your dashboard go to > plugins > install plugin >
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
 - `https://plugins-prod.s3.amazonaws.com/io-infomaker-lcc/1-2-1`
 ##### [ICP Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
-- `https://plugins-prod.s3-eu-west-1.amazonaws.com/se-infomaker-icp/1-0-0``
+- `https://plugins-prod.s3-eu-west-1.amazonaws.com/se-infomaker-icp/1-0-0`
 #### Recommended plugins:
 > wiki urls
 ##### [DNA Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
