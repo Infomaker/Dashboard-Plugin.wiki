@@ -1,3 +1,14 @@
+## 1.6.0
+
+* Enriched plugin descriptions. Manifest supports markdown_url, enables markdown in plugin view.
+* New GUI component Card
+* New GUI component WriterPublishFlow
+* Added logout in top right menu (only supported in Chrome)
+* Implemented BEM (Block, Element, Modifier) for GUI Components
+* Plugin config is stored encrypted in S3
+* Bug fixes 🐛
+
+
 ## 1.4.0
 
 * Plugin that throw errors will not affect other plugins. Improved plugin error handling and stack trace for plugin developers
