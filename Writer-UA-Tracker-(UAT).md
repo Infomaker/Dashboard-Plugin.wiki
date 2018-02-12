@@ -15,7 +15,6 @@ Install Path
 The plugin needs to be configured in the plugin settings with streams providers.
 - go to Plugins > UA-tracker Agent > settings
 - add your own config inside the configEditor field
-- 
 
 #### config example
 ```js 
