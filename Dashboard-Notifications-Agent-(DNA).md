@@ -7,8 +7,9 @@ The DNA Plugin is an Agent to deliver all the Notifications from the Plugins to 
 
 ## Getting started
 ### Installing
-Install Path		
-`https://plugins-prod.s3.amazonaws.com/se-infomaker-dna-agent/v1`
+Install Path
+Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent/v1`
+Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dna-agent/v1`
 
 ![dashboard-dna-confirm-notification](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/dna-agent.gif)
 		
