@@ -18,6 +18,25 @@ in your dashboard go to > plugins > install plugin >
 ##### [ICP Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
 >install path: `https://plugins-prod.s3-eu-west-1.amazonaws.com/se-infomaker-icp/1-0-0`
 
+##### [UA-T Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer-UA-Tracker-(UAT))
+>install path: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-ua-tracker/v1`
+
+##### [DNA Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
+>install path: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent`
+
+
+## What's the new
+- User UA-T Agent to get locked articles.
+- Use Dashboard GUI.Card to view articles in more clear way.
+- Use `ICP Agent Plugin` to load all articles pictures from `OC`.
+- Moved `Secure Imgix Host / Secure Imgix Token` settings to `ICP Plugin`
+- Edit article in wide Modal to have more space with editing in Writer Plugin.
+- Added new configurable settings:
+    - icpProperties:
+        - Set `ICP Plugin` properties to fitch articles picture from `OC`
+    - UA-Tracker:
+        - Set UA-T provider to see locked article
+
 ![dashboard-nws-plugin-lcc](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/nws-plugin-lcc.gif)
 
 ### Configure
