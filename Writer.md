@@ -1,7 +1,7 @@
 # Writer Plugin
-<img src="https://s3-eu-west-1.amazonaws.com/plugins-prod/se-infomaker-writer/icon.png" width="100">
+<img src="https://s3-eu-west-1.amazonaws.com/plugins-prod/se-infomaker-writer/v1/icon.png" width="100">
 
->`Version: 1.0.1`
+>`Version: 1.2.1`
 
 The Writer is not developed by the Dashboard team, so if you have any questions, issues or want to know more about the Writer go to [https://infomaker.github.io/NPWriterDevelopers/](https://infomaker.github.io/NPWriterDevelopers)
 
@@ -12,7 +12,8 @@ Embed the Infomaker Writer directly into your Dashboard.
 ![dashboard-writer](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Writer.png)
 #### Installing
 in your dashboard go to > plugins > install plugin >
-> `https://plugins-prod.s3.amazonaws.com/se-infomaker-writer/v1`
+- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-writer/v1`
+- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-writer/v1`
 
 #### Configured with a Writer endpoint
 - in your Dashboard go to > plugins > Writer > settings.
