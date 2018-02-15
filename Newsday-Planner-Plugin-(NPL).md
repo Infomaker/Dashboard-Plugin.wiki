@@ -107,6 +107,10 @@ in your dashboard go to > plugins > install plugin >
 
 ## Example config:
 
+* [A full confiig example can be found here. ](https://github.com/Infomaker/Dashboard-Newsplanner/blob/master/src/js/components/plugin/config.json)
+* [An overrides example used in a specific workspace to display a Newsplanner with a full week](https://github.com/Infomaker/Dashboard-Newsplanner/blob/master/src/js/components/plugin/config_week.json)
+
+
 ```js
 {
     "configVersion": 2,
