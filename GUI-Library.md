@@ -1559,6 +1559,9 @@ class Application extends Dashboard.Application {
 ![GUI.WidgetIcon](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.WidgetIcon.png)
 
 ### WriterPublishFlow
+#### This GUI simulate Writer publish flow menu
+![GUI.WriterPublishFlow0](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.WriterPublishFlow+0.png)
+
 ```js
 <GUI.WriterPublishFlow
     article={article}
