@@ -7,19 +7,19 @@
 
 List and search articles and content based on 'Newsplanner' configuration using LCC.
 
-![dashboard-newsplanner](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/newsplanner.png)
+![dashboard-newsplanner](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Newsday+Planner+1.png)
 ### Installing
 in your dashboard go to > plugins > install plugin >
 - Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/v1`
 - Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/v1`
 #### Required plugins:
-> wiki urls
+
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
 - `https://plugins-prod.s3.amazonaws.com/io-infomaker-lcc/1-2-1`
 ##### [ICP Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
 - `https://plugins-prod.s3-eu-west-1.amazonaws.com/se-infomaker-icp/1-0-0`
 #### Recommended plugins:
-> wiki urls
+
 ##### [DNA Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
 - `https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent`
 
@@ -47,7 +47,7 @@ in your dashboard go to > plugins > install plugin >
 ## TODO:
 - Support Drag-Drop articles between slots.
 - Support Drag-Drop articles from WriterStartPage Plugin.
-- 
+
 ## Set your new Config Settings
 ```js
 {
