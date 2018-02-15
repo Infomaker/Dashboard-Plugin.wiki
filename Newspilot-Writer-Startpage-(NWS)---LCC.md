@@ -1,7 +1,7 @@
 # Newspilot Writer Startpage (NWS) Agent - (LCC)
 <img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/2-0-0/icon.png" width="100">
 
->`Version: 2.0.0`
+>`Version: 2.1.0`
 
 ## Description
 Lists articles from OC and live updates using QS (part of LCC)
