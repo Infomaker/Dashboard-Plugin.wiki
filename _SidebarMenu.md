@@ -1,9 +1,8 @@
 # Menu
 * Plugins
-  * [(ICP) Image Content Provider](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
-  * [(DNA) Dashboard Notification Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
-  * [(DPW) Dashboard Popout Workspaces Widget](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Popout-Workspaces-Widget-(DPW))
-  * [(NWS) Newspilot Writer Startpage](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newspilot-Writer-Startpage-(NWS)---LCC)
-  * [(DPW) Dashboard Popout Workspaces Widget](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Popout-Workspaces-Widget-(DPW))
-  * [(LCC) Live Content Cloud Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
-  * [(NDP) Newsday Planner](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Plugin-(NPL))
+  * [Image Content Provider (ICP) ](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
+  * [Dashboard Notification Agent (DNA) ](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
+  * [Dashboard Popout Workspaces Widget (DPW)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Popout-Workspaces-Widget-(DPW))
+  * [Newspilot Writer Startpage (NWS)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newspilot-Writer-Startpage-(NWS)---LCC)
+  * [Live Content Cloud Agent (LCC)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
+  * [Newsday Planner (NDP)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Plugin-(NPL))
