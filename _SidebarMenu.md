@@ -7,3 +7,6 @@
   * [Newspilot Writer Startpage (NWS)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newspilot-Writer-Startpage-(NWS)---LCC)
   * [Live Content Cloud Agent (LCC)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
   * [Newsday Planner (NPL)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Plugin-(NPL))
+  * [Writer](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer)
+  * [Writer UA-Tracker](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer-UA-Tracker-(UAT))
+  * [Webview](https://github.com/Infomaker/Dashboard-Plugin/wiki/Webview)
