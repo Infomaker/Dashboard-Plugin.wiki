@@ -1558,6 +1558,49 @@ class Application extends Dashboard.Application {
 ```
 ![GUI.WidgetIcon](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.WidgetIcon.png)
 
+### WriterPublishFlow
+```js
+<GUI.WriterPublishFlow
+    article={article}
+    writerPublishFlow={writerFlowConfig}
+    onFlowClicked={actions => console.log(actions)}
+    articleHasUpdated={this.state.articleHasUpdated}
+    onPubStopChange={date => console.log(date)}
+    onPubStartChange={date => console.log(date)}
+    onClose={() => {}}
+/>
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `className` | string | null | Custom class |  
+| `article` | object | null | Article object structure. |
+| `writerPublishFlow` | object | null | Writer workflow config, can be found: `https://WRITER_ENDPOINT/api/config` > plugins[id: se.infomaker.publishflow].data.workflow |
+| `onClose` | function | null | On close callback function will be called when GUI.WriterPublishFlow will un mount |
+| `onPubStartChange` | function | null | On pubStart date/time value changed |
+| `onPubStopChange` | function | null | On pubStop date/time value changed |
+| `onFlowClicked` | function | null | On any flow actions clicked, will pass actions object |
+
+> "se.infomaker.publishflow" is the only plugin supported, please be sure that you have this version in your Writer config or contact the support team
+
+#### Article item structure:
+> **--- All of article item properties are required ---**
+```js
+{
+    uuid: 'ARTICLE_UUID',
+    status: 'DEFAULT_WRITER_STATUS', // draft, done, approved, withheld, usable, canceled
+    hasPublishedVersion: 'WRITER_HAS_PUBLISH_VERSION_VALUE', // true or false
+    headline: 'ARTICLE_HEADLINE_VALUE',
+    published: 'ARTICLE_PUBDATE_VALUE',
+    pubStart: 'ARTICLE_PUBSTART_VALUE',
+    pubStop: 'ARTICLE_PUBSTOP_VALUE'
+}
+```
+
+### WriterPublishFlow example
+![GUI.WriterPublishFlow1](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.WriterPublishFlow+1.png)
+![GUI.WriterPublishFlow2](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.WriterPublishFlow+2.png)
+
 ### Wrapper
 ```js
 <GUI.Wrapper>
@@ -1581,6 +1624,8 @@ class Application extends Dashboard.Application {
 | `infoZone` | boolean | false | Custom blue area style |
 | `dangerZone` | boolean | false | Custom red area style |
 | `dropZone` | boolean | false | Custom drop area style when an item be dropped in|
+
+
 
 Use Wrapper to wrap your content when your return multiple children in a render return statement. It is also possible to pass a style object to style the wrapper with, and by this way affect the children.
 
