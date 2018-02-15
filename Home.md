@@ -22,6 +22,9 @@
 ### GUI
 * [GUI Library](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library)
 
+### ViewUtil
+* [ViewUtil Library](https://github.com/Infomaker/Dashboard-Plugin/wiki/ViewUtil)
+
 ### Modal
 * [Modal](https://github.com/Infomaker/Dashboard-Plugin/wiki/Modal)
 
