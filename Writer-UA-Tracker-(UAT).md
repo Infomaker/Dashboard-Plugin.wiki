@@ -9,7 +9,8 @@ Track opened/locked Writer Articles with UA-Tracker Agent
 ## Installation & Configuration
 ### Install
 Install Path		
-`https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-ua-tracker/v1`
+- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-ua-tracker/v1`
+- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-ua-tracker/v1`
 
 ### Configure
 The plugin needs to be configured in the plugin settings with streams providers.
