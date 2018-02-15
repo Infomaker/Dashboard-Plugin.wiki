@@ -103,6 +103,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 | --- | --- | --- | --- |    
 | `title` | string | null | Mouse over data-tooltip title | 
 | `status` | string | null | Card handler on left side, Supported status: `draft, done, approved, withheld, usable, canceled` | 
+| `statusColor` | css color value | null | Custom card handler color | 
 | `icon` | react elemnt / object | null | Valied react element to render on the right side of the card header, if it's an object will use GUI.Icon to be rendered | 
 | `header` | react elemnt / string | null | Valied react element or string to be rendered on the top section of the card | 
 | `headline` | string | null | Custom headline will be rendered in the top of the card body | 
@@ -574,6 +575,7 @@ Dropmenu is rendered inside a Popover GUI component. It will pass on all props t
 | `maxWidth` | int | 700 | Max width of DropMenu. |  
 | `maxHight` | int | 300 | Max hight of DropMenu, will be ignored if the height='to-bottom' |  
 | `border` | boolean | true | Border of DropMenu. |  
+| `scrollable` | boolean | true | Render passed content inside a scrollable wrapper |  
 | `disabled` | boolean | false | Disable DropMenu |  
 
 #### DropMenu item structure
