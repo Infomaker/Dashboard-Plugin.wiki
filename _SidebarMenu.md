@@ -5,6 +5,7 @@
   * [Dashboard Notification Agent (DNA) ](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
   * [Dashboard Popout Workspaces Widget (DPW)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Popout-Workspaces-Widget-(DPW))
   * [Newspilot Writer Startpage (NWS)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newspilot-Writer-Startpage-(NWS)---LCC)
+    * [NWS - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newspilot-Writer-Startpage-Config)
   * [Live Content Cloud Agent (LCC)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
   * [Newsday Planner (NPL)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Plugin-(NPL))
   * [Writer](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer)
