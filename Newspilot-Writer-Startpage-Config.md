@@ -15,6 +15,7 @@
         "width": 70,
         "height": 40
     },
+    "uaTrackerProvider": "UA_TRACKER_PROVIDER_NAME",
     "resultsPerPage": 10,
     "showUpdated": true,
     "mouseOver": {
