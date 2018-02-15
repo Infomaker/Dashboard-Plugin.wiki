@@ -1,5 +1,3 @@
-# ⚠️ Under development ⚠️
-
 ## Get a reference to the ViewUtil object
 The Dashboard object exposes a ViewUtil class. You can access it like this:
 
