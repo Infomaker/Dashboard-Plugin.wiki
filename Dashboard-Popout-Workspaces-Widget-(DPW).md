@@ -1,5 +1,5 @@
 # Dashboard-Popout-Workspaces DPW (Widget)
-<img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-dpw-widget/icon.png" width="100">
+<img src="https://s3-eu-west-1.amazonaws.com/plugins-prod/se-infomaker-dpw-widget/icon.png" width="100">
 
 >`Version: 1.0.0`
 
