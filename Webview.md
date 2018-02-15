@@ -8,8 +8,10 @@ Dashboard webview plugin for loading external websites
 
 ### Installing
 in your dashboard go to > plugins > install plugin >
->`https://plugins-prod.s3.amazonaws.com/se-infomaker-webview`
+- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-webview`
+- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-webview`
 
+### Get started
 - after activeating Webview Plugin in your workspace click on add Application icon at the center-bottom.
 - and then click on add button beside Webview plugin
 - go to applications settings > add your url to display.
