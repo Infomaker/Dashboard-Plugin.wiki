@@ -1,3 +1,7 @@
+## 1.7.0
+* GUI components fixes
+* Performance improvements 💪
+
 ## 1.6.0
 
 * Enriched plugin descriptions. Manifest supports markdown_url, enables markdown in plugin view.
