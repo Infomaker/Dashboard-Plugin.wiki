@@ -18,6 +18,14 @@
         "today": true,
         "changeWithScroll": false
     },
+    "articleExtractors": {
+        "pubStatus": "PUBSTATUS_EXTRACTOR_XPATH",
+        "pubStop": "PUBSTOP_EXTRACTOR_XPATH",
+        "pubStart": "PUBSTART_EXTRACTOR_XPATH",
+        "pubDate": "PUBDATE_EXTRACTOR_XPATH",
+        "hasPublishedVersion": "WRITERHASPUBLISHEDVERSION_EXTRACTOR_XPATH"
+    },
+    "uaTrackerProvider": "YOUR_UAT_PROVIDER_NAME_FROM_UA-T_PLUGIN_SETTINGS",
     "maxArticles": 10,
     "plannerInterval": "day",
     "plannerLocale": "sv",
@@ -41,7 +49,8 @@
         "Subjects",
         "ImageURIs",
         "Huvudkanal",
-        "Artikeltyp"
+        "Artikeltyp",
+        "WriterHasPublishedVersion"
     ],
     "articlePropertyMap": {
         "Updated": "updated",
@@ -59,6 +68,7 @@
         "Newsvalue": "Newsvalue",
         "Products": "Products",
         "MouseoverProperty": "Status",
+        "HasPublishedVersion": "WriterHasPublishedVersion"
     },
     "togglers": [
         {
