@@ -39,11 +39,11 @@ in your dashboard go to > plugins > install plugin >
 {
     ...
     "articleExtractors": {
-        "pubStatus": "PUBSTATUS_XPATH",
-        "pubStop": "PUBSTOP_XPATH",
-        "pubStart": "PUBSTART_XPATH",
-        "pubDate": "PUBDATE_XPATH",
-        "hasPublishedVersion": "WRITERHASPUBLISHEDVERSION_XPATH"
+        "pubStatus": "PUBSTATUS_EXTRACTOR_XPATH",
+        "pubStop": "PUBSTOP_EXTRACTOR_XPATH",
+        "pubStart": "PUBSTART_EXTRACTOR_XPATH",
+        "pubDate": "PUBDATE_EXTRACTOR_XPATH",
+        "hasPublishedVersion": "WRITERHASPUBLISHEDVERSION_EXTRACTOR_XPATH"
     },
     ...
     "uaTrackerProvider": "YOUR_UAT_PROVIDER_NAME_FROM_UA-T_PLUGIN_SETTINGS",
