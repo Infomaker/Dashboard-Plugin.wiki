@@ -3,9 +3,9 @@
 ## Getting started
 <img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/v1/icon.png" width="100">
 
->`Version: 1.2.1`
+>`Version: 1.3.0`
 
-List and search articles and content based on 'Newsplanner' configuration using LCC.
+List and search articles and content based on 'Newsday Planner' configuration using LCC.
 
 ![dashboard-newsplanner](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Newsday+Planner+1.png)
 ### Installing
@@ -23,13 +23,9 @@ in your dashboard go to > plugins > install plugin >
 ##### [UA-T Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer-UA-Tracker-(UAT))
 - `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-ua-tracker/v1`
 
-
-
-
 ## What's the new
-- Drag-Drop articles between slots.
-- Drag-Drop articles from WriterStartPage Plugin.
-- Added Writer publishFlow menu to update articles `status, pubStart, pubStop`.
+- Supported `English, Swedish and Arabic` languages.
+- Bug fixes 🐛.
 
 ## **In order to make DND works you should add "articleExtractors" & "uaTrackerProvider" config**
 ## **And add `PubStart, PubStop, WriterHasPublishedVersion` in ocProperties in your config**
