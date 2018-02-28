@@ -25,7 +25,7 @@ in your dashboard go to > plugins > install plugin >
 
 ### [Newsday Planner Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Release-Notes)
 
-## What's the new
+## What's new
 - Supported `English, Swedish and Arabic` languages.
 - Bug fixes 🐛.
 
