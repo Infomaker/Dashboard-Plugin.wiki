@@ -23,6 +23,8 @@ in your dashboard go to > plugins > install plugin >
 ##### [UA-T Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer-UA-Tracker-(UAT))
 - `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-ua-tracker/v1`
 
+### [Newsday Planner Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Release-Notes)
+
 ## What's the new
 - Supported `English, Swedish and Arabic` languages.
 - Bug fixes 🐛.
