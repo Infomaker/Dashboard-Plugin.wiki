@@ -13,7 +13,6 @@
 ### Installing
 in your dashboard go to > plugins > install plugin >
 - Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-widget-buttons/v1`
-- Prod: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-widget-buttons/v1`
 
 ### [Dashboard Widget Buttons Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Widget-Buttons-Release-Notes)
 
