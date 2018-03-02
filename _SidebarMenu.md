@@ -3,6 +3,7 @@
 * Plugins
   * [Image Content Provider (ICP) ](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
   * [Notification Agent (DNA) ](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
+  * [Widget Buttons (DWB)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Widget-Buttons-(DWB))
   * [Popout Workspaces (DPW)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Popout-Workspaces-Widget-(DPW))
   * [Writer Startpage (NWS)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newspilot-Writer-Startpage-(NWS)---LCC)
     * [NWS - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newspilot-Writer-Startpage-Config)
