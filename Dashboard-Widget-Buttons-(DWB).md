@@ -5,8 +5,6 @@
 
 >`Version: 1.1.0`
 
-List and search articles and content based on 'Newsday Planner' configuration using LCC.
-
 ![dashboard-widget-buttons-2](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/DashboardWidgetButtons+2.png)
 ![dashboard-widget-buttons-1](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/DashboardWidgetButtons+1.png)
 
