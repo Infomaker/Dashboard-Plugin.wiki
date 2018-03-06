@@ -17,7 +17,7 @@
     },
     "uaTrackerProvider": "UA_TRACKER_PROVIDER_NAME",
     "sorting": {
-        "field": "updated"
+        "field": "YOUR_SORT_PROPERTY_FIELD" // or remove sorting object to get the default 'updated'
     },
     "resultsPerPage": 10,
     "showUpdated": true,
