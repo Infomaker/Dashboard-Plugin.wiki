@@ -1,7 +1,7 @@
 # Writer Plugin
 <img src="https://s3-eu-west-1.amazonaws.com/plugins-prod/se-infomaker-writer/v1/icon.png" width="100">
 
->`Version: 1.2.1`
+>`Version: 1.3.0`
 
 The Writer is not developed by the Dashboard team, so if you have any questions, issues or want to know more about the Writer go to [https://infomaker.github.io/NPWriterDevelopers/](https://infomaker.github.io/NPWriterDevelopers)
 
@@ -13,7 +13,13 @@ Embed the Infomaker Writer directly into your Dashboard.
 #### Installing
 in your dashboard go to > plugins > install plugin >
 - Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-writer/v1`
-- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-writer/v1`
+- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-writer/v1` 
+
+## [Writer Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer-Release-Notes)
+
+## what's new
+- Added new widget to ctreate new articles in a Modal in Dashboard or in a new window instead
+- GUI components fixes.
 
 #### Configured with a Writer endpoint
 - in your Dashboard go to > plugins > Writer > settings.
