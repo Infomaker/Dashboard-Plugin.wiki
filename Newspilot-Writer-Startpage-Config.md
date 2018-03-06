@@ -16,6 +16,9 @@
         "height": 40
     },
     "uaTrackerProvider": "UA_TRACKER_PROVIDER_NAME",
+    "sorting": {
+        "field": "updated"
+    },
     "resultsPerPage": 10,
     "showUpdated": true,
     "mouseOver": {
