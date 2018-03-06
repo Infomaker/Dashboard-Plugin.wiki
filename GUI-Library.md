@@ -1226,7 +1226,7 @@ const myButtons =  [
 | --- | --- | --- | --- |    
 | `title` | string | null | A title string represented in upper left corner |  
 | `ocInstance` | object | null | A instance of LCC open content object | 
-| `config` | object | null | A instance of LCC open content object | 
+| `config` | object | null | Object containing config for suggest search (see below) | 
 | `onSearch` | function | null | callback function when a search has occurred | 
 | `cachekey` | string | null | string added to the cache key in order for either have same saved queries for each application or unique ones | 
 
