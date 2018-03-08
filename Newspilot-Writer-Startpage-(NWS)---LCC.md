@@ -1,7 +1,7 @@
 # Newspilot Writer Startpage (NWS) Agent - (LCC)
 <img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/2-0-0/icon.png" width="100">
 
->`Version: 2.1.0`
+>`Version: 2.2.0`
 
 ## Description
 Lists articles from OC and live updates using QS (part of LCC)
@@ -24,18 +24,12 @@ in your dashboard go to > plugins > install plugin >
 ##### [DNA Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
 >install path: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent`
 
+## [Newspilot Writer Startpage Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newspilot-Writer-Startpage-Release-Notes)
 
 ## What's the new
-- User UA-T Agent to get locked articles.
-- Use Dashboard GUI.Card to view articles in more clear way.
-- Use `ICP Agent Plugin` to load all articles pictures from `OC`.
-- Moved `Secure Imgix Host / Secure Imgix Token` settings to `ICP Plugin`
-- Edit article in wide Modal to have more space with editing in Writer Plugin.
-- Added new configurable settings:
-    - icpProperties:
-        - Set `ICP Plugin` properties to fitch articles picture from `OC`
-    - UA-Tracker:
-        - Set UA-T provider to see locked article
+- Added autoSearch to to search with default query when WSP has been loaded.
+- Fixed duplicated articles.
+- Improve edit articles with Writer plugin.
 
 ![dashboard-nws-plugin-lcc](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/nws-plugin-lcc.gif)
 
@@ -64,17 +58,29 @@ In the configuration there is possibility to add a 'weight' on a suggest-propert
 
 ``` 
 
-
-## Specify which OC property to use for sorting.
-
-__This property must be a date__
+## specify with autoSearch to start searching when the plugin has been loaded
 
 ``` json
 
 {
-  ...
-  "sortProperty": "Modified",
-  ...
+    ...
+   "autoSearch": true
+    ...
+}
+
+```
+
+## Specify which OC property to use for sorting.
+
+``` json
+
+{
+    ...
+    "sorting": {
+        "field": "YOUR_SORT_PROPERTY_FIELD", // or remove sorting object to get the default 'updated'
+        "ascending": false
+    },
+    ...
 }
 
 ```
