@@ -2,6 +2,7 @@
 * Added autoSearch to to search with default query when WSP has been loaded.
 * Fixed duplicated articles.
 * Improve edit articles with Writer plugin.
+* Added configured freeText suggest order.
 
 ## 2.1.0
 * User UA-T Agent to get locked articles.
