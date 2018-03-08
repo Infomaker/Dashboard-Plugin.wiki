@@ -30,6 +30,7 @@ in your dashboard go to > plugins > install plugin >
 - Added autoSearch to to search with default query when WSP has been loaded.
 - Fixed duplicated articles.
 - Improve edit articles with Writer plugin.
+- Added configured freeText suggest order.
 
 ![dashboard-nws-plugin-lcc](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/nws-plugin-lcc.gif)
 
