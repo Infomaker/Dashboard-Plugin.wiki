@@ -40,7 +40,8 @@
     ],
     "suggestOrder": {
         "Tags": 30,
-        "Authors": 10
+        "Authors": 10,
+        "_freeText": 40
     },
     "propertiesToFetch": [
         "uuid",
