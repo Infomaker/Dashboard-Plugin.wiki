@@ -1,0 +1,16 @@
+## 2.2.0
+* Added autoSearch to to search with default query when WSP has been loaded.
+* Fixed duplicated articles.
+* Improve edit articles with Writer plugin.
+
+## 2.1.0
+* User UA-T Agent to get locked articles.
+* Use Dashboard GUI.Card to view articles in more clear way.
+* Use `ICP Agent Plugin` to load all articles pictures from `OC`.
+* Moved `Secure Imgix Host / Secure Imgix Token` settings to `ICP Plugin`
+* Edit article in wide Modal to have more space with editing in Writer Plugin.
+* Added new configurable settings:
+    * icpProperties:
+        * Set `ICP Plugin` properties to fitch articles picture from `OC`
+    * UA-Tracker:
+        * Set UA-T provider to see locked article
