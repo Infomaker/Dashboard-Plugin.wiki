@@ -16,6 +16,7 @@
         "height": 40
     },
     "uaTrackerProvider": "UA_TRACKER_PROVIDER_NAME",
+    "autoSearch": true,
     "sorting": {
         "field": "YOUR_SORT_PROPERTY_FIELD" // or remove sorting object to get the default 'updated'
     },
