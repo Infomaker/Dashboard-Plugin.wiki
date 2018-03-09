@@ -15,6 +15,14 @@ class MyHealth extends Dashboard.Health {
     }
 }
 ```
+> and don't forget to register your Health component in register function:
+```js
+Dashboard.register({
+	...
+	health: MyHealth
+	...
+})
+```
 
 ###### In this example we create a simple health that renders the status of LCC-Agent Plugin.
 
