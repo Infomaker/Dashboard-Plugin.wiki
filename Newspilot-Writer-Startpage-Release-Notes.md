@@ -3,7 +3,7 @@
 * Fixed duplicated articles.
 * Improve edit articles with Writer plugin.
 * Added configured freeText suggest order.
-* Support Drag/Drop articles for Push-notification plugin.
+* Support Drag/Drop articles for "Push Notifications" plugin.
 
 ## 2.1.0
 * User UA-T Agent to get locked articles.
