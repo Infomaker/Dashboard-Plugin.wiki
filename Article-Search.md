@@ -28,7 +28,7 @@ in your dashboard go to > plugins > install plugin >
 ##### [DNA Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
 >install path: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent`
 
-## [Article Search Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newspilot-Writer-Startpage-Release-Notes)
+## [Article Search Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Article-Search-Release-Notes)
 
 ## What's the new
 - Added autoSearch to to search with default query when Article Search has been loaded.
