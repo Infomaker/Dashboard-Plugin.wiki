@@ -1,3 +1,5 @@
+# Known as WriterStartPage before.
+
 ## 2.2.0
 * Added autoSearch to to search with default query when WSP has been loaded.
 * Fixed duplicated articles.
