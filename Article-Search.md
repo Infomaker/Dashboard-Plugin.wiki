@@ -1,5 +1,6 @@
-# Newspilot Writer Startpage (NWS) Agent - (LCC)
-<img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/2-0-0/icon.png" width="100">
+# Article Search
+## (formerly known as Writer Start Page)
+<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/2-2-0/icon.png" width="100">
 
 >`Version: 2.2.0`
 
@@ -9,7 +10,10 @@ Lists articles from OC and live updates using QS (part of LCC)
 ## Installation & Configuration
 ### Install
 in your dashboard go to > plugins > install plugin >
->`https://plugins-prod.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/v2`
+#### Prod:
+>`https://plugins-prod.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/2-2-0`
+#### Stage:
+>`https://plugins-stage.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/2-2-0`
 
 #### Required plugins
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
@@ -24,10 +28,10 @@ in your dashboard go to > plugins > install plugin >
 ##### [DNA Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
 >install path: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent`
 
-## [Newspilot Writer Startpage Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newspilot-Writer-Startpage-Release-Notes)
+## [Article Search Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newspilot-Writer-Startpage-Release-Notes)
 
 ## What's the new
-- Added autoSearch to to search with default query when WSP has been loaded.
+- Added autoSearch to to search with default query when Article Search has been loaded.
 - Fixed duplicated articles.
 - Improve edit articles with Writer plugin.
 - Added configured freeText suggest order.
@@ -36,7 +40,7 @@ in your dashboard go to > plugins > install plugin >
 
 ### Configure
 The plugin needs to be configured with LCC, ICP and Writer endpoints, and providers.
-- go to Plugins > NWS Plugin > settings
+- go to Plugins > Article Search Plugin > settings
 - add your own config inside the configEditor field
 
 
