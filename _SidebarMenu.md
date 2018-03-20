@@ -6,7 +6,7 @@
   * [Widget Buttons (DWB)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Widget-Buttons-(DWB))
   * [Popout Workspaces (DPW)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Popout-Workspaces-Widget-(DPW))
   * [Article Search "WriterStartPage"](https://github.com/Infomaker/Dashboard-Plugin/wiki/Article-Search)
-    * [Article Search-Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/Article-Search-Config)
+    * [Article Search - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/Article-Search-Config)
   * [Live Content Cloud (LCC)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
   * [Newsday Planner (NPL)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Plugin-(NPL))
     * [NPL - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Config)
