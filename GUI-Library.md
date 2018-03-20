@@ -875,6 +875,16 @@ const url = "https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshot
 | `className` | string | null | Custom class | 
 | `disabled` | boolean | false | If input should be disabled |  
 | `autoFocus` | boolean | false | Boolean if input should get focus on render | 
+| `icon` | object | null | Render custom icon inside input, `{iconClass: 'cross', position: 'right'}` | 
+| `label` | object | null | render custom label | 
+| `textMode` | boolean | false | If true GUI.Input will be treat as a text element | 
+| `multiple` | boolean | false | Allow multiple values in GUI.Input | 
+| `onClick` | function | null | On click callback function returns click event | 
+| `uncontrolled` | boolean | false | Control the input by ref set, get and clear value with: `getValue(), setValue() and clear()` | 
+| `onBlur` | function | null | On blur callback function returns blur event| 
+| `onFocus` | function | null | On focus callback function returns focus event| 
+| `onKeyPress, onEnter` | function | null | On key press callback function returns input value | 
+| `onKeyDown` | function | null | On key down callback function returns an object with pressed key and input value, `{key: PRESSED_KEY, value: INPUT_VALUE}` | 
 
 
 ### Input example 
