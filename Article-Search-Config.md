@@ -1,3 +1,6 @@
+# Known as WriterStartPage before
+
+
 ## Version >= 2
 ```js
 {
