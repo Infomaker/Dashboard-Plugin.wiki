@@ -1,5 +1,9 @@
 # Known as WriterStartPage before.
 
+## 2.2.1
+* Fixed date locale format depends on Dashboard's language `English, Swedish, Arabic`.
+* More lighter version 💪.
+
 ## 2.2.0
 * Added autoSearch to to search with default query when WSP has been loaded.
 * Fixed duplicated articles.
@@ -8,9 +12,9 @@
 * Support Drag/Drop articles for "Push Notifications" plugin.
 
 ## 2.1.0
-* User UA-T Agent to get locked articles.
-* Use Dashboard GUI.Card to view articles in more clear way.
-* Use `ICP Agent Plugin` to load all articles pictures from `OC`.
+* Uses UA-T Agent to get locked articles.
+* Uses Dashboard GUI.Card to view articles in more clear way.
+* Uses `ICP Agent Plugin` to load all articles pictures from `OC`.
 * Moved `Secure Imgix Host / Secure Imgix Token` settings to `ICP Plugin`
 * Edit article in wide Modal to have more space with editing in Writer Plugin.
 * Added new configurable settings:
