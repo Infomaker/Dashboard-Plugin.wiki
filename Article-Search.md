@@ -31,10 +31,9 @@ in your dashboard go to > plugins > install plugin >
 ## [Article Search Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Article-Search-Release-Notes)
 
 ## What's the new
-- Added autoSearch to to search with default query when Article Search has been loaded.
-- Fixed duplicated articles.
-- Improve edit articles with Writer plugin.
-- Added configured freeText suggest order.
+- Added languages support English, Swedish, Arabic.
+- Fixed date locale format depends on Dashboard's language.
+- More lighter version 💪.
 
 ![dashboard-nws-plugin-lcc](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/nws-plugin-lcc.gif)
 
