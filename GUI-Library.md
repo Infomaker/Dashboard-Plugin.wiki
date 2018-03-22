@@ -342,14 +342,15 @@ const items = [
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `ref` | string | null | Reference to config Key | 
+| `json` | boolean | false | If true will get a JSON object instead of a stringify object | 
 | `name` | string | null | ConfigEditor label name | 
 | `width` | string | '100%' | The hight of the editor. 'px' or '%' | 
 | `height` | string | '700px' | The hight of the editor. 'px' or '%' | 
-| `style` | string | null | Custom inline style |  
+| `style` | boject | null | Custom inline style |  
 | `className` | string | null | Custom class | 
  
 ### ConfigEditor example
-![GUI.ConfigEditor](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigEditor.gif)
+![GUI.ConfigEditor](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/gui.configeditor+example.gif)
 
 ### ConfigInput (wrapped)
 ```js
@@ -1154,7 +1155,7 @@ const items = [
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |
 | `content` | element | null | Custom element or a react compnent to be rendered in the popover. |  
-| `trigger` | element | <GUI.Icon /> | To trigger a custom element or a react compnent to display a popover. |  
+| `trigger` | element | <GUI.Icon iconClass = "dots-2"/> | To trigger a custom element or a react compnent to display a popover. |  
 | `arrow` | boolean | true | Display arrow with the popover. |  
 | `hold` | boolean - object | false | An hold functionality to display the popover after hold on the trigger. defualt timeout = 500 ms, hold={{timeout: 2000}} |  
 | `hover` | boolean | false | Open Popover on mouse hover the trigger instead of onClick |  
@@ -1165,6 +1166,8 @@ const items = [
 | `maxWidth` | int | 700 | Max width of Popover. |  
 | `maxHight` | int | 300 | Max hight of Popover, will be ignored if the height='to-bottom' |  
 | `border` | boolean | true | Border of Popover. |
+| `useRelativePosition` | boolean | false | Use position: 'relative' instead of default position: 'fixed' |
+| `scrollable` | boolean | true | Render popover content inside a scrollable component |
 
 ## Full Popover example
 #### Popover (hold)
@@ -1189,7 +1192,10 @@ const items = [
 | --- | --- | --- | --- |    
 | `title` | string | null | Section title. |  
 | `className` | string | null | Custom class | 
+| `headerClassName` | string | null | Custom class for header | 
 | `buttons` | array | null | Array of GUI.Button rendered in the upper right of the section header. Requires the title prop to be set |  
+| `minimized` | boolean | false | Render a minimized section | 
+| `toggleable` | boolean | true | If the section is toggleable or not | 
 
 ### Section buttons example
 ```js
@@ -1202,14 +1208,25 @@ const items = [
 ```
 ### Full Section example
 ```js
-const myButtons =  [
-	<GUI.Button text="first button" />,
-	<GUI.Button text="second button" />
-]
+<GUI.Wrapper className="@plugin_bundle_class">
+    <GUI.Section title="First Section" buttons={[
+        <GUI.Button text="first button" />
+    ]}>
+        // first section content
+    </GUI.Section>
 
-<GUI.Section title="my-section" buttons={myButtons} />
+    <GUI.Section title="Second Section" minimized buttons={[
+        <GUI.Button text="second button" />
+    ]}>
+        // second section content
+    </GUI.Section>
+
+    <GUI.Section toggleable={false} title="Third Section">
+        // Third section content
+    </GUI.Section>
+</GUI.Wrapper>
 ```
-![GUI.Section](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Section.png)
+![GUI.Section](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/gui.section+example.gif)
 
 ### Span
 ```js
@@ -1344,6 +1361,7 @@ render() {
 | `onChange` | function | null | On change callback function |  
 | `label` | string or object | null | SwitchButton title |  
 | `className` | string | null | Custom class |  
+| `checked` | boolean | false | Default value |  
 
 ### Full SwitchButton example
 ```js
