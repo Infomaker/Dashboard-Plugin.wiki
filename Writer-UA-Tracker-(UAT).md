@@ -28,6 +28,8 @@ The plugin needs to be configured in the plugin settings with streams providers.
     }
 }
 ```
+> 'host' & 'customerKey' can be found in:
+https://WRITER_ENDPOINT/api/config > plugins[id: se.infomaker.uatracker].data
 
 ![dashboard-dna-confirm-notification](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/uatracker.gif)
 
