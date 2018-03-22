@@ -1,3 +1,7 @@
+## 1.3.1
+* Improved date locale format depends on Dashboard's language.
+* More lighter version 💪.
+
 ## 1.3.0
 * Supported `English, Swedish and Arabic` languages.
 * Bug fixes 🐛.
