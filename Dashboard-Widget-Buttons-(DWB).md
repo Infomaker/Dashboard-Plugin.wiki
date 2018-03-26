@@ -7,8 +7,9 @@
 
 ## ❗️ Required Dashboard > v1.7.0 ❗️
 
-![dashboard-widget-buttons-2](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/DashboardWidgetButtons+2.png)
-![dashboard-widget-buttons-1](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/DashboardWidgetButtons+1.png)
+![dashboard-widget-buttons-1](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/wiki-dwb-1.png)
+![dashboard-widget-buttons-2](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/wiki-dwb-2.png)
+![dashboard-widget-buttons-3](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/wiki-dwb-3.png)
 
 ### Installing
 in your dashboard go to > plugins > install plugin >
@@ -28,7 +29,7 @@ in your dashboard go to > plugins > install plugin >
 - In Text input add your button text.
 - In URL input add your url to open on click on your button.
 
-![DWB-url](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/DWB-url.gif)
+![DWB-url](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/wiki-dwb-url.gif)
 
 ## Add new widget button to open an application
 - In Dashbaord Widget buttons settings click on + Create new button.
@@ -40,7 +41,7 @@ in your dashboard go to > plugins > install plugin >
 
 > it's posible to add onApplicationRendered obj as send obj, to dispatch send event when the application has been rendered will be fired on componentDidMount()
 
-![DWB-application](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/DWB-application.gif)
+![DWB-application](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/wiki-dwb-application.gif)
 
 ## Add new widget button to dispatch an event
 - In Dashbaord Widget buttons settings click on + Create new button.
@@ -49,4 +50,4 @@ in your dashboard go to > plugins > install plugin >
 - Select Dispatch an event from the drop down.
 - Add your send event object to fire on click on the button.
 
-![DWB-dispatch](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/DWB-dispatch.gif)
+![DWB-dispatch](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/wiki-dwb-dispatch.gif)
