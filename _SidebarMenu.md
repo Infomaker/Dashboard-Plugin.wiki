@@ -2,6 +2,7 @@
 * [Home](https://github.com/Infomaker/Dashboard-Plugin/wiki)
 * Plugins
   * [Image Content Provider (ICP) ](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
+    * [Develop with ICP](https://github.com/Infomaker/Dashboard-Plugin/wiki/Develop-with-ICP)
   * [Notification Agent (DNA) ](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
   * [Widget Buttons (DWB)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Widget-Buttons-(DWB))
   * [Popout Workspaces (DPW)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Popout-Workspaces-Widget-(DPW))
@@ -12,4 +13,5 @@
     * [NPL - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Config)
   * [Writer](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer)
   * [Writer UA-Tracker](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer-UA-Tracker-(UAT))
+    * [Develop with UA-Tracker](https://github.com/Infomaker/Dashboard-Plugin/wiki/Develop-with-UA-Tracker)
   * [Webview](https://github.com/Infomaker/Dashboard-Plugin/wiki/Webview)
