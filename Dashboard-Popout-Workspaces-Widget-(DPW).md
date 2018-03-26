@@ -12,6 +12,8 @@ in your dashboard go to > plugins > install plugin >
 - Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dpw-widget/1-1-0`
 - Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dpw-widget`
 
+### [Dashboard Popout Workspaces Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Popout-Workspaces-Release-Notes)
+
 ### Configure with presentation interval
 - go to Plugins > DPW plugin > settings
 - set your interval time to switch to next Workspace
