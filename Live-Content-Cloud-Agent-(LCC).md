@@ -52,4 +52,6 @@ Example config:
 ```
 ![dashboard-lcc-agent](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/lcc-agent.gif)
 
-## [Develop with LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Develop-with-LCC)
+## Develop with LCC Agent
+
+## [Use LCC Agent in your Plugin](https://github.com/Infomaker/Dashboard-Plugin/wiki/Develop-with-LCC)
