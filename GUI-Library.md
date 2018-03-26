@@ -1154,8 +1154,8 @@ const items = [
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |
-| `content` | element | null | Custom element or a react compnent to be rendered in the popover. |  
-| `trigger` | element | <GUI.Icon iconClass = "dots-2"/> | To trigger a custom element or a react compnent to display a popover. |  
+| `content` | element | null | Custom element or a react component to be rendered in the popover. |  
+| `trigger` | element | <GUI.Icon iconClass = "dots-2"/> | To trigger a custom element or a react component to display a popover. |  
 | `arrow` | boolean | true | Display arrow with the popover. |  
 | `hold` | boolean - object | false | An hold functionality to display the popover after hold on the trigger. defualt timeout = 500 ms, hold={{timeout: 2000}} |  
 | `hover` | boolean | false | Open Popover on mouse hover the trigger instead of onClick |  
