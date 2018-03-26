@@ -45,7 +45,7 @@ this.ready('se-infomaker-dashboard-ua-tracker', () => {
 })
 ```
 
-> to listen to your stream you can send a listener callback function with your creat event or listen on stream events
+> to listen to your stream you can send a listener callback function with your create event or listen on stream events
 
 ### Callback listener functions
 ```js
