@@ -1,3 +1,6 @@
+## 1.4.0
+* Handle losing changes when check out a different workspace.
+
 ## 1.3.0
 * Added new widget to create a new articles in a Modal in Dashboard or in a new window.
 * GUI components fixes.
