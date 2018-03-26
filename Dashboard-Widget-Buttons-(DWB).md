@@ -5,7 +5,9 @@
 
 >`Version: 1.1.0`
 
-## ❗️ Required Dashboard > v1.7.0 ❗️
+> **Version 1.1.0 available only in stage** 
+
+> **Required Dashboard v > v1.7.0**
 
 ![dashboard-widget-buttons-1](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/wiki-dwb-1.png)
 ![dashboard-widget-buttons-2](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/wiki-dwb-2.png)
