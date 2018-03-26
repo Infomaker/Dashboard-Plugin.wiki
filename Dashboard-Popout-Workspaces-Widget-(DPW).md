@@ -3,6 +3,8 @@
 
 >`Version: 1.1.0`
 
+> **Version 1.1.0 available only in stage** 
+
 With Dashboard Popout Workspaces you can work on multiple workspaces in the same time, you can popout any workspace you want in a new window or you can even Mirror the Dashboard Workspaces in a new window so you can display it in another monitor or cast it by Chromecast.
 
 ## Installing
