@@ -1,44 +1,18 @@
-### Dev environment
-[http://dev.dashboard.infomaker.io](http://dev.dashboard.infomaker.io)
-
-### The Basics
-* [The anatomy of a plugin](https://github.com/Infomaker/Dashboard-Plugin/wiki/The-anatomy-of-a-plugin)
-* [Getting started: Write a plugin](https://github.com/Infomaker/Dashboard-Plugin/wiki/Getting-started:-Write-a-plugin)
-
-### Parts of a plugin
-* [Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Agent)
-* [Application](https://github.com/Infomaker/Dashboard-Plugin/wiki/Application)
-* [Widget](https://github.com/Infomaker/Dashboard-Plugin/wiki/Widget)
-* [Health](https://github.com/Infomaker/Dashboard-Plugin/wiki/Health)
-
-### React
-* [Dashboard and React](https://github.com/Infomaker/Dashboard-Plugin/wiki/React)
-
-### Requests
-* [Make proxy requests](https://github.com/Infomaker/Dashboard-Plugin/wiki/Request)
-
-### Events
-* [Event dispatcher](https://github.com/Infomaker/Dashboard-Plugin/wiki/Event-dispatcher)
-
-### GUI
-* [GUI Library](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library)
-
-### ViewUtil
-* [ViewUtil Library](https://github.com/Infomaker/Dashboard-Plugin/wiki/ViewUtil)
-
-### Modal
-* [Modal](https://github.com/Infomaker/Dashboard-Plugin/wiki/Modal)
-
-### Storage (store and cache)
-* [Storage](https://github.com/Infomaker/Dashboard-Plugin/wiki/Storage)
-
-### Helpers & Tools
-* [S3 upload script](https://github.com/Infomaker/Dashboard-Plugin/wiki/S3-upload)
-* [Placeholder tags](https://github.com/Infomaker/Dashboard-Plugin/wiki/Placeholder-tags)
-
-### Misc
-* [Browser support](https://github.com/Infomaker/Dashboard-Plugin/wiki/Browser-support)
-* [Plugin icon](https://github.com/Infomaker/Dashboard-Plugin/wiki/Icon)
-
-### Dashboard release notes
-* [Release notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Release-Notes)
+# Menu
+* ## **[Home](https://github.com/Infomaker/Dashboard-Plugin/wiki)**
+* ## **Plugins**
+  * [Image Content Provider (ICP) ](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
+    * [Develop with ICP](https://github.com/Infomaker/Dashboard-Plugin/wiki/Develop-with-ICP)
+  * [Notification Agent (DNA) ](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
+  * [Widget Buttons (DWB)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Widget-Buttons-(DWB))
+  * [Popout Workspaces (DPW)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Popout-Workspaces-Widget-(DPW))
+  * [Article Search "WriterStartPage"](https://github.com/Infomaker/Dashboard-Plugin/wiki/Article-Search)
+    * [Article Search - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/Article-Search-Config)
+  * [Live Content Cloud (LCC)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
+    * [Develop with LCC](https://github.com/Infomaker/Dashboard-Plugin/wiki/Develop-with-LCC)
+  * [Newsday Planner (NPL)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Plugin-(NPL))
+    * [NPL - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Config)
+  * [Writer](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer)
+  * [Writer UA-Tracker](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer-UA-Tracker-(UAT))
+    * [Develop with UA-Tracker](https://github.com/Infomaker/Dashboard-Plugin/wiki/Develop-with-UA-Tracker)
+  * [Webview](https://github.com/Infomaker/Dashboard-Plugin/wiki/Webview)
