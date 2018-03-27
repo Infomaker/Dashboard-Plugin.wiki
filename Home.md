@@ -1,6 +1,6 @@
 # Menu
-* ## **[Home](https://github.com/Infomaker/Dashboard-Plugin/wiki)**
-* ## **Plugins**
+* [Home](https://github.com/Infomaker/Dashboard-Plugin/wiki)
+* Plugins
   * [Image Content Provider (ICP) ](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
     * [Develop with ICP](https://github.com/Infomaker/Dashboard-Plugin/wiki/Develop-with-ICP)
   * [Notification Agent (DNA) ](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
