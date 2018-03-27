@@ -40,10 +40,5 @@
 * [Browser support](https://github.com/Infomaker/Dashboard-Plugin/wiki/Browser-support)
 * [Plugin icon](https://github.com/Infomaker/Dashboard-Plugin/wiki/Icon)
 
-### Default Plugins
-* [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
-* [Webview](https://github.com/Infomaker/Dashboard-Plugin/wiki/Webview)
-* [Writer](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer)
-
 ### Dashboard release notes
 * [Release notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Release-Notes)
