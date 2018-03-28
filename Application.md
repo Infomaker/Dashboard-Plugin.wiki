@@ -27,3 +27,43 @@ this.openModal(YourModalClass, () => {
 ```js
 this.closeModal()
 ```
+
+### openApplicationInModal()
+```js
+const modalParams = {
+    title: 'Writer Plugin',
+    modalSize: Dashboard.MODALSIZE.WIDE,
+    onApplicationRendered: () => this.send({
+        target: 'se.infomaker.Writer',
+        name: 'se.infomaker.Writer:internal:setUrl',
+        userData: {
+            url: 'https://writer.demo.imit.infomaker.io',
+            tabs: true
+        }
+    }),
+    callback: data => {
+        if (data.err) {
+            console.warn(data.message)
+            console.warn(data.error)
+        }
+    }
+}
+
+this.openApplicationInModal('se.infomaker.Writer', modalParams)
+```
+
+**openApplicationInModal takes two params:**
+the **first param** is a string for application bundle that you want to open it inside a modal.
+Dashboard will go through all installed plugins and look for the bundle that has been passed and if it's matched and that plugin can be run in modal will return a success message with callback function if it's passed with the second param
+> learn more about allow plugin to run inside modal: [manifest allowRunInModal](https://github.com/Infomaker/Dashboard-Plugin/wiki/The-anatomy-of-a-plugin#manifestjson)
+
+the **second param** is an object contain modal config
+
+| Attr | Type | Default | Description | 
+| --- | --- | --- | --- | 
+| `title` | string | application name | Custom modal title | 
+| `modalSize` | Dashboard.MODALSIZE | NORMAL | Spicfy the modal size see [Dashboard.MODALSIZE](https://github.com/Infomaker/Dashboard-Plugin/wiki/Modal#simple-modal-without-state) | 
+| `onApplicationRendered` | function | null | On application rendered callback, will be called when the application `DID MOUNT` | 
+| `callback` | function | null | A callback function will be called with an info object | 
+
+> callback object contain tow properties: `{message, err}` the message will tell if it's success to run the application inside a modal or not, and the err will tell why if it failed to run the application inside a modal
