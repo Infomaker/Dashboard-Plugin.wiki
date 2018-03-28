@@ -44,7 +44,7 @@ const modalParams = {
     callback: data => {
         if (data.err) {
             console.warn(data.message)
-            console.warn(data.error)
+            console.warn(data.err)
         }
     }
 }
