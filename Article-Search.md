@@ -11,9 +11,9 @@ Lists articles from OC and live updates using QS (part of LCC)
 ### Install
 in your dashboard go to > plugins > install plugin >
 #### Prod:
->`https://plugins-prod.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/2-2-1`
+>`https://plugins-prod.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/v2`
 #### Stage:
->`https://plugins-stage.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/2-2-1`
+>`https://plugins-stage.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/v2`
 
 #### Required plugins
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
