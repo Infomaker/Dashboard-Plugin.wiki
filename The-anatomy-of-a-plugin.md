@@ -7,7 +7,7 @@ A Dashboard plugin requires three files to work.
 * manifest.json
 
 ### index.js
-This production ready file containing all of your code. The index.js file needs at least one out of three classes. [Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Agent), [Application](https://github.com/Infomaker/Dashboard-Plugin/wiki/Application) or [Widget](https://github.com/Infomaker/Dashboard-Plugin/wiki/Widget). It could also use two or all three of them. But never none.
+This production ready file containing all of your code. The index.js file needs at least one class out of: [Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Agent), [Application](https://github.com/Infomaker/Dashboard-Plugin/wiki/Application), [Widget](https://github.com/Infomaker/Dashboard-Plugin/wiki/Widget) or [Health](https://github.com/Infomaker/Dashboard-Plugin/wiki/Health). It could also use two, three or all of them. But never none.
 
 ### style.css
 This is where your plugin style lives. This file is built and you should write your style in the sass file [/src/js/components/plugin/style.scss](https://github.com/Infomaker/Dashboard-Plugin/blob/master/src/js/components/plugin/style.scss). 
@@ -36,9 +36,9 @@ Best practise* is to wrap all of your style in a reverse domain name style.
   "name": "Dashboard Plugin",
   "description": "Dashboard Plugin Description",
   "author": {
-    "name": "Infomaker Scandinavia AB",
-    "organization": "Infomaker AB",
-    "email": "event@infomaker.se",
+    "name": "Team Dashboard",
+    "organization": "Infomaker Scandinavia AB",
+    "email": "support@infomaker.se",
     "website": "www.infomaker.se"
   },
   "version": "1.1.1"
@@ -55,7 +55,11 @@ Best practise* is to wrap all of your style in a reverse domain name style.
 * **version** - plugin version
 
 #### Optional manifest properties
-* **graphic_url** - plugin image displayed in Dashboard, defaults to default placeholder image if not defined
+* **graphic_url** - plugin image displayed in Dashboard, defaults to default placeholder image if not defined.
+* **markdown_url** - plugin markdown documnet displayed in plugin's settings in Dashboard store.
+* **thumbnail_url** - plugin thumbnail image displayed in plugin widget in Dashboard toolbar, defaults to graphic image if not defined.
+* **wiki_url** - plugin wiki url, for more details will point to wiki url.
+* **allowRunInModal** - boolean value to specify if the plugin's application can be run inside a Dashboard modal, defaults `true`.
 
 # How Dashboard loads and initialize plugins
 
