@@ -1,7 +1,7 @@
 # Known as WriterStartPage before.
 
 ## 2.2.2
-* Fixed date locale format depends on Dashboard's language English, Swedish, Arabic.
+* Fixed date locale format depends on Dashboard's language `English, Swedish and Arabic` (again).
 * More lighter version 💪.
 
 ## 2.2.1
