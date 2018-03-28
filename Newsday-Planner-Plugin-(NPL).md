@@ -28,7 +28,7 @@ in your dashboard go to > plugins > install plugin >
 ### [Newsday Planner Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Release-Notes)
 
 ## What's new
-- Improved date locale format depends on Dashboard's language.
+- Improved date locale format depends on Dashboard's language English, Swedish and Arabic (again).
 - More lighter version 💪.
 
 ## **In order to make DND works you should add "articleExtractors" & "uaTrackerProvider" config**
