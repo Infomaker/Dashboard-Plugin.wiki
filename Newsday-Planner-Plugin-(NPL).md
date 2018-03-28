@@ -3,7 +3,7 @@
 ## Getting started
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/1-3-1/icon.png" width="100">
 
->`Version: 1.3.1`
+>`Version: 1.3.2`
 
 List and search articles and content based on 'Newsday Planner' configuration using LCC.
 
@@ -12,8 +12,8 @@ List and search articles and content based on 'Newsday Planner' configuration us
 ### Installing
 in your dashboard go to > plugins > install plugin >
 
-- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/1-3-1`
-- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/1-3-1`
+- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/{{VERSION}}`
+- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/{{VERSION}}`
 
 #### Required plugins:
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
