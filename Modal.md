@@ -5,11 +5,19 @@ It is super easy to create your own Dashboard modals for your plugin. Just exten
 ### Simple Modal without state
 ```js
 class MyModal extends Dashboard.Modal {
+    componentWillMount() {
+        this.props.setTitle('My awesome title')
+
+        this.props.setModalSize(Dashboard.MODALSIZE.WIDE)
+    }
+
     render() {
         return <Dashboard.GUI.Title text="Look at my Modal, my Modal is amazing" />
     }
 }
 ```
+
+> MODALSIZE is an object from Dashboard contain a multiple sizes for your modal you can use: `AUTO, NORMAL, WIDE and FULL`
 
 ### Advanced event Modal with state
 ```js
