@@ -1,3 +1,11 @@
+## 1.8.0
+* Guided tour for new features
+* Major optimisations improvements
+* Improved Dashboard loading time ⚡️
+* GUI components fixes
+* Dashboard GUI fixes
+* Found and removed some pesky bugs 🐛
+
 ## 1.7.0
 * GUI components fixes
 * Performance improvements 💪
