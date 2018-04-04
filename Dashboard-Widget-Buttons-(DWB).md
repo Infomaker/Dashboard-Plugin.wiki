@@ -5,8 +5,6 @@
 
 >`Version: 1.1.0`
 
-> **Version 1.1.0 available only in stage** 
-
 > **Required Dashboard v > v1.7.0**
 
 ![dashboard-widget-buttons-1](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/wiki-dwb-1.png)
@@ -16,7 +14,7 @@
 ### Installing
 in your dashboard go to > plugins > install plugin >
 - Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-widget-buttons/v1`
-- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-widget-buttons`
+- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-widget-buttons/1-1-0`
 
 ### [Dashboard Widget Buttons Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Widget-Buttons-Release-Notes)
 
