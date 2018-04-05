@@ -1,4 +1,5 @@
 ## 1.8.0
+* New improved widget handling in the Dashboard toolbar, enables more powerful widgets
 * Guided tour for new features
 * Major optimisations improvements
 * Improved Dashboard loading time ⚡️
