@@ -1,3 +1,8 @@
+## 1.3.3
+* Fixed hidden card's status in small screens.
+* Improved date locale format depends on Dashboard's language `English, Swedish and Arabic` (again).
+* More lighter version 💪.
+
 ## 1.3.2
 * Improved date locale format depends on Dashboard's language `English, Swedish and Arabic` (again).
 * More lighter version 💪.
