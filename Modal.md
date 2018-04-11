@@ -6,9 +6,7 @@ It is super easy to create your own Dashboard modals for your plugin. Just exten
 ```js
 class MyModal extends Dashboard.Modal {
     componentWillMount() {
-        this.props.setTitle('My awesome title')
-
-        this.props.setModalSize(Dashboard.MODALSIZE.WIDE)
+        this.props.setModalSize(Dashboard.MODALSIZE.WIDE) // Defaults to MODALSIZE.SMALL
     }
 
     render() {
@@ -18,6 +16,57 @@ class MyModal extends Dashboard.Modal {
 ```
 
 > MODALSIZE is an object from Dashboard contain a multiple sizes for your modal you can use: `AUTO, NORMAL, WIDE and FULL`
+
+**It's also possible to render a menu inside the modal on the tob-left side of Modal's header**
+```js
+class MyModal extends Dashboard.Modal {
+    componentWillMount() {
+        this.props.setModalTitle('My awesome title')
+
+        this.props.setModalSize(Dashboard.MODALSIZE.WIDE)
+
+        this.props.setModalMenu(this.getModalMenu())
+    }
+
+    getModalMenu() {
+        const listItems = [
+            {
+                id: createUUID(),
+                content: 'Modal item 1',
+                onClick: () => {
+                    // Do stuff here ....
+                }
+            },
+            {
+                id: createUUID(),
+                content: 'Modal item 2',
+                onClick: () => {
+                    // Do stuff here ....
+                }
+            },
+            {
+                id: createUUID(),
+                content: 'Modal item 3',
+                onClick: () => {
+                    // Do stuff here ....
+                }
+            }
+        ]
+
+        /**
+         * You can return any React elements here, Dashboard.GUI or your own component
+        */
+        return <GUI.List items={listItems} />
+    }
+
+    render() {
+        return <Dashboard.GUI.Title text="Look at my Modal, my Modal is amazing" />
+    }
+}
+```
+
+![dashboard-modal-example-1](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/dashboard-modal-example-1.png)
+![dashboard-modal-example-2](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/dashboard-modal-example-2.png)
 
 ### Advanced event Modal with state
 ```js
