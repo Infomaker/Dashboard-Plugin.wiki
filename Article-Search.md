@@ -239,4 +239,4 @@ sorting:
 ```
 
 ### Example config
-* [A full config example can be found here](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newspilot-Writer-Startpage-Config)
+* [A full config example can be found here](https://github.com/Infomaker/Dashboard-Plugin/wiki/Article-Search-Config)
