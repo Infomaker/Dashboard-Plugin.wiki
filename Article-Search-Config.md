@@ -108,8 +108,8 @@
       "ocProperty": "PubStop"
     },
     {
-      "startpageField": "hasPublishVersion",
-      "ocProperty": "WriterHasPublishVersion"
+      "startpageField": "hasPublishedVersion",
+      "ocProperty": "WriterHasPublishedVersion"
     }
   ],
   "translation": [
