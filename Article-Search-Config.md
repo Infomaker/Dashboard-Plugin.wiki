@@ -59,7 +59,7 @@
         "PubStatus",
         "PubStart",
         "PubStop",
-        "WriterHasPublishVersion",
+        "WriterHasPublishedVersion",
         "updated",
         "NewsPrio",
         "NewsPrioLifetime",
