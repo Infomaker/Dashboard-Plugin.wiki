@@ -2,7 +2,7 @@
 ## **Known as Writer Start Page before**
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/2-2-0/icon.png" width="100">
 
->`Version: 2.2.2`
+>`Version: 2.3.0`
 
 ## Description
 Lists articles from OC and live updates using QS (part of LCC)
