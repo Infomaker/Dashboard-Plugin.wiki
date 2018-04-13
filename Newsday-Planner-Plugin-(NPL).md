@@ -1,9 +1,9 @@
 # Newsday Planner (NPL) Plugin
 
 ## Getting started
-<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/1-3-3/icon.png" width="100">
+<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/1-4-0/icon.png" width="100">
 
->`Version: 1.3.3`
+>`Version: 1.4.0`
 
 List and search articles and content based on 'Newsday Planner' configuration using LCC.
 
@@ -28,8 +28,8 @@ in your dashboard go to > plugins > install plugin >
 ### [Newsday Planner Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Release-Notes)
 
 ## What's new
+- Fixed displayed icons in articles card's headers.
 - Fixed hidden card's status in small screens.
-- Improved date locale format depends on Dashboard's language English, Swedish and Arabic (again).
 - More lighter version 💪.
 
 ## **In order to make DND works you should add "articleExtractors" & "uaTrackerProvider" config**
