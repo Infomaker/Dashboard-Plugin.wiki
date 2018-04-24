@@ -1,16 +1,14 @@
 # Dashboard-Popout-Workspaces DPW (Widget)
-<img src="https://s3-eu-west-1.amazonaws.com/plugins-stage/se-infomaker-dpw-widget/icon.png" width="100">
+<img src="https://s3-eu-west-1.amazonaws.com/plugins-prod/se-infomaker-dpw-widget/1-1-0/icon.png" width="100">
 
 >`Version: 1.1.0`
-
-> **Version 1.1.0 available only in stage** 
 
 With Dashboard Popout Workspaces you can work on multiple workspaces in the same time, you can popout any workspace you want in a new window or you can even Mirror the Dashboard Workspaces in a new window so you can display it in another monitor or cast it by Chromecast.
 
 ## Installing
 in your dashboard go to > plugins > install plugin >
 - Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dpw-widget/1-1-0`
-- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dpw-widget`
+- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dpw-widget/1-1-0`
 
 ### [Dashboard Popout Workspaces Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Popout-Workspaces-Release-Notes)
 
