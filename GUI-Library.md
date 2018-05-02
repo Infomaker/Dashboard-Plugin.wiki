@@ -5,8 +5,16 @@ The Dashboard object exposes a GUI class. You can access it like this:
 const GUI = Dashboard.GUI
 ```
 
-## Wrapped GUI components
-A wrapped GUI component is a component that is wrapped by an extra element. This is to support components to render for example Icons or other children content inside of them. A wrapped component is marked with (wrapped) in the following documentation.
+or import it
+
+```js
+import { GUI } from 'Dashboard
+```
+
+
+***
+💁🏻 **Wrapped GUI components** A wrapped GUI component is a component that is wrapped by an extra element. This is to support components to render for example Icons or other children content inside of them. A wrapped component is marked with (wrapped) in the following documentation.
+***
 
 ## GUI components  
 
@@ -55,8 +63,8 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 * [widget icon](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#widgeticon-wrapped)
 * [wrapper](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#wrapper)
 
-## GUI events listener
-* [event listener](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#eventlistener) 
+## GUI Events
+* [events](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#eventlistener) 
 
 ### Button (wrapped)
 ```js
@@ -79,7 +87,10 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 ### Button example
 ![GUI.Button](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Button.png)
-*If none of submit or reset is declared button will render as a normal button. If both submit and reset is declared button will be rendered as a submit button.*  
+
+***
+💁🏻 If none of submit or reset is declared button will render as a normal button. If both submit and reset is declared button will be rendered as a submit button. or other children content inside of them. A wrapped component is marked with (wrapped) in the following documentation.
+***  
 
 ### Card
 ```js
@@ -97,7 +108,7 @@ A wrapped GUI component is a component that is wrapped by an extra element. This
 
 *GUI.Card takes drag/drop props see: [GUI.Wrapper](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#wrapper) for more details.
 
-#### card item structure
+#### Card item structure
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
@@ -180,7 +191,7 @@ const myCard = {
 | `rowsClass` | string | null | Custom class will be applied for all column's rows | 
 | `className` | string | null | Custom class will be applied for ColumnsLayout wrapper | 
 
-#### column item structure
+#### Column item structure
 ```js
 [
     {
@@ -1000,11 +1011,13 @@ const items = [{
 
 ![GUI.List](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.List.png)
 
-You can also display your list as a grid by passing  ```grid={true}```
-
+***
+💁🏻 You can also display your list as a grid by passing  ```grid={true}```
 ```js
 <GUI.List items={items} grid={true}/>
 ```
+***  
+
 
 ![GUI.List](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.List-grid.gif)
 
@@ -1657,8 +1670,9 @@ class Application extends Dashboard.Application {
 | `dropZone` | boolean | false | Custom drop area style when an item be dropped in|
 
 
-
-Use Wrapper to wrap your content when your return multiple children in a render return statement. It is also possible to pass a style object to style the wrapper with, and by this way affect the children.
+***
+💁🏻 Use Wrapper to wrap your content when your return multiple children in a render return statement. It is also possible to pass a style object to style the wrapper with, and by this way affect the children.
+*** 
 
 ### Wrapper example
 ![GUI.Wrapper](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Wrapper.gif)
