@@ -5,7 +5,7 @@ The Dashboard object exposes a GUI class. You can access it like this:
 const GUI = Dashboard.GUI
 ```
 
-or import it
+or import it  
 
 ```js
 import { GUI } from 'Dashboard
