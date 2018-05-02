@@ -1663,17 +1663,17 @@ Use Wrapper to wrap your content when your return multiple children in a render 
 ### Wrapper example
 ![GUI.Wrapper](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Wrapper.gif)
 
-## GUI Events Listner
+## GUI Events
 
 ### EventListener
->Each GUI component should has an `eventId` prop to pass it to GUI-Listener to listen to that GUI component
+>Each GUI component should have an `eventId` prop to pass it to GUI-Listener to listen for that GUI component
 
 | GUI Components | Events name | Description |      
 | --- | --- | --- |  
 | `Popover` | open, close | `Open`: to open Popover by dispatching an event with eventName: 'open', `Close`: to close Popover by dispatching an event with eventName: 'close' |  
 | `DropMenu` | close | `Close`: to close DropMenu by dispatching an event with eventName: 'close' |  
 
-### Event Listener example
+### Event example
 ```js
 this.send({
     name: 'GUI:Popover',
