@@ -8,7 +8,7 @@ const GUI = Dashboard.GUI
 or import it  
 
 ```js
-import { GUI } from 'Dashboard
+import { GUI } from 'Dashboard'
 ```
 
 
