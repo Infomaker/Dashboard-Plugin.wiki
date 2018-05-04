@@ -550,7 +550,7 @@ const items = [
 | --- | --- | --- | --- |    
 | `className` | string | null | Custom class | 
 | `onChange` | function | null | On change callback function. Returns current value | 
-| `selected` | function | null | On select callback function. Returns selected value | 
+| `selected` | string or moment object | null | Sets the initial value of the datepicker | 
 | `icon` | string or object | null | Render custom icon with DatePicker | 
 | `label` | string or object | null | Render custom label with DatePicker | 
 | `textMode` | boolean | false | Render DatePicker with the same style and with uneditable mood | 
