@@ -1,3 +1,7 @@
+## 1.9.0
+* Improved logging
+* Minor improvements
+
 ## 1.8.0
 * New improved widget handling in the Dashboard toolbar, enables more powerful widgets
 * Guided tour for new features
