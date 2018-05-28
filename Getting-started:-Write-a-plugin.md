@@ -232,7 +232,7 @@ return (
 ```
 
 ### Summary
-We got an plugin talking to an API, list the items and a details view with only 149 lines of code
+We got an plugin talking to an API, list the items and a details view with only a couple lines of code
 
 #### Exercises
 * Some items from this API contains a GEO coordinates, render them on a map in the details view.
@@ -240,150 +240,195 @@ We got an plugin talking to an API, list the items and a details view with only 
 * Build another plugin on the agent. With the dispatcher different plugins can communicate, make an plugin with only an app that uses the data from the agent.
 
 #### Complete code
+
+###index.jsx
 ```js
-((Dashboard, React) => {
-	class Application extends Dashboard.Application {
-		constructor(props) {
-			super(props)
+import { register } from 'Dashboard'
+import MyAgent from './components/MyAgent'
+import MyWidget from './components/MyWidget'
+import MySettings from './components/MySettings'
+import MyApplication from './components/MyApplication'
 
-			this.state = {
-				items: []
-			}
+(() => {
+	/**
+	 * Register your plugin in the Dashboard.
+	*/
 
-			this.on('krisinformation:update', userData => {
-				this.setState({'items': userData.Entries})
-			})
-
-			Dashboard.moment.locale('sv')
-		}
-
-		componentDidMount() {
-			this.send('krisinformation:getdata')
-		}
-
-		render() {
-			const GUI = Dashboard.GUI
-
-			let listitems = this.state.items.map(item => {
-				return {
-					id: Dashboard.createUUID(),
-					title: item.Title,
-					content: Dashboard.moment(item.Published).format('dddd Do MMMM [@] HH:mm:ss'),
-					onClick: () => {
-						this.openModal(Modal, () => {
-							this.send('krisinformation:details', item)
-						})
-					}
-				}
-			})
-
-			return (
-				<GUI.Wrapper className="se-infomaker-krisinformation">
-					<GUI.Title text="Krisinformation"/>
-
-					<GUI.List items={listitems} />
-
-					<a href="https://www.krisinformation.se/om-krisinformation.se/oppen-data">Data from Krisinformation</a>
-				</GUI.Wrapper>
-			)
-		}
-	}
-
-	class Modal extends Dashboard.Modal {
-		constructor() {
-			super()
-
-			this.state = {
-				item: undefined
-			}
-		}
-
-		componentWillMount() {
-			this.props.setTitle("Event Details")
-		}
-
-		componentDidMount() {
-			this.on('krisinformation:details', userData => {
-				this.setState({'item': userData})
-			})
-		}
-
-		render() {
-			const GUI = Dashboard.GUI
-
-			if(!this.state.item) return <GUI.Wrapper>Waiting for data</GUI.Wrapper>
-
-			return (
-				<GUI.Wrapper>
-					<GUI.Section title={this.state.item.Title}>
-						{this.state.item.Summary}
-					</GUI.Section>
-
-					<GUI.Section title="Date">
-						Published: {this.state.item.Published}<br />
-						Updated: {this.state.item.Updated}
-					</GUI.Section>
-
-					
-				</GUI.Wrapper>
-			)
-		}
-	}
-
-	class Widget extends Dashboard.Widget {
-		constructor(props) {
-			super(props)
-
-			this.state = { updated: 'Unknown' }
-
-			this.on('krisinformation:update', userData => {
-				this.setState({'updated': Dashboard.moment(userData.timestamp).format('HH:mm')})
-			})
-		}
-
-		render() {
-			return (<div>📢 {this.state.updated}</div>)
-		}
-	}
-
-	class Agent extends Dashboard.Agent {
-		constructor(config) {
-			super()
-
-			this.setInterval(() => { this.update() }, config.refreshRate*1000 || 300000)
-			this.update()
-
-			this.on('krisinformation:getdata', () => {
-				this.store('krisinformation', data => {
-					this.send('krisinformation:update', data)
-				})
-			})
-		}
-
-		update() {
-			this.request('http://api.krisinformation.se/v1/feed', data => {
-				data = JSON.parse(data)
-				data.timestamp = Dashboard.moment()
-				this.store('krisinformation', data)
-				this.send('krisinformation:update', data)
-			})
-		}
-	}
-
-	class Settings extends Dashboard.Settings {
-		plugin() {
-			return <Dashboard.GUI.ConfigInput name="Refresh rate" ref="refreshRate" validation={['required', 'numerical']} />
-		}
-	}
-
-	Dashboard.register({
+	register({
 		bundle: "@plugin_bundle",
+		
+		agent: MyAgent,
+		widget: MyWidget,
+		application: MyApplication,
 
-		application: Application,
-		widget: Widget,
-		agent: Agent,
-		settings: Settings
+		// Settings is optional.
+		settings: MySettings
 	})
+})()
+```
 
-})(window.Dashboard, window.React)
+###Agent
+```js
+import { Agent, moment } from 'Dashboard'
+
+export default class MyAgent extends Agent {
+    constructor(props) {
+        super(props)
+
+        const { config } = props
+
+        this.setInterval(() => this.update(), config.refreshRate * 1000 || 30000)
+        this.update()
+
+        this.on('krisinformation:getdata', (userData) => {
+            this.store('krisinformation', data => {
+                if (userData.callback) {
+                    userData.callback(data)
+                }
+            })
+        })
+    }
+
+    update() {
+        this.request('http://api.krisinformation.se/v1/feed', data => {
+            data.timestamp = moment()
+            this.store('krisinformation', data)
+            this.send('krisinformation:update', data)
+        })
+    }
+}
+```
+
+###Widget
+```js
+import { Widget, moment } from 'Dashboard'
+
+export default class MyWidget extends Widget {
+
+    constructor(props) {
+        super(props)
+
+        this.state = {
+            updated: 'Unknown'
+        }
+
+        this.ready('se.demo.krisinformation-agent', () => {
+            this.send({
+                name: 'krisinformation:getdata',
+                userData: {
+                    callback: (data) => {
+                        this.setState({
+                            'updated': moment(data.timestamp).format('HH:mm')
+                        })
+                    }
+                }
+            })
+        })
+    }
+
+    render() {
+        return (<div>📢  {this.state.updated}</div>)
+    }
+}
+```
+
+###Application/Modal
+```js
+import { Application, Modal, GUI, createUUID, moment } from 'Dashboard'
+
+export default class MyApplication extends Application {
+    constructor(props) {
+        super(props)
+
+        this.state = {
+            items: []
+        }
+
+        this.on('krisinformation:update', userData => {
+            this.setState({ 'items': userData.Entries })
+        })
+    }
+
+    componentDidMount() {
+        this.send({
+            name: 'krisinformation:getdata',
+            userData: {
+                callback: (data) => {
+                    this.setState({
+                        items: data.Entries
+                    })
+                }
+            }
+        })
+    }
+
+    render() {
+        let listitems = this.state.items.map(item => {
+            return {
+                id: createUUID(),
+                title: item.Title,
+                content: moment(item.Published).format('dddd Do MMMM [@] HH:mm:ss'),
+                onClick: () => {
+                    this.openModal(MyModal, () => {
+                        this.send('krisinformation:details', item)
+                    })
+                }
+            }
+        })
+
+        return (
+            <GUI.Wrapper className="se-infomaker-krisinformation">
+                <GUI.Title text="Krisinformation" />
+
+                <GUI.List items={listitems} />
+            </GUI.Wrapper>
+        )
+    }
+}
+
+/**
+ * Create an Modal by extending the Modal class
+ * Read more about Modal (https://github.com/Infomaker/Dashboard-Plugin/wiki/Modal)
+*/
+class MyModal extends Modal {
+    constructor() {
+        super()
+
+        this.state = {
+            item: null
+        }
+    }
+
+    componentDidMount() {
+        this.on('krisinformation:details', item => {
+            this.setState({
+                item: item
+            })
+        })
+    }
+
+    componentWillMount() {
+        // Call setTitle to set the component most upper title.
+        this.props.setTitle("My Modal")
+    }
+
+    render() {
+        if (!this.state.item) return <GUI.Wrapper>Waiting for data</GUI.Wrapper>
+
+        return (
+            <GUI.Wrapper>
+                <GUI.Section title={this.state.item.Title}>
+                    {this.state.item.Summary}
+                </GUI.Section>
+
+                <GUI.Section title="Date">
+                    Published: {this.state.item.Published}<br />
+                    Updated: {this.state.item.Updated}
+                </GUI.Section>
+
+
+            </GUI.Wrapper>
+        )
+    }
+}
 ```
