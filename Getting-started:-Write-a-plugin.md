@@ -34,7 +34,7 @@ The information about the plugin is in the `manifest.json` file in the root of t
 ### Step 2: Install the plugin
 As the Developer Plugin contains a basic example its now possible to install the plugin. We want to follow the process in the Dashboard so we will start install it before we start the implementation.
 
-First start by [setting up the local development server](https://github.com/Infomaker/Dashboard-Plugin/blob/master/README.md#server) and [build the code](https://github.com/Infomaker/Dashboard-Plugin/blob/master/README.md#build) for the plugin. Open your [Dashboard](http://dev.dashboard.infomaker.io) and go to the Store, click the "Add" tab and enter the URL to your local environment (get the URL from the terminal) and fetch the plugin. Click the  "install plugin"-button.
+First start by [setting up the local development server](https://github.com/Infomaker/Dashboard-Plugin/blob/master/README.md#server) and [build the code](https://github.com/Infomaker/Dashboard-Plugin/blob/master/README.md#build) for the plugin. Open your [Dashboard](http://dev.dashboard.infomaker.io) and go to the Store, click the "Add" tab and enter the URL to your local environment (get the URL from the terminal) and fetch the plugin. Click the  "install"-button.
 
 The plugin will now show up in the list of installed plugins but as "inactive". Click on the plugin and then the "activate"-button.
 
