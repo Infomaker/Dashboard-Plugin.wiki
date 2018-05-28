@@ -39,14 +39,16 @@ First start by [setting up the local development server](https://github.com/Info
 The plugin will now show up in the list of installed plugins but as "inactive". Click on the plugin and then the "activate"-button.
 
 ### Step 3: The Settings
-As we want the user to be able to choose the refresh interval we will create a plugin settings method in the settings object. Open your editor and `Index.jsx` located in `/src/js/components/plugin/`. We will now work with the Settings class. First we remove the `application()` method as we do not need any settings specific to an application instance.
+As we want the user to be able to choose the refresh interval we will create a plugin settings method in the settings object. Open your editor and `MySettings.jsx` located in `/src/js/plugin/components/`. We will now work with the Settings class.
 
-To enable the plugin take settings we will add a `plugin()` method. Using the pre-built settings objects in the GUI-library we can take the refresh interval as an ConfigInput and validate it as required and numerical, we will also give it a reference so we can access it from the config object later on. Settings class now look like this:
+To enable the plugin to take settings we will add a `plugin()` method. Using the pre-built settings objects in the GUI-library we can take the refresh interval as an ConfigInput and validate it as required and numerical, we will also give it a reference so we can access it from the config object later on. Settings class now look like this:
 
 ```js
-class Settings extends Dashboard.Settings {
+import { Settings, GUI } from 'Dashboard'
+
+class MySettings extends Settings {
 	plugin() {
-		return <Dashboard.GUI.ConfigInput name="Refresh rate" ref="refreshRate" validation={['required', 'numerical']} />
+		return <GUI.ConfigInput name="Refresh rate" ref="refreshRate" validation={['required', 'numerical']} />
 	}
 }
 ```
