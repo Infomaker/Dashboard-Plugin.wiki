@@ -181,16 +181,16 @@ As the items are on the state in this.state.items we can map that into an new ar
 import { Application, Modal, GUI, moment, createUUID } from 'Dashboard'
 
 let listitems = this.state.items.map(item => {
-	return {
-		id: createUUID(),
-		title: item.Title,
-		content: moment(item.Published).format('dddd Do MMMM [@] HH:mm:ss'),
-		onClick: () => {
-			this.openModal(MyModal, () => {
-				this.send('krisinformation:details', item)
-			})
-		}
-	}
+    return {
+        id: createUUID(),
+        title: item.Title,
+        content: moment(item.Published).format('dddd Do MMMM [@] HH:mm:ss'),
+        onClick: () => {
+            this.openModal(MyModal, () => {
+                this.send('krisinformation:details', item)
+            })
+        }
+    }
 })
 ```
 
