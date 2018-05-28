@@ -46,7 +46,7 @@ To enable the plugin to take settings we will add a `plugin()` method. Using the
 ```js
 import { Settings, GUI } from 'Dashboard'
 
-class MySettings extends Settings {
+export default class MySettings extends Settings {
 	plugin() {
 		return <GUI.ConfigInput name="Refresh rate" ref="refreshRate" validation={['required', 'numerical']} />
 	}
@@ -58,7 +58,19 @@ If you now go back to the Store and open the plugin, a new button is added calle
 ### Step 4: The Agent
 We will now switch to our Agent class, this will be our data layer and model for our plugin. We're going to remove the connect method and only save the constructor for now.
 
-In step 3 we created a settings input, we can now use this within the agent, this will be passed to the constructor through a props object, we will call it `props`, resulting in `constructor(props) { const { config } = props }`.
+In step 3 we created a settings input, we can now use this within the agent, this will be passed to the constructor through a props object, we will call it `props`, resulting in: 
+```js
+import { Agent, moment } from 'Dashboard'
+
+export default class MyAgent extends Agent {
+
+    constructor(props) {
+        super(props)
+        
+        const { config } = props 
+    }
+}
+```
 
 To fetch external data there is a Request module available on `this.request`. For Krisinformations API there is no need to send headers or post data. When the data is fetched our callback will be invoked. We will add a new method to the agent class and call it `update`. 
 
