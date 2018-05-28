@@ -241,7 +241,7 @@ We got an plugin talking to an API, list the items and a details view with only 
 
 #### Complete code
 
-###index.jsx
+### index.jsx
 ```js
 import { register } from 'Dashboard'
 import MyAgent from './components/MyAgent'
