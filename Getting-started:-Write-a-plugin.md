@@ -176,15 +176,17 @@ componentDidMount() {
 
 Now we have all the data in place and will use a List and ListItem from the [GUI Library](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list) to display it. This will take place in the `render` method. We will save the constant GUI from the example to save some typing later on.
 
-As the items are on the state in this.state.items we can map that into an new array with the specs from the GUI.List component. The content will be time time published with a moment.js format. When a user clicks the item in the list the [Modal](https://github.com/Infomaker/Dashboard-Plugin/wiki/Modal) should open with the details from the event, in the modal callback its possible to send a event that the modal can recive so lets send the item directly with the key `krisinformation:details`.
+As the items are on the state in this.state.items we can map that into an new array with the specs from the GUI.List component. The content will be time time published with a moment.js format. When a user clicks the item in the list the [Modal](https://github.com/Infomaker/Dashboard-Plugin/wiki/Modal) should open with the details from the event, in the modal callback its possible to send a event that the modal can receive so lets send the item directly with the key `krisinformation:details`.
 ```js
+import { Application, Modal, GUI, moment, createUUID } from 'Dashboard'
+
 let listitems = this.state.items.map(item => {
 	return {
-		id: Dashboard.createUUID(),
+		id: createUUID(),
 		title: item.Title,
-		content: Dashboard.moment(item.Published).format('dddd Do MMMM [@] HH:mm:ss'),
+		content: moment(item.Published).format('dddd Do MMMM [@] HH:mm:ss'),
 		onClick: () => {
-			this.openModal(Modal, () => {
+			this.openModal(MyModal, () => {
 				this.send('krisinformation:details', item)
 			})
 		}
@@ -194,13 +196,12 @@ let listitems = this.state.items.map(item => {
 
 In the render function of the application its now possible to use `<GUI.List items={listitems} />`, lets update it a little bit and the result is:
 ```js
-
 return (
-	<GUI.Wrapper className="se-infomaker-krisinformation">
-		<GUI.Title text="Krisinformation"/>
+    <GUI.Wrapper className="se-infomaker-krisinformation">
+        <GUI.Title text="Krisinformation"/>
 
-		<GUI.List items={listitems} />
-	</GUI.Wrapper>
+        <GUI.List items={listitems} />
+    </GUI.Wrapper>
 )
 ```
 
