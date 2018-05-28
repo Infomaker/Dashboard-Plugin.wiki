@@ -267,7 +267,7 @@ import MyApplication from './components/MyApplication'
 })()
 ```
 
-###Agent
+### Agent
 ```js
 import { Agent, moment } from 'Dashboard'
 
@@ -299,7 +299,7 @@ export default class MyAgent extends Agent {
 }
 ```
 
-###Widget
+### Widget
 ```js
 import { Widget, moment } from 'Dashboard'
 
@@ -332,7 +332,7 @@ export default class MyWidget extends Widget {
 }
 ```
 
-###Application/Modal
+### Application/Modal
 ```js
 import { Application, Modal, GUI, createUUID, moment } from 'Dashboard'
 
