@@ -100,9 +100,9 @@ When the application and widget is loaded in the dashboard they could either rea
 
 ```js
 this.on('krisinformation:getdata', (userData) => {
-    this.store('krisinformation', data => {
+    this.store('krisinformation', response => {
         if (userData.callback) {
-            userData.callback(data)
+            userData.callback(response.data)
         }
     })
 })
