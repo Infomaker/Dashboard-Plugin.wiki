@@ -96,7 +96,9 @@ this.on('krisinformation:getdata', () => {
 ### Step 5: The Widget
 The widget in this case it not really useful, but we want it anyways. Add a constructor, set a default state and listen to the `krisinformation:update` event from the agent and update the state with the timestamp formatted as `HH:mm` from Moment.js. In the render function we will return the time and a nice little 📢.
 ```js
-class Widget extends Dashboard.Widget {
+import { Wdiget, moment } from 'Dashboard'
+
+class Widget extends Widget {
 	constructor(props) {
 		super(props)
 
