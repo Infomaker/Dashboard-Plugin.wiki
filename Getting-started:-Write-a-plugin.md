@@ -109,7 +109,8 @@ this.on('krisinformation:getdata', (userData) => {
 ```
 
 ### Step 5: The Widget
-The widget in this case it not really useful, but we want it anyways. This time we'll use a more advance way to work with the event system. We'll start out by using `this.ready()` with the "bundle name"-agent as argument. This will wait for the agent to be ready before sending an event that askes for the current stored information. To the send function we'll add an object as argument with `name` to be the event we're asking for and userData to add custom data to the event request. Here we'll add a callback function that could be called when the agent has retrieved the stored information. In the render function we will return the time and a nice little 📢.
+The widget in this case it not really useful, but we want it anyways. This time we'll use a more advance way to work with the event system. We'll start out by using `this.ready()` with the "bundle name"-agent as argument. This will wait for the agent to be ready before sending an event that askes for the current stored information. To the send function we'll add an object as argument with `name` to be the event we're asking for and `userData` to add custom data to the event request. Here we'll add a callback function that could be called when the agent has retrieved the stored information. 
+In the render function we will return the time and a nice little 📢.
 ```js
 
 import { Widget, moment } from 'Dashboard'
