@@ -96,12 +96,15 @@ this.setInterval(() => this.update(), config.refreshRate * 1000 || 300000)
 
 The data should also be fetched when the agent is installed or a new dashboard instance is loaded so we'll also need to fire a `this.update()` in the constructor.
 
-When the application and widget is loaded in the dashboard they could either read directly from store to retrieve the data or use the Dispatch module, in this case we will use the Dispatch so only the agent reads from the store.  The dispatch will listen to the key krisinformation:getdata and then retrieve the data from the store and dispatch it.
+When the application and widget is loaded in the dashboard they could either read directly from store to retrieve the data or use the Dispatch module, in this case we will use the Dispatch so only the agent reads from the store.  The dispatch will listen to the key krisinformation:getdata who will retrieve the data from the store, check the passed in userData for a callback function, and call it with the retrieved data.
+
 ```js
-this.on('krisinformation:getdata', () => {
-	this.store('krisinformation', data => {
-		this.send('krisinformation:update', data)
-	})
+this.on('krisinformation:getdata', (userData) => {
+    this.store('krisinformation', data => {
+        if (userData.callback) {
+            userData.callback(data)
+        }
+    })
 })
 ```
 
