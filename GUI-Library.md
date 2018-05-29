@@ -40,7 +40,7 @@ import { GUI } from 'Dashboard'
 * [html](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#html)
 * [icon](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#icon)
 * [icon switch](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iconswitch-wrapped)
-* [iframe](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#iframe)
+* [webview](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#webview)
 * [img](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#img)
 * [input](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#input)
 * [json tree](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#jsontree-wrapped)
