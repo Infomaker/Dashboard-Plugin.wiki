@@ -64,7 +64,13 @@
         "NewsPrio",
         "NewsPrioLifetime",
         "ImageUuids",
-        "Services"
+        "ConceptRelations.ConceptAvatarRelation.uuid"
+    ],
+    propertiesFilter: [
+        {
+            property : "ConceptRelations"
+            q : "ConceptImType:channel"
+        }
     ],
     "propertyMappings": [
     {
