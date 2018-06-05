@@ -1,3 +1,12 @@
+## 1.5.0
+* Fixed overlay icons in article's cards.
+* Fetch prudects icons with the new concept-plugin.
+
+## 1.4.0
+* Fixed hidden card's status in small screens.
+* Edit article in Writer in new tab from Modal.
+* Fixed displayed icons in articles card's headers.
+
 ## 1.3.3
 * Fixed hidden card's status in small screens.
 
