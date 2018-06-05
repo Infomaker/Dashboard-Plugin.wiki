@@ -1,5 +1,15 @@
 # Known as WriterStartPage before.
 
+## 2.4.0
+* Fetch prudects icons with the new concept-plugin.
+* Fixed overlay icons in article's cards.
+* Translated more GUIs.
+
+## 2.3.0
+* GUI.Cards improvement.
+* Fixed hidden card's status in small screens.
+* Fixed displayed icons in articles card's headers.
+
 ## 2.2.2
 * Fixed date locale format depends on Dashboard's language `English, Swedish and Arabic` (again).
 * More lighter version 💪.
