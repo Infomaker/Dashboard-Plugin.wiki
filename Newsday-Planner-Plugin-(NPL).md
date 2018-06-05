@@ -17,13 +17,12 @@ in your dashboard go to > plugins > install plugin >
 
 #### Required plugins:
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
-- `https://plugins-prod.s3.amazonaws.com/io-infomaker-lcc/1-2-1`
+
 ##### [ICP Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
-- `https://plugins-prod.s3-eu-west-1.amazonaws.com/se-infomaker-icp/1-0-0`
+
 ##### [DNA Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
-- `https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent`
+
 ##### [UA-T Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer-UA-Tracker-(UAT))
-- `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-ua-tracker/v1`
 
 ### [Newsday Planner Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Release-Notes)
 
