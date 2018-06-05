@@ -50,7 +50,14 @@
         "ImageURIs",
         "Huvudkanal",
         "Artikeltyp",
-        "WriterHasPublishedVersion"
+        "WriterHasPublishedVersion",
+        "ConceptRelations.ConceptAvatarRelation.uuid"
+    ],
+    "propertiesFilter": [
+        {
+            "property": "ConceptRelations",
+            "q": "ConceptImType:channel"
+        }
     ],
     "articlePropertyMap": {
         "Updated": "updated",
