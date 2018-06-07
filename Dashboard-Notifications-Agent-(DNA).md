@@ -1,15 +1,15 @@
 # Dashboard Notifications Agent (DNA)
 <img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent/icon.png" width="100">
 
->`Version: 1.0.1`
+>`Version: 1.2.0`
 
 The DNA Plugin is an Agent to deliver all the Notifications from the Plugins to Dashboard. You communicate with the plugin using events on the namespace `Dashboard:`. There is prebuilt events to `addNotification` and `removeNotification`.
 
 ## Getting started
 ### Installing
 #### Install Path:
-- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent/v1`
-- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dna-agent/v1`
+- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dna-agent/1-2-0`
+- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dna-agent/1-2-0`
 
 ![dashboard-dna-confirm-notification](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/dna-agent.gif)
 		
