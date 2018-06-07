@@ -17,7 +17,6 @@ in your dashboard go to > plugins > install plugin >
 
 #### Required plugins
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
->install path: `https://plugins-prod.s3.amazonaws.com/io-infomaker-lcc/1-2-1`
 
 ##### [ICP Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
 
