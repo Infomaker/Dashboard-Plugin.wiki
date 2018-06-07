@@ -18,9 +18,9 @@ in your dashboard go to > plugins > install plugin >
 ## [Writer Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer-Release-Notes)
 
 ## what's new
-- Languages improvements,
-- Get opened article data `for developer`,
-- Edit article in Writer in new tab from Modal.
+- Languages improvements.
+- Get opened article data `for developer`.
+- Edit article in Writer in new tab from Modal.
 
 #### Configured with a Writer endpoint
 - in your Dashboard go to > plugins > Writer > settings.
