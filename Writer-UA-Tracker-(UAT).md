@@ -1,7 +1,7 @@
 # Writer UA-Tracker (UAT)
 <img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-ua-tracker/v1/icon.png" width="100">
 
->`Version: 1.0.0`
+>`Version: 1.1.0`
 
 ## Description
 Track opened/locked Writer Articles with UA-Tracker Agent
@@ -9,8 +9,8 @@ Track opened/locked Writer Articles with UA-Tracker Agent
 ## Installation & Configuration
 ### Install
 Install Path		
-- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-ua-tracker/v1`
-- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-ua-tracker/v1`
+- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-ua-tracker/1-1-0`
+- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-ua-tracker/1-1-0`
 
 ### Configure
 The plugin needs to be configured in the plugin settings with streams providers.
