@@ -1,3 +1,8 @@
+## 1.5.0
+* Languages improvements.
+* Get opened article data `for developer`.
+* Edit article in Writer in new tab from Modal.
+
 ## 1.4.0
 * Handle losing changes when check out a different workspace.
 
