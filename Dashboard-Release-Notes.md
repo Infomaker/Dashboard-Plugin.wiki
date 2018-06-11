@@ -1,3 +1,9 @@
+## 1.10.0 `STAGE`
+* New UX for create a new workspace.
+* Added a possibility to upload a custom icons for workspaces.
+* New Update-Checker for auto check for plugins update.
+* New smart plugin component, `Health` for tracking plugin background traffic.
+
 ## 1.9.0
 * Improved logging
 * Minor improvements
