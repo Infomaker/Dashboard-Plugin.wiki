@@ -1,4 +1,5 @@
 ## 1.10.0 `STAGE`
+* Dashboard GUI fixes
 * New UX for create a new workspace.
 * Added a possibility to upload a custom icons for workspaces.
 * New Update-Checker for auto check for plugins update.
