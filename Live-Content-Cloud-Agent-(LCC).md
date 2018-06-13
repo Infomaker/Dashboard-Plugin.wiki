@@ -2,7 +2,7 @@
 <img src="https://plugins-prod.s3.amazonaws.com/io-infomaker-lcc/1-2-1/icon.png" width="100">
 
 >`Version: 1.2.1 PROD`
->`Version: 1.3.0 STAGE`
+>`Version: 1.3.0 DEV & STAGE`
 
 The LCC Agent Plugin is an easy way to search Open Content and setup/receive notifications from QueryStreamer vid Infocaster.
 
