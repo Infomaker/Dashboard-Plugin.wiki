@@ -14,12 +14,10 @@ The LCC Agent Plugin is an easy way to search Open Content and setup/receive not
 
 ## Installing
 ### LCC Agent plugin urls
+in your dashboard go to > plugins > install plugin >
 * Dev: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
 * Stage: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
 * Prod: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
-
-in your dashboard go to > plugins > install plugin >
->`https://plugins-prod.s3.amazonaws.com/io-infomaker-lcc/1-2-1`
 
 ## Configuration
 The plugin needs to be configured with endpoints and credentials for InfoCaster, Open Content and QueryStreamer.
