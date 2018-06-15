@@ -1,5 +1,5 @@
 ## How to use
-
+**`V: 1.2.0`**
 ### DNA as an handler instance:
 In your plugin you need to send an event to the DNA agent in order to get DNA-Handler instance
 ```js
