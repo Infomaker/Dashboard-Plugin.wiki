@@ -24,3 +24,13 @@ Will be replaced with the bundle value (modified) from manifest.json. All dots w
     <GUI.Title text="hello world" />
 </GUI.Wrapper>
 ```
+
+## @plugin_version
+### Added in Dashboard-Plugin version 1.7.0
+Will be replaced with the version value (unmodified) from manifest.json.
+
+```jsx
+<GUI.Wrapper>
+    <GUI.Title text='@plugin_version' /> // Will render your plugin version value from manifest.json
+</GUI.Wrapper>
+```
