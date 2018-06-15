@@ -38,5 +38,8 @@ The plugin needs to be configured with LCC, ICP providers and DNA.
 - go to Plugins > OC-List Plugin > settings
 - add your own config inside the configEditor field
 
+#### OC-List template-config
+![dashboard-oc-list-template-config](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/oc-list-template-config.png)
+
 ### Example config
 * [A full config example can be found here](https://github.com/Infomaker/Dashboard-Plugin/wiki/OC-List-Config)
