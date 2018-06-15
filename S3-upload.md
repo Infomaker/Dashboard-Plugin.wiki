@@ -13,11 +13,9 @@ yarn build:prod
 
 The plugin path will be formatted as following
 
-[S3_URL_PATH]/[PLUGIN_BUNDLE]/v[VERSION]
-
-⚠️ **_The (major) version property from the manifest file will be used when building the path. So see to that it is correct._**
+[S3_URL_PATH]/[PLUGIN_BUNDLE]/[VERSION repealed dots with dashes`./-`]
 
 Example of manifest path
 ```
-https://s3-eu-west-1.amazonaws.com/you-bucket/se-infomaker-dashboard-plugin/v1/manifest.json
+https://s3-eu-west-1.amazonaws.com/your-bucket-name/se-infomaker-dashboard-plugin/1-0-0/manifest.json
 ```
