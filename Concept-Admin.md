@@ -1,58 +1,103 @@
-# Concept Admin
-<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-concept-admin/1-2-0/icon.png" width="100">
+# Push Notifications
+>`Version: 1.0.0`
 
->`Version: 1.3.0 ONLY-IN_DEV`
->`Version: 1.2.0 DEV && STAGE && PROD`
+## Description
+Push Notifications is a Dashboard plugin replaces the push-interface push-in interface in Epaper admin, but emphasized under the demons, it can be used both with and without epaper-coupling and even with and without OC-connection.
 
-## ❗️Important notice when updating to version 1.2.0 from prior versions❗️
-```js
-"conceptTypes" : {
-	"xxxxxxxxx": {
-		"id": "xxxxxx",
-        "type": "xxxxxx", // IMPORTANT: this field was called x-im in version < 1.2.0
-        "icon": "xxxxxx"
+## Installing
+in your dashboard go to > plugins > install plugin >
+- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-push-notifications/v1`
+- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-push-notifications/v1`
+
+### Optional plugins
+##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
+
+## Example Configuration with a fictional app called Foo
+
+### Configuration
+```
+{
+  "push": {
+    "url": "https://jz9y437ck3.execute-api.eu-west-1.amazonaws.com/dev"
+    "key": "QjPs8D99Yh3KlQ8CiJ4lC7u5DemGAptR7Nj7X23m"
   },
+  "content": {
+    "provider": "foo-test",
+    "queries": {
+      "article": {
+        "headline": "/nm:newsItem/nm:contentMeta/inl:metadata/inl:object[@type=\"x-im/teaser\"]/@title",
+        "body": "/nm:newsItem/nm:contentMeta/inl:metadata/inl:object[@type=\"x-im/teaser\"]/inl:data/inl:text/text()"
+      },
+      "package": {
+        "headline":  "/package/name/text()",
+        "publishAt":  "/package/pubStart/text()"
+      }
+    }
+  },
+  "apps": [
+       {
+      "id": "foo",
+      "name": "Foo App",
+      "topic": "bc123456-0666-0777-ba89-0ed1f23f456b",
+      "contexts": [
+          {"name": "Nyheter", "id": "nyheter"},
+          {"name":"UtgÃ¥vor","id":"utgavor"}
+      ],
+     "contextDefaults":  {
+        "message": "nyheter",
+        "article": "nyheter",
+        "package": "utgavor"
+      }
+    }
+  ]
 }
 ```
 
-## Description
-Concept admin is a Dashboard-Plugin with the goal to manage Concepts. In order for this plugin to work there are some prerequisites.
+### Explanation
+```
+"push": {
+  "url": "https://jz9y437ck3.execute-api.eu-west-1.amazonaws.com/dev"
+  "key": "QjPs8D99Yh3KlQ8CiJ4lC7u5DemGAptR7Nj7X23m"
+}
+```
 
-## Installation & Configuration
-### Install
-in your dashboard go to > plugins > install plugin >
-- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/{{VERSION}}`
-- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/{{VERSION}}`
-- Dev: `https://plugins-dev.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/{{VERSION}}`
+> the url and api key, to the remote api doing the actual work, should end with either /dev /stage /prod, depending on which environment you are in.
 
-### Prerequisites:
-- OpenContent >=2.1
-- Dashboard version >=1.8.0 
-- Dashboard has LCC-plugin (version >= 1.2.1) active with your OC credentials setup as a content provider 
-- Dashboard has ICP-plugin (version >= 1.0.0) active and configured in order for images to work
-- Dashboard has DNA-plugin (version >= 1.0.1) active and allowing notifications
-- OpenContent has a config for the specific content type "Concept" `contact support for more info`
-- OpenContent has a user config that allows the mapped content provider in LCC to read/write
-- A valid plugin config (see below)
+```
+"content": {
+  "provider": "foo-test",
+  "queries": {
+    "article": {
+      "headline": "/nm:newsItem/nm:contentMeta/inl:metadata/inl:object[@type=\"x-im/teaser\"]/@title",
+      "body": "/nm:newsItem/nm:contentMeta/inl:metadata/inl:object[@type=\"x-im/teaser\"]/inl:data/inl:text/text()"
+    },
+    "package": {
+      "headline":  "/package/name/text()",
+      "publishAt":  "/package/pubStart/text()"
+    }
+  }
+}
+```
 
-### Required plugins:
-##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
+> this part is where the (optional) connection to open content is provided, the **provider** is the lcc name of the oc configuration. The **queries** are used to automatically fill data when drag and dropping articles/packages (when new pushes are made).
 
-##### [ICP Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
+```js
+"apps": [
+  {
+    "id": "foo",
+    "name": "Foo App",
+    "topic": "bc123456-0666-0777-ba89-0ed1f23f456b",
+    "contexts": [
+        {"name": "Nyheter", "id": "nyheter"},
+        {"name":"UtgÃ¥vor","id":"utgavor"}
+    ],
+    "contextDefaults":  {
+      "message": "nyheter",
+      "article": "nyheter",
+      "package": "utgavor"
+    }
+  }
+]
+```
 
-##### [DNA Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
-
-## [Concept Admin Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Concept-Admin-Release-Notes)
-
-## What's new:
-- Added functionality to allow custom config types
-
-![dashboard-concept-admin](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Concept-Admin.gif)
-
-### Configure
-The plugin needs to be configured with LCC, ICP and Writer endpoints, and providers.
-- go to Plugins > Concept Admin Plugin > settings
-- add your own config inside the configEditor field
-
-### Example config
-* [A full config example can be found here](https://github.com/Infomaker/Dashboard-Plugin/wiki/Concept-Admin-Config)
+> this section is where one or more apps must be configured. **id** is a unique short name for the app, and **name** is the name that will be visible in the interface. **topic** is a uuid (that needs to be created and stored inside the push admin database). **contexts** are the different modules which the app may contain. **contextDefaults** are used to be able to default to different contexts when using drag and drop for articles and packages.
