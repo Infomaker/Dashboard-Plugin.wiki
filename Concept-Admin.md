@@ -3,7 +3,7 @@
 
 >`Version: 1.2.0`
 
-## ❗️Important notice when updating to version 1.2.0 from prior versions ❗️
+## ❗️Important notice when updating to version 1.2.0 from prior versions❗️
 ```js
 "conceptTypes" : {
 	"xxxxxxxxx": {
