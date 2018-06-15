@@ -24,10 +24,6 @@ this.send('se-infomaker-dashboard-ua-tracker:get:stream', {
 
 ### Event listener
 ```js
-this.send('se-infomaker-dashboard-ua-tracker:get:stream', {
-    provider: 'im-demo-writer'  //Same provider name that was configured in UA-Tracker config
-})
-...
 this.on('se-infomaker-dashboard-ua-tracker:isReady', connected => {
     // This event will be fired everytime when UA-Tracker connected || disconnected
     this.connected = connected  //true || false
@@ -41,6 +37,10 @@ this.on('se-infomaker-dashboard-ua-tracker:on:stream', uatArticle => {
 this.on('se-infomaker-dashboard-ua-tracker:on:error', error => {
     // This event will be fired if something went wrong with connection
     console.log(error)
+})
+...
+this.send('se-infomaker-dashboard-ua-tracker:get:stream', {
+    provider: 'im-demo-writer'  //Same provider name that was configured in UA-Tracker config
 })
 ```
 
