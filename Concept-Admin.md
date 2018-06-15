@@ -8,7 +8,7 @@
 "conceptTypes" : {
 	"xxxxxxxxx": {
 		"id": "xxxxxx",
-        "type": "xxxxxx", // IMPORTANT: this field was called x-im in version <1.2.0
+        "type": "xxxxxx", // IMPORTANT: this field was called x-im in version < 1.2.0
         "icon": "xxxxxx"
   },
 }
