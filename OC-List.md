@@ -13,7 +13,7 @@ in your dashboard go to > plugins > install plugin >
 - Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-oc-list/{{VERSION}}`
 - Dev: `https://plugins-dev.s3.amazonaws.com/se-infomaker-dashboard-oc-list/{{VERSION}}`
 
-### Requirements:
+### Prerequisites:
 - OpenContent >=2.1
 - Dashboard version >1.0.0-rc.0 ( >1.1.0-rc.0 for full language feature support ) 
 - Dashboard has LCC-plugin (version >= 1.2.1) active with your OC credentials setup as a content provider 
