@@ -12,7 +12,7 @@ in your dashboard go to > plugins > install plugin >
 - Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-webview`
 
 ### Get started
-- after activeating Webview Plugin in your workspace click on add Application icon at the center-bottom.
+- after activating Webview Plugin in your workspace click on add Application icon at the center-bottom.
 - and then click on add button beside Webview plugin
 - go to applications settings > add your url to display.
 
