@@ -1,7 +1,8 @@
 # Concept Admin
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-concept-admin/1-2-0/icon.png" width="100">
 
->`Version: 1.2.0`
+>`Version: 1.3.0 ONLY-IN_DEV`
+>`Version: 1.2.0 DEV && STAGE && PROD`
 
 ## ❗️Important notice when updating to version 1.2.0 from prior versions❗️
 ```js
