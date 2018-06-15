@@ -131,8 +131,7 @@ In the configuration there is possibility to add a 'weight' on a suggest-propert
 ```
 
 # OC Configuration
-
-Writer Startpage plugin requires that some properties are configured in OpenContent.
+Article Search plugin requires that some properties are configured in OpenContent.
 
 *Note: There should also be a property with an `updated` value. We are currently using the default OC property called updated*
 
@@ -215,7 +214,7 @@ Writer Startpage plugin requires that some properties are configured in OpenCont
 ```
 
 ### Sorting
-Currently the Startpage uses the updated field to make sorting, so this MUST be present
+Currently the Article Search uses the updated field to make sorting, so this MUST be present
 
 ```yaml
 sorting:
