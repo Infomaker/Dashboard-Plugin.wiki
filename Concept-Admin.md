@@ -3,6 +3,17 @@
 
 >`Version: 1.2.0`
 
+## ❗️Important notice when updating to version 1.2.0 from prior versions ❗️
+```js
+"conceptTypes" : {
+	"xxxxxxxxx": {
+		"id": "xxxxxx",
+        "type": "xxxxxx", // IMPORTANT: this field was called x-im in version <1.2.0
+        "icon": "xxxxxx"
+  },
+}
+```
+
 ## Description
 Concept admin is a Dashboard-Plugin with the goal to manage Concepts. In order for this plugin to work there are some prerequisites.
 
