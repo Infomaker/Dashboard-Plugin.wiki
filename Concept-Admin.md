@@ -34,7 +34,8 @@ in your dashboard go to > plugins > install plugin >
 - OpenContent has a config for the specific content type "Concept" `contact support for more info`
 - OpenContent has a user config that allows the mapped content provider in LCC to read/write
 - A valid plugin config (see below)
-- 
+
+### Required plugins:
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
 
 ##### [ICP Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
