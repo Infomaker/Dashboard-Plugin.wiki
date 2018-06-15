@@ -1,0 +1,44 @@
+# Concept Admin
+<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-concept-admin/1-2-0/icon.png" width="100">
+
+>`Version: 1.2.0`
+
+## Description
+Concept admin is a Dashboard-Plugin with the goal to manage Concepts. In order for this plugin to work there are some prerequisites.
+
+## Installation & Configuration
+### Install
+in your dashboard go to > plugins > install plugin >
+- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/{{VERSION}}`
+- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/{{VERSION}}`
+
+#### Requirements:
+- OpenContent >=2.1
+- Dashboard version >=1.8.0 
+- Dashboard has LCC-plugin (version >= 1.2.1) active with your OC credentials setup as a content provider 
+- Dashboard has ICP-plugin (version >= 1.0.0) active and configured in order for images to work
+- Dashboard has DNA-plugin (version >= 1.0.1) active and allowing notifications
+- OpenContent has a config for the specific content type "Concept" `contact support for more info`
+- OpenContent has a user config that allows the mapped content provider in LCC to read/write
+- A valid plugin config (see below)
+- 
+##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
+
+##### [ICP Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
+
+##### [DNA Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
+
+## [Concept Admin Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Concept-Admin-Release-Notes)
+
+## What's new:
+- Added functionality to allow custom config types
+
+![dashboard-concept-admin](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Concept-Admin.gif)
+
+### Configure
+The plugin needs to be configured with LCC, ICP and Writer endpoints, and providers.
+- go to Plugins > Concept Admin Plugin > settings
+- add your own config inside the configEditor field
+
+### Example config
+* [A full config example can be found here](https://github.com/Infomaker/Dashboard-Plugin/wiki/Concept-Admin-Config)
