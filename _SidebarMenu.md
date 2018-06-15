@@ -1,6 +1,7 @@
 # Menu
 * ## **[Home](https://github.com/Infomaker/Dashboard-Plugin/wiki)**
 * ## **Plugins**
+  * **[Push Notifications](https://github.com/Infomaker/Dashboard-Plugin/wiki/Push-Notifications)**
   * **[OC-List](https://github.com/Infomaker/Dashboard-Plugin/wiki/OC-List)**
     * [OC-List - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/OC-List-Config)
   * **[Concept Admin](https://github.com/Infomaker/Dashboard-Plugin/wiki/Concept-Admin)**
