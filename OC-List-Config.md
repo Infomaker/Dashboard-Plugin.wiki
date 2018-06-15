@@ -1,3 +1,5 @@
+## ❗️version 1 is `Deprecated` use version 2 instead❗️
+
 ### -Package
 ##### Indexfields
 Sortable/Suggest are optional and should be mirrored in the OC-list plugin config
