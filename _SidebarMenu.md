@@ -1,6 +1,8 @@
 # Menu
 * ## **[Home](https://github.com/Infomaker/Dashboard-Plugin/wiki)**
 * ## **Plugins**
+  * **[Concept Admin](https://github.com/Infomaker/Dashboard-Plugin/wiki/Concept-Admin)**
+    * [Concept Admin - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/ConceptAdmin-Config)
   * **[Image Content Provider (ICP) ](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))**
     * [Develop with ICP](https://github.com/Infomaker/Dashboard-Plugin/wiki/Develop-with-ICP)
   * **[Notification Agent (DNA) ](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))**
