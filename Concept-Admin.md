@@ -25,7 +25,7 @@ in your dashboard go to > plugins > install plugin >
 - Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/{{VERSION}}`
 - Dev: `https://plugins-dev.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/{{VERSION}}`
 
-### Requirements:
+### Prerequisites:
 - OpenContent >=2.1
 - Dashboard version >=1.8.0 
 - Dashboard has LCC-plugin (version >= 1.2.1) active with your OC credentials setup as a content provider 
