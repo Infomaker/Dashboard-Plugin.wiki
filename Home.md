@@ -2,11 +2,11 @@
 
 >`version: 1.9.3`
 
-| Environment | URL |
-| --- | --- |
-| `🎓 PROD 🎓` | [https://dashboard.infomaker.io](https://dashboard.infomaker.io) |
-| `📚 STAGE 📚` | [https://stage.dashboard.infomaker.io](https://stage.dashboard.infomaker.io) |
-| `🛠 Dev 🛠` | [http://dev.dashboard.infomaker.io](http://dev.dashboard.infomaker.io) |
+| Environment | URL | Version |
+| --- | --- | --- |
+| `🎓 PROD 🎓` | [https://dashboard.infomaker.io](https://dashboard.infomaker.io) | `1.9.3` |
+| `📚 STAGE 📚` | [https://stage.dashboard.infomaker.io](https://stage.dashboard.infomaker.io) | `1.10.0` |
+| `🛠 Dev 🛠` | [http://dev.dashboard.infomaker.io](http://dev.dashboard.infomaker.io) | X |
 
 ### The Basics
 * [The anatomy of a plugin](https://github.com/Infomaker/Dashboard-Plugin/wiki/The-anatomy-of-a-plugin)
