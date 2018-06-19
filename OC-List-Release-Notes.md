@@ -1,3 +1,6 @@
+## 2.0.5
+* Fixed bug that caused the list to not fetch all the articles after a save conflict reload
+
 ## 2.0.4
 * Fixed imported libraries packages from Dashboard.
 
