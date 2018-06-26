@@ -14,7 +14,7 @@ Push Notifications is a Dashboard plugin replaces the push-interface push-in int
 ```
 {
   "push": {
-    "url": "https://jz9y437ck3.execute-api.eu-west-1.amazonaws.com/dev"
+    "url": "https://jz9y437ck3.execute-api.eu-west-1.amazonaws.com/dev",
     "key": "QjPs8D99Yh3KlQ8CiJ4lC7u5DemGAptR7Nj7X23m"
   },
   "content": {
