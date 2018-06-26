@@ -2,7 +2,7 @@
 * Dashboard GUI fixes
 * New UX for create a new workspace.
 * Added a possibility to upload a custom icons for workspaces.
-* New Update-Checker for auto check for plugins update.
+* ~~New Update-Checker for auto check for plugins update.~~
 * New smart plugin component, `Health` for tracking plugin background traffic.
 -  **Dev changes:**
     * Removed deprecated dependency of `lodash` from Dashboard-Object, use your own dependency instead.
