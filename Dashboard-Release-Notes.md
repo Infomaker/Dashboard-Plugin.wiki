@@ -7,6 +7,7 @@
 -  **Dev changes:**
     * Removed deprecated dependency of `lodash` from Dashboard-Object, use your own dependency instead.
     * Removed `React.PropTypes` after it has been moved into a different package since `React v15.5`, use your own dependency instead.
+    * Deprecated setTitle and addPageClass for modals. Use setModalTitle & setModalClass instead.
 
 ## 1.9.0
 * Improved logging
