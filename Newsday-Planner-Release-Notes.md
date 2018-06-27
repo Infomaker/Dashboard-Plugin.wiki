@@ -1,6 +1,6 @@
 ## 1.5.0
 * Fixed overlay icons in article's cards.
-* Fetch prudects icons with the new concept-plugin.
+* Fetch products icons with the new concept-plugin.
 
 ## 1.4.0
 * Fixed hidden card's status in small screens.
