@@ -1,4 +1,4 @@
-## 1.10.0 `STAGE`
+## 1.10.0
 * Dashboard GUI fixes
 * New UX for create a new workspace.
 * Added a possibility to upload a custom icons for workspaces.
