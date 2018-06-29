@@ -1,8 +1,7 @@
 # Live Content Cloud Agent Plugin
 <img src="https://plugins-stage.s3.amazonaws.com/io-infomaker-lcc/1-3-0/icon.png" width="100">
 
->`Version: 1.2.1 PROD`
->`Version: 1.3.0 DEV & STAGE`
+>`Version: 1.3.0
 
 ## Description
 The LCC Agent Plugin is an easy way to search Open Content and setup/receive notifications from QueryStreamer via Infocaster.
