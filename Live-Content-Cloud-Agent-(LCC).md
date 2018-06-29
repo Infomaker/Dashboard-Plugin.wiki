@@ -1,56 +1,51 @@
-# Concept Admin
-<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-concept-admin/1-2-0/icon.png" width="100">
+# Live Content Cloud Agent Plugin
+<img src="https://plugins-stage.s3.amazonaws.com/io-infomaker-lcc/1-3-0/icon.png" width="100">
 
->`Version: 1.3.0 DEV`
->`Version: 1.2.0 PROD & STAGE`
-
-## ❗️Important notice when updating to version 1.2.0 from prior versions❗️
-```js
-"conceptTypes" : {
-	"xxxxxxxxx": {
-		"id": "xxxxxx",
-        "type": "xxxxxx", // IMPORTANT: this field was called x-im in version < 1.2.0
-        "icon": "xxxxxx"
-  },
-}
-```
+>`Version: 1.2.1 PROD`
+>`Version: 1.3.0 DEV & STAGE`
 
 ## Description
-Concept admin is a Dashboard-Plugin with the goal to manage Concepts. In order for this plugin to work there are some prerequisites.
+The LCC Agent Plugin is an easy way to search Open Content and setup/receive notifications from QueryStreamer via Infocaster.
 
-## Installation & Configuration
-### Install
+## Prerequisites for new customers
+* Add customer configuration to QueryStreamer. Also, add a catch-all property-notify rule in OpenContent Notifier that will notify QS. Talk to the backend team about this.
+* Configure customer access to Infocaster. Talk to the backend team about this.
+
+## Installing
+### LCC Agent plugin urls
 in your dashboard go to > plugins > install plugin >
-- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/{{VERSION}}`
-- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/{{VERSION}}`
+* Dev: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
+* Stage: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
+* Prod: `https://plugins-dev.s3.amazonaws.com/io-infomaker-lcc/{{VERSION}}`
 
-#### Requirements:
-- OpenContent >=2.1
-- Dashboard version >=1.8.0 
-- Dashboard has LCC-plugin (version >= 1.2.1) active with your OC credentials setup as a content provider 
-- Dashboard has ICP-plugin (version >= 1.0.0) active and configured in order for images to work
-- Dashboard has DNA-plugin (version >= 1.0.1) active and allowing notifications
-- OpenContent has a config for the specific content type "Concept" `contact support for more info`
-- OpenContent has a user config that allows the mapped content provider in LCC to read/write
-- A valid plugin config (see below)
-- 
-##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
+## Configuration
+The plugin needs to be configured with endpoints and credentials for InfoCaster, Open Content and QueryStreamer.
 
-##### [ICP Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
+Example config:
+```json
+{
+  "infocaster" : {
+    "host" : "wss://infocaster-ws.lcc.infomaker.io",
+    "publisher" : "customer",
+    "token" : ""
+  },
+  "contentProviders" : {
+    "im-demo" : {
+      "opencontent" : {
+        "host" : "http://xlibris.demo.oc.imit.infomaker.io:8080",
+        "username" : "username",
+        "password" : "password"
+      },
+      "querystreamer" : {
+        "host" : "https://querystreamer-stage.lcc.infomaker.io",
+        "username" : "username",
+        "password" : "password"
+      }
+    }
+  }
+}
+```
+![dashboard-lcc-agent](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/lcc-agent.gif)
 
-##### [DNA Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
-
-## [Concept Admin Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Concept-Admin-Release-Notes)
-
-## What's new:
-- Added functionality to allow custom config types
-
-![dashboard-concept-admin](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Concept-Admin.gif)
-
-### Configure
-The plugin needs to be configured with LCC, ICP and Writer endpoints, and providers.
-- go to Plugins > Concept Admin Plugin > settings
-- add your own config inside the configEditor field
-
-### Example config
-* [A full config example can be found here](https://github.com/Infomaker/Dashboard-Plugin/wiki/Concept-Admin-Config)
+## Develop with LCC Agent
+## [Use LCC Agent in your Plugin](https://github.com/Infomaker/Dashboard-Plugin/wiki/Develop-with-LCC)
