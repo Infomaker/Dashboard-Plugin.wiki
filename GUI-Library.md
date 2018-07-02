@@ -84,6 +84,7 @@ import { GUI } from 'Dashboard'
 | `inverted` | boolean | false | Will render with inverted style if true. For example a button with border without background |    
 | `primary` | boolean | false | Button will get the primary action style  | 
 | `warning` | boolean | false | Button will get the warning style  |    
+| `textOnly` | boolean | false | Display button in a link like fashion  |    
 
 ### Button example
 ![GUI.Button](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Button.png)
@@ -173,7 +174,8 @@ const myCard = {
 | `checked` | boolean | false | Default checked value|  
 | `label` | string | null | Will render a label component |   
 | `inline` | boolean | false | For display inline |  
-| `disabled` | boolean | false | Disables checkbox if true |  
+| `disabled` | boolean | false | Disables checkbox if true |
+| `title` | string | null | Displays a tooltip with title string when hovering the input part |
 
 ### Checkbox example
 ![GUI.Checkbox](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Checkbox.png)
@@ -316,17 +318,10 @@ constructor(props) {
 | `style` | string | null | Custom inline style |  
 | `className` | string | null | Custom class | 
 | `onSelect` | function | null | Return selected item. |  
-| `selectedItem` | object | null | One of the items in the items array, will be selected at start. |  
+| `defaultSelectedItem` | object | null | One of the items in the items array, will be selected at start. |  
  
 ### Full ConfigDropDown example
 ```js
-constructor(props) {
-	super(props)
-	this.state = {
-		myConfig: props.config.myDropDownConfig
-	}
-}
-
 const items = [
    {
 		iconClass: 'rocket',
@@ -338,11 +333,11 @@ const items = [
 		iconClass: 'star',
 		iconColor: 'gray',
 		content: 'My content 2',
-		id: 'my-custom-id-1'
+		id: 'my-custom-id-2'
 	}
 ]
 
-<GUI.ConfigDropDown ref="myDropDownConfig" items={items} />
+<GUI.ConfigDropDown ref="myDropDownConfig" defaultSelectedItem={items[0]} items={items} />
 ```
 ![GUI.ConfigDropDown](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigDropDown.gif)
 
@@ -379,13 +374,6 @@ const items = [
  
 ### Full ConfigInput example
 ```js
-constructor(props) {
-	super(props)
-	this.state = {
-		myConfig: props.config.myConfig
-	}
-}
-
 <GUI.ConfigInput ref="myConfig" name="My Config Input" validation={['required']} />
 ```
 ![GUI.ConfigInput](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigInput.png)
@@ -399,21 +387,16 @@ constructor(props) {
 | --- | --- | --- | --- | 
 | `ref` | string | null | Reference to config Key | 
 | `name` | string | null | ConfigJsonTree name text | 
-| `value` | string | null | Default stringfy JSON object value | 
 | `style` | string | null | Custom inline style | 
 | `className` | string | null | Custom class | 
 | `readOnly` | boolean | false | Read only mode `can't be edit values` | 
-| `disabled` | boolean | false | Disable ConfigJsonTree if it's `true` | 
+| `disabled` | boolean | false | Disable ConfigJsonTree if it's `true` |
+| `json` | boolean | false | If true will get a JSON object instead of a stringify object | 
+| `data` | object | null | Set default value for the config json tree | 
+
  
 ### Full ConfigJsonTree example
 ```js
-constructor(props) {
-	super(props)
-	this.state = {
-		myConfig: props.config.myConfig
-	}
-}
-
 <GUI.ConfigJsonTree ref="myConfig" name="My Config JsonTree" />
 ```
 ![GUI.ConfigJsonTree1](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigJsonTree1.png)
@@ -435,13 +418,6 @@ constructor(props) {
  
 ### Full ConfigPassword example
 ```js
-constructor(props) {
-	super(props)
-	this.state = {
-		myConfig: props.config.myPasswordConfig
-	}
-}
-
 <GUI.ConfigPassword ref="myPasswordConfig" name="My Password Config Input" validation={['required']} />
 ```
 ![GUI.ConfigPassword](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigPassword.png)
@@ -461,13 +437,6 @@ constructor(props) {
  
 ### Full ConfigSwitchButton example
 ```js
-constructor(props) {
-	super(props)
-	this.state = {
-		myConfig: props.config.mySwitchButtonConfig
-	}
-}
-
 <GUI.ConfigSwitchButton ref="mySwitchButtonConfig" label="My SwitchButton Config Input" validation={['required']} />
 ```
 ![GUI.ConfigSwitchButton](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigSwitchButton.png)
@@ -488,13 +457,6 @@ constructor(props) {
  
  ### Full ConfigTextarea example
 ```js
-constructor(props) {
-	super(props)
-	this.state = {
-		myConfig: props.config.myTextareaConfig
-	}
-}
-
 <GUI.ConfigTextarea ref="myTextareaConfig" name="My Textarea Config Input" validation={['required']} />
 ```
 ![GUI.ConfigTextarea](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.ConfigTextarea.png)
@@ -555,6 +517,7 @@ const items = [
 | `label` | string or object | null | Render custom label with DatePicker | 
 | `textMode` | boolean | false | Render DatePicker with the same style and with uneditable mood | 
 | `readOnly` | boolean | false | Disable DatePicker | 
+| `primary` | boolean | false | Primary style for input | 
 
 #### icon & label Attr
 ```js
@@ -580,7 +543,7 @@ Dropmenu is rendered inside a Popover GUI component. It will pass on all props t
 | `compact` | boolean | true | Array of DropMenu items. |  
 | `iconClass` | string | normal | Class for icon |  
 | `customIcon` | element | null | Custom icon element. | 
-| `iconSize` | string | null | Title of DropMenu items. |  
+| `iconSize` | string | normal | Size of icon: (small, normal or large) |  
 | `align` | string | center | Align of DropMenu icon, left, center and right. |  
 | `width` | int | auto | Width of DropMenu. `px`|  
 | `height` | string | auto | Height of DropMenu, 'to-bottom' or 'auto' |  
