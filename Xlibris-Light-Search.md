@@ -22,7 +22,11 @@ in your dashboard go to > plugins > install plugin >
 - Drag content to any Dashboard plugin like `OC-List`.
 - Use `Xlibris Light Search` as an Application or a Widget in your Dashboard.
 
+### How to install
 ![dashboard-xls-plugin](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/xls-plugin.gif)
+
+### Drag content example
+![dashboard-xls-plugin](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/xls-dnd-example.gif)
 
 ### Configure
 The plugin needs to be configured with LCC provider.
