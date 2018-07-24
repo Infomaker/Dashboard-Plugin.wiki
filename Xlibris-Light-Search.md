@@ -15,7 +15,7 @@ in your dashboard go to > plugins > install plugin >
 #### Required plugins
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
 
-## [Xlibris Light Search](https://github.com/Infomaker/Dashboard-Plugin/wiki/Xlibris-Light-Search-Notes)
+## [Xlibris Light Search Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Xlibris-Light-Search-Notes)
 
 ## What's the new
 - Search for contents from OC in from Dashboard.
