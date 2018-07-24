@@ -1,6 +1,8 @@
 # Menu
 * ## **[Home](https://github.com/Infomaker/Dashboard-Plugin/wiki)**
 * ## **Plugins**
+  * **[Xlibris Light Search](https://github.com/Infomaker/Dashboard-Plugin/wiki/Xlibris-Light-Search)**
+    * [XLS - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/Xlibris-Light-Search-Config)
   * **[Push Notifications](https://github.com/Infomaker/Dashboard-Plugin/wiki/Push-Notifications)**
   * **[OC-List](https://github.com/Infomaker/Dashboard-Plugin/wiki/OC-List)**
     * [OC-List - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/OC-List-Config)
