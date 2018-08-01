@@ -3,11 +3,15 @@
 * New UX for create a new workspace.
 * Added a possibility to upload a custom icons for workspaces.
 * ~~New Update-Checker for auto check for plugins update.~~
-* New smart plugin component, `Health` for tracking plugin background traffic.
+* New smart plugin component, **`Health`** for tracking plugin background traffic.
 -  **Dev changes:**
-    * Removed deprecated dependency of `lodash` from Dashboard-Object, use your own dependency instead.
-    * Removed `React.PropTypes` after it has been moved into a different package since `React v15.5`, use your own dependency instead.
+    * Removed deprecated dependency of **`lodash`** from Dashboard-Object, use your own dependency instead.
+    * Removed **`React.PropTypes`** after it has been moved into a different package since **`React v15.5`**, use your own dependency instead.
     * Deprecated setTitle and addPageClass for modals. Use setModalTitle & setModalClass instead.
+-  **Upcoming changes:**
+    * Remove deprecated **`Iframe`** component from **`GUI-Library`**.
+    * Remove deprecated **`TimePicker`** component from **`GUI-Library`**.
+    * Remove deprecated **`ConfigTextarea`** component from **`GUI-Library`**.
 
 ## 1.9.0
 * Improved logging
