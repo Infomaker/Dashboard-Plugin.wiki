@@ -1,3 +1,7 @@
+## 1.6.0
+- Added more localized text 🤓.
+- Fixed selections with new GUI 😎.
+
 ## 1.5.0
 * Fixed overlay icons in article's cards.
 * Fetch products icons with the new concept-plugin.
