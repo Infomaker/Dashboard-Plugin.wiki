@@ -27,9 +27,8 @@ in your dashboard go to > plugins > install plugin >
 ### [Newsday Planner Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Release-Notes)
 
 ## What's new
-- More lighter version 💪.
-- Fixed overlay icons in article's cards.
-- Fetch prudects icons with the new concept-plugin.
+- Added more localized text 🤓.
+- Fixed selections with new GUI 😎.
 
 ## **In order to make DND works you should add "articleExtractors" & "uaTrackerProvider" config**
 ## **And add `PubStart, PubStop, WriterHasPublishedVersion` in ocProperties in your config**
