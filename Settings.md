@@ -1,5 +1,19 @@
 # Dashboard.Settings
 
+***
+### INFO
+Deprecated: ref={`STRING`}:
+```jsx
+    <GUI.ConfigInput ref='username'/>
+```
+use `callback refs` instead:
+```jsx
+    <GUI.ConfigInput ref={refs => this.settings['username'] = refs}/>
+```
+see: https://reactjs.org/docs/refs-and-the-dom.html for more info!
+***
+
+## Getting started
 Settings component used for your plugin settings config
 
 ### Simple Settings
