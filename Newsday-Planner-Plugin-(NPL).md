@@ -3,7 +3,6 @@
 ## Getting started
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/1-5-0/icon.png" width="100">
 
-### Requires Dashboard v > 1.10.0
 >`Version: 1.5.0`
 
 List and search articles and content based on 'Newsday Planner' configuration using LCC.
