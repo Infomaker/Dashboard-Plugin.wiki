@@ -1,4 +1,4 @@
-## 1.6.0
+## 1.6.0 `DEV`
 - Added more localized text 🤓.
 - Fixed selections with new GUI 😎.
 
