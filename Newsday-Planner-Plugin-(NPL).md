@@ -4,7 +4,7 @@
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/1-5-0/icon.png" width="100">
 
 ### Requires Dashboard v > 1.10.0
->`Version: 1.6.0`
+>`Version: 1.5.0`
 
 List and search articles and content based on 'Newsday Planner' configuration using LCC.
 
@@ -28,8 +28,8 @@ in your dashboard go to > plugins > install plugin >
 ### [Newsday Planner Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Release-Notes)
 
 ## What's new
-- Added more localized text 🤓.
-- Fixed selections with new GUI 😎.
+- Fixed overlay icons in article's cards.
+- Fetch products icons with the new concept-plugin.
 
 ## **In order to make DND works you should add "articleExtractors" & "uaTrackerProvider" config**
 ## **And add `PubStart, PubStop, WriterHasPublishedVersion` in ocProperties in your config**
