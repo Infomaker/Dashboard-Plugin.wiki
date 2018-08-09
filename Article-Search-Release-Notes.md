@@ -1,5 +1,8 @@
 # Known as WriterStartPage before.
 
+## 2.4.1
+* Fixed prudects icons.
+
 ## 2.4.0
 * Fetch prudects icons with the new concept-plugin.
 * Fixed overlay icons in article's cards.
