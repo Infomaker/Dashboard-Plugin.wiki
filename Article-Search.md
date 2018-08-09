@@ -28,6 +28,7 @@ in your dashboard go to > plugins > install plugin >
 
 ## What's the new
 - Fixed products icons.
+
 ![dashboard-nws-plugin-lcc](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/nws-plugin-lcc.gif)
 
 ### Configure
