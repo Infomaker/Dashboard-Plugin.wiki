@@ -21,9 +21,9 @@ Concept admin is a Dashboard-Plugin with the goal to manage Concepts. In order f
 ## Installation & Configuration
 ### Install
 in your dashboard go to > plugins > install plugin >
-- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/{{VERSION}}`
-- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/{{VERSION}}`
-- Dev: `https://plugins-dev.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/{{VERSION}}`
+- Prod: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-concept-admin/{{VERSION}}`
+- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-concept-admin/{{VERSION}}`
+- Dev: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-concept-admin/{{VERSION}}`
 
 ### Prerequisites:
 - OpenContent >=2.1
