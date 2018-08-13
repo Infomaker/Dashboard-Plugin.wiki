@@ -51,6 +51,11 @@
 ```js
 {
     "debug": false,
+    "uploadAvatar": {
+        "org": "YOUR_ORG",
+        "endpoint": "YOUR_ENDPOINT",
+        "authorization": "YOUR_AUTHORIZATIO"
+    }
     "map": {
         "apiKey": "GOOGLE_MAPS_JS_API_KEY", //https://developers.google.com/maps/documentation/javascript/get-api-key
         "defaultSinglePointZoom": 14
