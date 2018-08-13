@@ -48,6 +48,8 @@
 ```
 
 ## Version 1.3.0
+<details><summary>Config</summary>
+
 ```js
 {
     "debug": false,
@@ -306,8 +308,11 @@
     ]
 }
 ```
+</details>
 
 ## Version <= 1.2.0
+<details><summary>Config</summary>
+
 ```js
 {
     "debug": false,
@@ -528,3 +533,4 @@
     ]
 }
 ```
+</details>
