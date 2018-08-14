@@ -1,20 +1,24 @@
-## ❗️version 1 is `Deprecated` use version 2 instead❗️
+<!-- ## ❗️version 1 is `Deprecated` use version 2 instead❗️ -->
+
+<details><summary>OC-Config</summary>
 
 ### -Package
+
+
 ##### Indexfields
 Sortable/Suggest are optional and should be mirrored in the OC-list plugin config
 
 | Name | Type | Multivalued | Sortable | Suggest |
 | --- | --- | --- | --- | --- |
-| `Category` | string |  |  | x |
-| `CoverUuid` | string |  |  |  |
-| `ListUuid` | string |  |  |  |
+| `PackageCategory` | string |  |  | x |
+| `PackageCoverArticleUuid` | string |  |  |  |
+| `PackageListUuid` | string |  |  |  |
 | `Name` | string |  | x | x |
-| `Products` | string | x |  | x |
-| `Published` | Boolean |  |  |  |
-| `PubStart` | Date |  |  |  |
-| `PubStop` | Date |  |  |  |
-| `PubStatus` | string |  |  | x |
+| `PackageProducts` | string | x |  | x |
+| `PackagePublished` | Boolean |  |  |  |
+| `PackagePubStart` | Date |  |  |  |
+| `PackagePubStop` | Date |  |  |  |
+| `PackagePubStatus` | string |  |  | x |
 | `Type` | string |  |  | x |
 
 ##### Content type map
@@ -24,15 +28,15 @@ Sortable/Suggest are optional and should be mirrored in the OC-list plugin confi
 | --- | --- | --- | --- |
 | `CoverRelation` | (Article) |  |  |
 | `ListRelation` | (List) |  |  |
-| `Category` | string |  | Category |
-| `CoverUuid` | string |  | CoverUuid |
-| `ListUuid` | string |  | ListUuid |
+| `PackageCategory` | string |  | PackageCategory |
+| `PackageCoverArticleUuid` | string |  | PackageCoverArticleUuid |
+| `PackageListUuid` | string |  | PackageListUuid |
 | `Name` | string |  | Name |
-| `Products` | string | x | Products |
-| `Published` | Boolean |  | Published |
-| `PubStart` | Date |  | PubStart |
-| `PubStop` | Date |  | PubStop |
-| `PubStatus` | string |  | PubStatus |
+| `PackageProducts` | string | x | PackageProducts |
+| `PackagePublished` | Boolean |  | PackagePublished |
+| `PackagePubStart` | Date |  | PackagePubStart |
+| `PackagePubStop` | Date |  | PackagePubStop |
+| `PackagePubStatus` | string |  | PackagePubStatus |
 | `Type` | string |  | Type |
 
 ##### Extractor
@@ -40,21 +44,21 @@ Xpath
 
 | Property | Mimetype | Xpath |
 | --- | --- | --- |
-| `Category` | infomaker/package-1.0 | /package/category/text() |
-| `CoverUuid` | infomaker/package-1.0 | /package/cover/@uuid |
-| `ListUuid` | infomaker/package-1.0 | /package/itemList/@uuid |
+| `PackageCategory` | infomaker/package-1.0 | /package/category/text() |
+| `PackageCoverArticleUuid` | infomaker/package-1.0 | /package/cover/@uuid |
+| `PackageListUuid` | infomaker/package-1.0 | /package/itemList/@uuid |
 | `Name` | infomaker/package-1.0 | /package/name/text() |
-| `Products` | infomaker/package-1.0 | /package/products//product/text() |
-| `PubStart` | infomaker/package-1.0 | /package/pubStart/text() |
-| `PubStop` | infomaker/package-1.0 | /package/pubStop/text() |
-| `PubStatus` | infomaker/package-1.0 | /package/pubStatus/text() |
+| `PackageProducts` | infomaker/package-1.0 | /package/products//product/text() |
+| `PackagePubStart` | infomaker/package-1.0 | /package/pubStart/text() |
+| `PackagePubStop` | infomaker/package-1.0 | /package/pubStop/text() |
+| `PackagePubStatus` | infomaker/package-1.0 | /package/pubStatus/text() |
 | `Type` | infomaker/package-1.0 | /package/type/text() |
 
 ##### Relation
 | Property | Type | Target content type | Constraints Source Property | Constraints Target Property |
 | --- | --- | --- | --- | --- |
-| `CoverRelation` | Relation (contenttype) | Article | CoverUuid | uuid |
-| `ListRelation` | Relation (contenttype) | List | ListUuid | uuid |
+| `CoverRelation` | Relation (contenttype) | Article | PackageCoverArticleUuid | uuid |
+| `ListRelation` | Relation (contenttype) | List | PackageListUuid | uuid |
 
 ### -List
 ##### Indexfields
@@ -62,12 +66,15 @@ Sortable/Suggest are optional and should be mirrored in the OC-list plugin confi
 
 | Name | Type | Multivalued | Sortable | Suggest |
 | --- | --- | --- | --- | --- |
-| `ArticleUuids` | string | x |  |  |
+| `ListArticleUuids` | string | x |  |  |
 | `Description` | text |  |  |  |
 | `Name` | string |  | x | x |
-| `Products` | string | x |  | x |
+| `ListProducts` | string | x |  | x |
 | `Type` | string |  |  | x |
-| `ListItemLimit` | Integer |  |  |  |
+| `ListItemLimit` | integer |  |  |  |
+| `ListContentUuids` | string | x |  |  |
+| `ListContentListUuids` | string | x |  |  |
+| `ListContentPackageUuids` | string | x |  |  |
 
 ##### Content type map
 (xxx) == content type relation => xxx = content type
@@ -75,35 +82,361 @@ Sortable/Suggest are optional and should be mirrored in the OC-list plugin confi
 | Property | Type | Multivalued | Indexfield |
 | --- | --- | --- | --- |
 | `ArticleRelations` | (Article) | x |  |
-| `PackageRelations` | (Package) | x |  |
-| `ArticleUuids` | string | x | ArticleUuids |
+| `ContentPackageRelations` | (Package) | x |  |
+| `ContentListRelations` | (List) | x |  |
+| `ListArticleUuids` | string | x | ListArticleUuids |
 | `Description` | string |  | Description |
 | `Name` | string |  | Name |
-| `Products` | string | x | Products |
+| `ListProducts` | string | x | ListProducts |
 | `Type` | string |  | Type |
-| `ListItemLimit` | Integer |  |  | ListItemLimit |
+| `ListItemLimit` | integer |  |  ListItemLimit |
+| `ListContentUuids` | string | x |  ListContentUuids |
+| `ListContentListUuids` | string | x |  ListContentListUuids |
+| `ListContentPackageUuids` | string | x |  ListContentPackageUuids |
 
 ##### Extractor
 Xpath
 
 | Property | Mimetype | Xpath |
 | --- | --- | --- |
-| `ArtilceUuids` | infomaker/list-2.0 | /list/items//item/@uuid |
+| `ListArticleUuids` | infomaker/list-2.0 | /list/items//item/@uuid |
 | `Description` | infomaker/list-2.0 | /list/description/text() |
 | `Name` | infomaker/list-2.0 | /list/name/text() |
-| `Products` | infomaker/list-2.0 | /list/products//product/text() |
+| `ListProducts` | infomaker/list-2.0 | /list/products//product/text() |
 | `Type` | infomaker/list-2.0 | /list/type/text() |
 | `ListItemLimit` | infomaker/list-2.0 | /list/items/@limit |
+| `ListContentUuids` | infomaker/list-2.0 | /list/items//item[not(@type) or @type="Article"]/@uuid |
+| `ListContentListUuids` | infomaker/list-2.0 | /list/items//item[@type="List"]/@uuid |
+| `ListContentPackageUuids` | infomaker/list-2.0 | /list/items//item[@type="Package"]/@uuid |
 
 ##### Relation
 | Property | Type | Target content type | Constraints Source Property | Constraints Target Property |
 | --- | --- | --- | --- | --- |
-| `ArticleRelations` | Relation (contenttype) | Article | ArticleUuids | uuid |
-| `PackageRelations` | Relation (contenttype) | Package | uuid | ListUuid |
+| `ArticleRelations` | Relation (contenttype) | Article | ListArticleUuids | uuid |
+| `PackageRelations` | Relation (contenttype) | Package | uuid | PackageListUuid |
+| `ContentListRelations` | Relation (contenttype) | List | ListContentListUuids | uuid |
+| `ContentPackageRelations` | Relation (contenttype) | Package | ListContentPackageUuids | uuid |
+</details>
 
 
-## version 2
-### Template config
+### v3 config
+
+<details><summary>General config</summary>
+
+```js
+{
+    "writer": {
+        "url": "__INSERT_WRITER_URL__"
+    },
+    "lcc": {
+        "provider": "__INSERT_LCC_PROVIDER__"
+    },
+    "icp": {
+        "provider": "__INSERT_ICP_PROVIDER__",
+        "thumbnail": "default"
+    },
+    "displayPublishedFilter": true,
+    "defaultListLimit": 30
+}
+```
+</details>
+
+<details><summary>Property mapper</summary>
+
+#### List property mapper
+```js
+{
+    "checksum": "checksum",
+    "uuid": "uuid",
+    "limit": "ListItemLimit",
+    "updated": "updated",
+    "contentType": "contenttype",
+    "name": "Name",
+    "description": "Description",
+    "type": "Type",
+    "contentUuids": "ContentUuids",
+    "products": "Products",
+    "package": {
+        "property": "PackageRelation"
+    },
+    "contentArticles": {
+        "property": "ArticleRelations"
+    },
+    "contentPackages": {
+        "property": "ContentPackageRelations"
+    },
+    "contentLists": {
+        "property": "ContentListRelations"
+    }
+}
+```
+
+#### Package property mapper
+```js
+{
+    "checksum": "checksum",
+    "uuid": "uuid",
+    "contentType": "contenttype",
+    "updated": "updated",
+    "name": "Name",
+    "type": "Type",
+    "category": "Category",
+    "coverUuid": "CoverUuid",
+    "products": "Products",
+    "published": "Published",
+    "pubStatus": "PubStatus",
+    "pubStart": "PubStart",
+    "pubStop": "PubStop",
+    "listUuid": "ListUuid",
+    "cover": {
+        "property": "CoverRelation"
+    },
+    "list": {
+        "property": "ListRelation"
+    }
+}
+```
+
+#### Article property mapper
+```js
+{
+    "uuid": "uuid",
+    "contentType": "contenttype",
+    "headline": "ArticleHeadline",
+    "section": "Section",
+    "imageIdentifier": "ImageUuid",
+    "hasPublishedVersion": "WriterHasPublishedVersion",
+    "coverImageIdentifier": "TeaserImageUuid",
+    "coverHeadline": "TeaserHeadline",
+    "coverBody": "TeaserVignette",
+    "tags": "Tags",
+    "authors": "Authors",
+    "ImageIdentifier": "ImageUuid"
+}
+```
+</details>
+
+<details><summary>Template config</summary>
+
+#### Item template config
+```js
+{
+    "title": [
+        {
+            "key": "headline"
+        }
+    ],
+    "body": [
+        {
+            "key": "section"
+        }
+    ],
+    "imageIdentifier": {
+        "key": "imageIdentifier"
+    }
+}
+```
+
+#### Cover template config
+```js
+{
+    "title": [
+        {
+            "key": "coverHeadline"
+        }
+    ],
+    "body": [
+        {
+            "key": "coverBody"
+        }
+    ],
+    "imageIdentifier": {
+        "key": "coverImageIdentifier"
+    }
+}
+```
+</details>
+
+<details><summary>Drop config</summary>
+
+```js
+[
+    {
+        "contentType": "List",
+        "keysToFetch": [
+            "contentType",
+            "uuid",
+            "name",
+            "contentUuids"
+        ]
+    },
+    {
+        "contentType": "Package",
+        "keysToFetch": [
+            "contentType",
+            "uuid",
+            "type",
+            "name",
+            "pubStart",
+            "pubStatus",
+            "published",
+            "cover.coverImageIdentifier",
+            "category",
+            "list.contentUuids",
+            "list.uuid"
+        ]
+    },
+    {
+        "contentType": "Article",
+        "keysToFetch": [
+            "contentType",
+            "uuid",
+            "headline",
+            "section",
+            "imageIdentifier",
+            "coverHeadline",
+            "coverBody",
+            "coverImageIdentifier",
+            "hasPublishedVersion"
+        ]
+    }
+]
+```
+</details>
+
+<details><summary>Products</summary>
+
+```js
+[
+    {
+        "name": "Example-single-group",
+        "value": [
+                "esg"
+        ]
+    },
+    {
+        "name": "Example-multi-group",
+        "value": [
+                "emg-1",
+                "emg-2"
+        ]
+    }
+]
+```
+</details>
+
+<details><summary>List options</summary>
+
+```js
+{
+    "search": {
+        "sortProperty": "updated",
+        "suggestQuery": "contenttype: List",
+        "filterQuery": "metadata_mimetype: infomaker/list-2.0",
+        "suggestFields": [
+            "Products",
+            "Name",
+            "Type"
+        ],
+        "labels": {
+            "_all": "Fritext",
+            "ListProducts": "Produkt",
+            "Name": "Listnamn",
+            "Type": "Typ",
+            "Products": "Produkt"
+        },
+        "keysToFetch": [
+            "contentArticles.tags",
+            "contentArticles.authors"
+        ]
+    },
+    "types": [
+        {
+            "name": "Lista",
+            "value": "list"
+        },
+        {
+            "name": "Just nu",
+            "value": "justnu"
+        }
+    ]
+}
+```
+</details>
+
+<details><summary>Package options</summary>
+
+```js
+{
+    "search": {
+        "suggestQuery": "contenttype: Package",
+        "filterQuery": "contenttype: Package AND metadata_mimetype: infomaker/package-1.0",
+        "suggestFields": [
+            "Products",
+            "PubStatus",
+            "Type",
+            "Name",
+            "Category"
+        ],
+        "keysToFetch": [
+            "list.contentArticles.tags",
+            "list.contentArticles.authors"
+        ],
+        "labels": {
+            "_all": "Fritext",
+            "PackageProducts": "Produkt",
+            "PackagePubStatus": "Status",
+            "Type": "Typ",
+            "Name": "Namn",
+            "PackageCategory": "Kategori",
+            "Products": "Produkt",
+            "PubStatus": "Status",
+            "Category": "Kategori"
+        }
+    },
+    "types": [
+        {
+            "name": "Utgåva",
+            "value": "utgåva",
+            "categories": [
+                {
+                    "name": "Morgon",
+                    "value": "morgon"
+                },
+                {
+                    "name": "Kväll",
+                    "value": "kväll"
+                },
+                {
+                    "name": "Special",
+                    "value": "special"
+                }
+            ]
+        },
+        {
+            "name": "Nyhetsbrev",
+            "value": "nyhetsbrev",
+            "categories": []
+        }
+    ]
+}
+```
+</details>
+
+<details><summary>Article options</summary>
+
+```js
+{
+  "keysToFetch": []
+}
+```
+</details>
+
+
+
+### v2 config
+<details><summary>Template config</summary>
+
 ```js
 {
     "itemTemplate": {
@@ -138,8 +471,9 @@ Xpath
     }
 }
 ```
+</details>
 
-### OC-list config
+<details><summary>OC-list config</summary>
 (config dependent on OC config above)
 
 ```js
@@ -410,3 +744,4 @@ Xpath
     }
 }
 ```
+</details>
