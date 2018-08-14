@@ -1,7 +1,7 @@
 # Xlibris Light Search
 <img src="https://plugins-dev.s3.amazonaws.com/se-infomaker-dashboard-plugin-xlibris-light-search/0-0-1/icon.png" width="100">
 
->`Version: 0.0.6`
+>`Version: 0.0.7`
 
 ## Description
 Xlibris light search from OC.
