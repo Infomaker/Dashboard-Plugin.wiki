@@ -1,4 +1,6 @@
 ## ❗️Important notice when updating to version 1.3.0 from prior versions ❗️
+<details><summary>click here!</summary>
+
 - Added support for channel/section types
     ```js
         "conceptTypes" : {
@@ -35,8 +37,12 @@
             },
         }
     ```
+</details>
+
 
 ## ❗️Important notice when updating to version 1.2.0 from prior versions ❗️
+<details><summary>click here!</summary>
+
 ```js
 "conceptTypes" : {
 	"xxxxxxxxx": {
@@ -46,6 +52,7 @@
   },
 }
 ```
+</details>
 
 ## Version 2.0.x
 <details><summary>Config</summary>
