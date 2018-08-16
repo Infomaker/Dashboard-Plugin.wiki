@@ -1,7 +1,7 @@
 # OC-List
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-oc-list/2-0-4/icon.png" width="100">
 
->`Version: 2.0.5`
+>`Version: 2.0.6`
 
 ## Description
 OC-list is a Dashboard-Plugin with the goal to manage Lists and Packages in OpenContent. In order for this plugin to work there are some prerequisites.
