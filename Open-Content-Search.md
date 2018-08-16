@@ -1,7 +1,7 @@
 # Open Content Search
 <img src="https://plugins-dev.s3.amazonaws.com/se-infomaker-dashboard-plugin-open-content-search/0-0-1/icon.png" width="100">
 
->`Version: 0.0.7`
+>`Version: 0.0.1`
 
 ## Description
 Search for any content from OC.
@@ -15,7 +15,7 @@ in your dashboard go to > plugins > install plugin >
 #### Required plugins
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
 
-## [Xlibris Light Search Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Xlibris-Light-Search-Release-Notes)
+## [Open Content Search Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Open-Content-Search-Release-Notes)
 
 ## What's the new
 - Search for contents from OC.
