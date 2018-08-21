@@ -1,46 +1,61 @@
-## ❗️Important notice when updating to version 1.3.0 from prior versions ❗️
+## ❗️Important notice when updating to version 2.0.0 from prior versions
+<details><summary>click here!</summary>
+
+- Added support for byline upload
+```js
+    [...]
+    "uploadAvatar": {
+        "org": "YOUR_ORG",
+        "endpoint": "YOUR_ENDPOINT",
+        "authorization": "YOUR_AUTHORIZATION"
+    }
+    [...]
+```
+</details>
+
+## ❗️Important notice when updating to version 1.3.0 from prior versions
 <details><summary>click here!</summary>
 
 - Added support for channel/section types
-    ```js
-        "conceptTypes" : {
-            "channel": {
-                "id": "channel",
-                "type": "channel",
-                "icon": "feed"
-            },
-            "section" : {
-                "id": "section",
-                "type": "section",
-                "icon": "flag"
-            }
+```js
+    "conceptTypes" : {
+        "channel": {
+            "id": "channel",
+            "type": "channel",
+            "icon": "feed"
+        },
+        "section" : {
+            "id": "section",
+            "type": "section",
+            "icon": "flag"
         }
-    ```
+    }
+```
 - Added associated with relation (required extra config + OC config)
-    ```js
-        "propertyMap": {
-            [...]
-            "associatedWith": {
-                  "uuid": "uuid",
-                  "property": "ConceptAssociateRelations",
-                  "name": "ConceptName",
-                  "type": "ConceptImType",
-                  "typeFull": "ConceptImTypeFull",
-                  "subtype": "ConceptImSubTypeFull",
-                  "status": "ConceptStatus",
-                  "avatar": {
-                      "property": "ConceptAvatarRelation",
-                      "avatarIdentifier": "uuid",
-                      "uuid": "uuid",
-                      "filename": "Filename"
-                  }
-            },
-        }
-    ```
+```js
+    "propertyMap": {
+        [...]
+        "associatedWith": {
+                "uuid": "uuid",
+                "property": "ConceptAssociateRelations",
+                "name": "ConceptName",
+                "type": "ConceptImType",
+                "typeFull": "ConceptImTypeFull",
+                "subtype": "ConceptImSubTypeFull",
+                "status": "ConceptStatus",
+                "avatar": {
+                    "property": "ConceptAvatarRelation",
+                    "avatarIdentifier": "uuid",
+                    "uuid": "uuid",
+                    "filename": "Filename"
+                }
+        },
+    }
+```
 </details>
 
 
-## ❗️Important notice when updating to version 1.2.0 from prior versions ❗️
+## ❗️Important notice when updating to version 1.2.0 from prior versions
 <details><summary>click here!</summary>
 
 ```js
