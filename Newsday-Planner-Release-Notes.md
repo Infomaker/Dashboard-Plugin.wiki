@@ -2,6 +2,9 @@
 - Added more localized text 🤓.
 - Fixed selections with new GUI 😎.
 
+## 1.5.2
+* Fixed filter articles with selected sections "Channels".
+
 ## 1.5.1
 * Fixed products icons.
 
