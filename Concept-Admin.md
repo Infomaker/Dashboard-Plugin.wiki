@@ -1,18 +1,44 @@
 # Concept Admin
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-concept-admin/1-2-0/icon.png" width="100">
 
->`Version: 1.3.0 ONLY-IN_DEV`
->`Version: 1.2.0 DEV && STAGE && PROD`
+>`Version: 1.3.0`
 
-## ❗️Important notice when updating to version 1.2.0 from prior versions❗️
+## ❗️Important notice when updating to version 1.3.0 from prior versions❗
+- Added support for channel/section types
 ```js
-"conceptTypes" : {
-	"xxxxxxxxx": {
-		"id": "xxxxxx",
-        "type": "xxxxxx", // IMPORTANT: this field was called x-im in version < 1.2.0
-        "icon": "xxxxxx"
-  },
-}
+    "conceptTypes" : {
+        "channel": {
+            "id": "channel",
+            "type": "channel",
+            "icon": "feed"
+        },
+        "section" : {
+            "id": "section",
+            "type": "section",
+            "icon": "flag"
+        }
+    }
+```
+- Added associated with relation (required extra config + OC config)
+```js
+    "propertyMap": {
+        [...]
+        "associatedWith": {
+                "uuid": "uuid",
+                "property": "ConceptAssociateRelations",
+                "name": "ConceptName",
+                "type": "ConceptImType",
+                "typeFull": "ConceptImTypeFull",
+                "subtype": "ConceptImSubTypeFull",
+                "status": "ConceptStatus",
+                "avatar": {
+                    "property": "ConceptAvatarRelation",
+                    "avatarIdentifier": "uuid",
+                    "uuid": "uuid",
+                    "filename": "Filename"
+                }
+        },
+    }
 ```
 
 ## Description
@@ -27,7 +53,7 @@ in your dashboard go to > plugins > install plugin >
 
 ### Prerequisites:
 - OpenContent >=2.1
-- Dashboard version >=1.8.0 
+- Dashboard version >=1.10.0 
 - Dashboard has LCC-plugin (version >= 1.2.1) active with your OC credentials setup as a content provider 
 - Dashboard has ICP-plugin (version >= 1.0.0) active and configured in order for images to work
 - Dashboard has DNA-plugin (version >= 1.0.1) active and allowing notifications
@@ -45,7 +71,12 @@ in your dashboard go to > plugins > install plugin >
 ## [Concept Admin Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Concept-Admin-Release-Notes)
 
 ## What's new:
-- Added functionality to allow custom config types
+#### 1.3.0
+- Added performance optimizations to map polygon functionality (Douglas Peucker alogorithm)
+- Added associated with functionality
+- Updated xml-handler
+- Fixed intersection radius scales with zoom
+- Fixed multipolygon intersections
 
 ![dashboard-concept-admin](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Concept-Admin.gif)
 
