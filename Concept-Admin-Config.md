@@ -1,4 +1,4 @@
-## ❗️Important notice when updating to version 2.0.0 from prior versions
+## ❗️ 2.0.0 changes
 <details><summary>click here!</summary>
 
 - Added support for byline upload
@@ -13,7 +13,7 @@
 ```
 </details>
 
-## ❗️Important notice when updating to version 1.3.0 from prior versions
+## ❗️ 1.3.0 changes
 <details><summary>click here!</summary>
 
 - Added support for channel/section types
@@ -55,7 +55,7 @@
 </details>
 
 
-## ❗️Important notice when updating to version 1.2.0 from prior versions
+## ❗️ 1.2.0 changes
 <details><summary>click here!</summary>
 
 ```js
