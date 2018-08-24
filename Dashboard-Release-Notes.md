@@ -7,11 +7,16 @@
 -  **Dev changes:**
     * Removed deprecated dependency of **`lodash`** from Dashboard-Object, use your own dependency instead.
     * Removed **`React.PropTypes`** after it has been moved into a different package since **`React v15.5`**, use your own dependency instead.
-    * Deprecated setTitle and addPageClass for modals. Use setModalTitle & setModalClass instead.
+    * Deprecate setTitle and addPageClass for modals. Use setModalTitle & setModalClass instead.
 -  **Upcoming changes:**
+    * GUI components fixes.
+    * More awesome GUI components.
     * Remove deprecated **`Iframe`** component from **`GUI-Library`**.
     * Remove deprecated **`TimePicker`** component from **`GUI-Library`**.
     * Remove deprecated **`ConfigTextarea`** component from **`GUI-Library`**.
+    * Added functionality to hide Modal header-bar with: **`props.modalHeader(false)`**.
+    * Deprecate: ref={'STRING'} for GUI-Config components use "callback refs" instead see: https://github.com/Infomaker/Dashboard-Plugin/wiki/Settings for more info!
+    * Added ability to create **`Redux-Stores`** with Dashboard by registering plugin **`reducers`** with **`Dashboard.register()`** to keep your plugin state after the plugin has been un mounted.
 
 ## 1.9.0
 * Improved logging
