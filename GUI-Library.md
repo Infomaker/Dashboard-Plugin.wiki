@@ -1123,6 +1123,16 @@ const items = [
 <GUI.Paragraph>
 ```
 
+### Search
+```js
+<GUI.Search className'my-class' placeholder='search here' />
+```
+ | Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `placeholder` | string | null | Paragraph text, Will try to use children content if text attribute is omitted | 
+| `list` | string | null | Input list for GUI.Datalist |       
+| `className` | string | null | Custom class | 
+
 ### Popover (wrapped)
 ```js           
 <GUI.Popover  />
