@@ -1,5 +1,5 @@
 # Webview Plugin
-<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-webview/icon.png" width="100">
+<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-webview/1-1-0/icon.png" width="100">
 
 >`Version: 1.0.0`
 
