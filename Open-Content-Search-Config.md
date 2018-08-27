@@ -6,7 +6,6 @@ Show status: true
 Show author: true
 Open article in Writer: true
 Open article in new window: true
-Show icons: true
 ```
 ### List items status color mapping
 ```js
