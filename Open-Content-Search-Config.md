@@ -64,6 +64,7 @@ Show icons: true
 ### Properties to fetch
 ```
 [
+    "updated",
     "Headline",
     "WriterFileName",
     "ConceptName",
@@ -72,7 +73,13 @@ Show icons: true
     "WriterPubStatus",
     "ConceptAvatarUuid",
     "WriterAuthors",
-    "ConceptImType"
+    "ConceptImType",
+    "Name",
+    "Description",
+    "ListProducts",
+    "Type",
+    "PackageProducts",
+    "PackagePubStatus"
 ]
 ```
 ### OC property map
@@ -94,15 +101,49 @@ Show icons: true
     "Concept": {
         "headline": "ConceptName",
         "status": "ConceptStatus",
-        "author": "ConceptImType",
+        "details": "ConceptImType",
         "imageIdentifier": "ConceptAvatarUuid"
     },
     "Image": {
         "imageIdentifier": "uuid",
-        "headline": "WriterFileName"
+        "headline": "WriterFileName",
+        "author": "WriterAuthors"
+    },
+    "List": {
+        "headline": "Name",
+        "author": "Description",
+        "details": "ListProducts"
+    },
+    "Package": {
+        "headline": "Name",
+        "author": "Type",
+        "details": "PackageProducts",
+        "status": "PackagePubStatus"
     }
 }
 ```
+
+### OC sort settings
+```js
+{
+    "Article": [
+        {
+                "name": "Latest update",
+                "value": "updated",
+                "default": true
+        },
+        {
+                "name": "Published",
+                "value": "WriterPubStart"
+        }
+    ],
+    "Concept": [],
+    "Image": [],
+    "List": [],
+    "Package": []
+}
+```
+
 ### OC search settings
 ```js
 {
@@ -115,11 +156,17 @@ Show icons: true
 ```
 {
     "provider": "im-tryout",
-    "function": "default"
+    "default": "oc-search-default",
+    "thumbnail": "oc-search-thumbnail"
 }
 ```
 
 ## LCC and open content queries
 ```
 lcc provider: im-tryout
+```
+
+## Writer endpoint
+```
+https://writer.tryout.infomaker.io
 ```
