@@ -1,7 +1,7 @@
 # Open Content Search
 <img src="https://plugins-dev.s3.amazonaws.com/se-infomaker-dashboard-plugin-open-content-search/0-0-8/icon.png" width="100">
 
->`Version: 0.1.0`
+>`Version: 0.1.1`
 
 ## Description
 Search for any content from OC.
@@ -11,6 +11,8 @@ Search for any content from OC.
 in your dashboard go to > plugins > install plugin >
 #### Dev:
 >`https://plugins-dev.s3.amazonaws.com/se-infomaker-dashboard-plugin-open-content-search/{{VERSION}}`
+#### Stage:
+>`https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-plugin-open-content-search/{{VERSION}}`
 
 #### Required plugins
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
