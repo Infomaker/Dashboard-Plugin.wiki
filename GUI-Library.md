@@ -999,6 +999,7 @@ const items = [{
 | `maxHeight` | number | 300 | The max height of the dropdown, px will automatically be appended |  
 | `onSelect` | string, object | - | Will return id for selected item, recieves object reference as second parameter. It is also possible to add a onSelect callback to each item |  
 | `style` | object | null | Add inlinestyle to the dropdown |  
+| `keyToggle` | boolean | false | Toggle between list items with arrow keys, and "Retern" key will select the item | 
 | `className` | string | null | Custom class | 
 
 #### Dropdown item structure
