@@ -1,10 +1,13 @@
 # Known as WriterStartPage before.
 
+## 3.0.0
+* Support concept avatars as well as custom icons for backwards compatibility.
+
 ## 2.4.1
-* Fixed prudects icons.
+* Fixed products icons.
 
 ## 2.4.0
-* Fetch prudects icons with the new concept-plugin.
+* Fetch products icons with the new concept-plugin.
 * Fixed overlay icons in article's cards.
 * Translated more GUIs.
 
