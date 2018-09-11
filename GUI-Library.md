@@ -16,7 +16,7 @@ import { GUI } from 'Dashboard'
 💁🏻 **Wrapped GUI components** A wrapped GUI component is a component that is wrapped by an extra element. This is to support components to render for example Icons or other children content inside of them. A wrapped component is marked with (wrapped) in the following documentation.
 ***
 
-## GUI components  
+## GUI components
 
 * [button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#button-wrapped)
 * [card](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#card)
@@ -46,7 +46,9 @@ import { GUI } from 'Dashboard'
 * [json tree](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#jsontree-wrapped)
 * [label](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#label)
 * [list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#list)
+* [markdown viewer](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#markdownviewer)
 * [menu](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#menu-wrapped)
+* [multi select list](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#multiselectlist)
 * [paragraph](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#paragraph)
 * [popover](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#popover-wrapped)
 * [search](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#search)
@@ -285,7 +287,7 @@ const columns = [
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `ref` | string | null | Reference to config checkbox Key |  
+| `ref` | function | null | Use refs callback: this.handleRefs(ref, 'CONFIG_KEY') |  
 | `className` | string | null | Custom class | 
 | `style` | string | null | Custom inline style |  
 | `checked` | boolean | false | Default checked value|  
@@ -313,7 +315,7 @@ constructor(props) {
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `ref` | string | null | Reference to config dropdown Key. |  
+| `ref` | function | null | Use refs callback: this.handleRefs(ref, 'CONFIG_KEY') |  
 | `items` | array | null | Array of items. |  
 | `style` | string | null | Custom inline style |  
 | `className` | string | null | Custom class | 
@@ -347,7 +349,7 @@ const items = [
 ```
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `ref` | string | null | Reference to config Key | 
+| `ref` | function | null | Use refs callback: this.handleRefs(ref, 'CONFIG_KEY') | 
 | `json` | boolean | false | If true will get a JSON object instead of a stringify object | 
 | `name` | string | null | ConfigEditor label name | 
 | `width` | string | '100%' | The hight of the editor. 'px' or '%' | 
@@ -365,7 +367,7 @@ const items = [
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `ref` | string | null | Reference to config Key |  
+| `ref` | function | null | Use refs callback: this.handleRefs(ref, 'CONFIG_KEY') |  
 | `name` | string | null | Config name text |  
 | `value` | string | null | Default config input value |  
 | `style` | string | null | Custom inline style |  
@@ -385,7 +387,7 @@ const items = [
 
 | Attr | Type | Default | Description | 
 | --- | --- | --- | --- | 
-| `ref` | string | null | Reference to config Key | 
+| `ref` | function | null | Use refs callback: this.handleRefs(ref, 'CONFIG_KEY') | 
 | `name` | string | null | ConfigJsonTree name text | 
 | `style` | string | null | Custom inline style | 
 | `className` | string | null | Custom class | 
@@ -410,7 +412,7 @@ const items = [
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `ref` | string | null | Reference to config password Key |  
+| `ref` | function | null | Use refs callback: this.handleRefs(ref, 'CONFIG_KEY') |  
 | `style` | string | null | Custom inline style |  
 | `className` | string | null | Custom class | 
 | `name` | string | null | Config name text |  
@@ -429,7 +431,7 @@ const items = [
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `ref` | string | null | Reference to config switch button Key |  
+| `ref` | function | null | Use refs callback: this.handleRefs(ref, 'CONFIG_KEY') |  
 | `label` | string or object | null | Config label text, {left: 'left text', right: 'right text'} |  
 | `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
 | `style` | string | null | Custom inline style |  
@@ -449,7 +451,7 @@ const items = [
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `ref` | string | null | Reference to config textarea Key |  
+| `ref` | function | null | Use refs callback: this.handleRefs(ref, 'CONFIG_KEY') |  
 | `name` | string | null | Config name text |  
 | `validation` | array | null | Config validation can be : 'required', 'alpha', 'numerical', 'alphanumerical', 'email'|  
 | `style` | string | null | Custom inline style |  
@@ -518,6 +520,8 @@ const items = [
 | `textMode` | boolean | false | Render DatePicker with the same style and with uneditable mood | 
 | `readOnly` | boolean | false | Disable DatePicker | 
 | `primary` | boolean | false | Primary style for input | 
+| `onBlur` | function | false | onBlur callback function | 
+| `onFocus` | function | false | onFocus callback function | 
 
 #### icon & label Attr
 ```js
@@ -530,6 +534,79 @@ const label='My label text'
 <GUI.DatePicker label={label} icon={icon} />
 ```
 ![GUI.DatePicker](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.DatePicker.gif)
+
+### Dropdown (wrapped)
+```js
+<GUI.DropDown items={[]} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `items` | array | null | Array of items. |  
+| `selectedItem` | object | null | One of the items in the items array, will be selected at start. |  
+| `filterable` | boolean | false | Will insert Search component if true to enable filtering of items |  
+| `compact` | boolean | false | True or false if the dropdown should have a compact layout |  
+| `maxHeight` | number | 300 | The max height of the dropdown, px will automatically be appended |  
+| `onSelect` | string, object | - | Will return id for selected item, recieves object reference as second parameter. It is also possible to add a onSelect callback to each item |  
+| `style` | object | null | Add inlinestyle to the dropdown |  
+| `keyToggle` | boolean | false | Toggle between list items with arrow keys, and "Retern" key will select the item | 
+| `className` | string | null | Custom class | 
+
+#### Methods
+| Name | Returns | Description |      
+| --- | --- | --- |
+| `isOpen` | boolean | Check if the dropDown is open or not |
+
+#### Dropdown item structure
+```js
+{
+    id: "my-custom-dropdown-id",
+    iconClass: "network-1",
+    iconSize: "large",
+    style: {
+      color: 'gray'  
+    },
+    content: "dropdown item value"
+}
+```
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `iconClass` | string | null | Icon class for the item. |  
+| `iconSize` | string | small | Icon size for the item. |  
+| `style` | object | null | To style the item's icon. |  
+
+### Full DropDown example
+```js
+const items = [
+		{
+			id: "my-custom-dropdown-id-1",
+			iconClass: "network-1",
+			content: "Dropdown item 1",
+			style: {
+				color: 'gray'
+			}
+		},
+		{
+			id: "my-custom-dropdown-id-2",
+			iconClass: "network-2",
+			content: "Dropdown item 2",
+			style: {
+				color: 'red'
+			}
+		},
+		{
+			id: "my-custom-dropdown-id-3",
+			iconClass: "network-3",
+			content: "Dropdown item 3",
+			style: {
+				color: 'blue'
+			}
+		}
+	]
+
+<GUI.DropDown items={items} />
+```
+![GUI.DropDown](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.DropDown.gif)
 
 ### DropMenu (wrapped)
 ```js
@@ -618,8 +695,23 @@ We create a dropmenu with two items. First item defines a custom component for i
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `items` | array | null | An array with images or videos urls objects to display |  
-| `width` | string | 100% | The width for the gallery |  
+| `width` | string | '100%' | The width for the gallery |  
+| `height` | string | '100%' | The height for the gallery |  
 | `className` | string | null | Custom class |  
+| `onClick` | function | null | On click call back function |  
+| `onPlay` | function | null | On play call back function |  
+| `onSlide` | function | null | On slide call back function |  
+| `onPause` | function | null | On pause call back function |  
+| `showNav` | boolean | true | Show navigation arrows |  
+| `showIndex` | boolean | true | Show images index number |  
+| `autoPlay` | boolean | false | Auto play when component did mount |  
+| `showBullets` | boolean | true | Show bullets under images |  
+| `slideInterval` | int | 200 | Set slide interval |  
+| `disableSwipe` | boolean | false | Dispale swipe between images |  
+| `showThumbnails` | boolean | true | Display thumbnails for images and videos |  
+| `showPlayButton` | boolean | true | display play button |  
+| `thumbnailPosition` | string | 'bottom' | Thumbnail position: `top, bottom, left and right` |  
+| `showFullscreenButton` | boolean | false | display full screen button |  
 
 #### Gallery item structure
 ```js
@@ -822,9 +914,11 @@ const url = "https://www.infomaker.se/"
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `width` | string | 100% | The width for image |  
-| `height` | string | 100% | The height for image |  
+| `width` | string | null | The width for image |  
+| `height` | string | null | The height for image |  
+| `draggable` | boolean | false | Set draggable prop on img element |  
 | `onClick` | function | null | On click callback function returns Img src |  
+| `onError` | function | null | On error loading the img src callback |  
 | `className` | string | null | Custom class |  
 
 ### Img example 
@@ -858,7 +952,7 @@ const url = "https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshot
 | `uncontrolled` | boolean | false | Control the input by ref set, get and clear value with: `getValue(), setValue() and clear()` | 
 | `onBlur` | function | null | On blur callback function returns blur event| 
 | `onFocus` | function | null | On focus callback function returns focus event| 
-| `onKeyPress, onEnter` | function | null | On key press callback function returns input value | 
+| `onKeyPress` | function | null | On key press callback function returns input value | 
 | `onKeyDown` | function | null | On key down callback function returns an object with pressed key and input value, `{key: PRESSED_KEY, value: INPUT_VALUE}` | 
 
 
@@ -932,8 +1026,12 @@ const myText = "My label text"
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `items` | array | null | Array of list items. |  
-| `grid` | boolean | false | List view "list - grid". |  
-| `items` | array | null | Array of list items. |  
+| `inlineItems` | boolean | false | By setting true  GUI.List will render as a grid view. |  
+| `before` | element | null | A custom element render in the top of the list . |  
+| `after` | element | null | A custom element render in the bottom of the list . |  
+| `compact` | boolean | false | True or false if the dropdown should have a compact layout |  
+| `ItemClass` | element | false | Custom Item component to render the list items with. |  
+| `className` | string | null | Custom class | 
 
 #### List item structure
 ```js
@@ -955,6 +1053,7 @@ const myText = "My label text"
 | `image` | object | null | Object with a src and size property representing the image |  
 | `author` | string or element | null | Can be a string or a element. Pass an element to override the default class |  
 | `onClick` | function | null | On click callback function for click on the whole item, returns react wrapped event | 
+| `children` | array | null | List items rendered as a children inside the item | 
 
 ### Full list example
 ```js
@@ -975,83 +1074,34 @@ const items = [{
 ![GUI.List](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.List.png)
 
 ***
-💁🏻 You can also display your list as a grid by passing  ```grid={true}```
+💁🏻 You can also display your list as a grid by passing  ```inlineItems={true}```
 ```js
-<GUI.List items={items} grid={true}/>
+<GUI.List items={items} inlineItems={true}/>
 ```
 ***  
 
-
 ![GUI.List](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.List-grid.gif)
 
-
-### Dropdown (wrapped)
+### MarkdownViewer
 ```js
-<GUI.DropDown items={[]} />
+<GUI.MarkdownViewer className="custom class" htmlFor={htmlForValue} text={myText} />
 ```
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `items` | array | null | Array of items. |  
-| `selectedItem` | object | null | One of the items in the items array, will be selected at start. |  
-| `filterable` | boolean | false | Will insert Search component if true to enable filtering of items |  
-| `compact` | boolean | false | True of false if the dropdown should have a compact layout |  
-| `maxHeight` | number | 300 | The max height of the dropdown, px will automatically be appended |  
-| `onSelect` | string, object | - | Will return id for selected item, recieves object reference as second parameter. It is also possible to add a onSelect callback to each item |  
-| `style` | object | null | Add inlinestyle to the dropdown |  
-| `keyToggle` | boolean | false | Toggle between list items with arrow keys, and "Return" key will select the item | 
-| `className` | string | null | Custom class | 
+| `text` | string | null | Markdown text | 
 
-#### Dropdown item structure
+### MarkdownViewer example 
 ```js
-{
-    id: "my-custom-dropdown-id",
-    iconClass: "network-1",
-    iconSize: "large",
-    style: {
-      color: 'gray'  
-    },
-    content: "dropdown item value"
-}
-```
-| Attr | Type | Default | Description |      
-| --- | --- | --- | --- |    
-| `iconClass` | string | null | Icon class for the item. |  
-| `iconSize` | string | small | Icon size for the item. |  
-| `style` | object | null | To style the item's icon. |  
+const myMarkdownText = `
+    # Headline 1
+    ## Headline 2
 
-### Full DropDown example
-```js
-const items = [
-		{
-			id: "my-custom-dropdown-id-1",
-			iconClass: "network-1",
-			content: "Dropdown item 1",
-			style: {
-				color: 'gray'
-			}
-		},
-		{
-			id: "my-custom-dropdown-id-2",
-			iconClass: "network-2",
-			content: "Dropdown item 2",
-			style: {
-				color: 'red'
-			}
-		},
-		{
-			id: "my-custom-dropdown-id-3",
-			iconClass: "network-3",
-			content: "Dropdown item 3",
-			style: {
-				color: 'blue'
-			}
-		}
-	]
+    **Cool bold text**
+`
 
-<GUI.DropDown items={items} />
+<GUI.MarkdownViewer text={myMarkdownText} />
 ```
-![GUI.DropDown](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.DropDown.gif)
 
 ### Menu (wrapped)
 ```js
@@ -1075,6 +1125,7 @@ const items = [
     showText: true
 }
 ```
+
 ### Full menu example
 ```js
 const items = [
@@ -1099,6 +1150,58 @@ const items = [
 <GUI.Menu items={items} />
 ```
 ![GUI.Menu](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Menu.png)
+
+### MultiSelectList
+```js
+<GUI.MultiSelectList className="custom_class" items={seletListItems} />
+```
+
+| Attr | Type | Default | Description |      
+| --- | --- | --- | --- |    
+| `className` | string | null | Custom class |  
+| `items` | array | null | Multi select array of items |  
+| `placeholder` | srting | null | Text place holdetr in MultiSelectList |  
+| `noSelectionLabel` | srting | null | Fixed text will be displayed if there was no selected items |  
+| `renderCheckedLabels` | boolean | true | Render selected item's labels as a text |  
+| `clearButton` | boolean | true | Display a clear button to deselect all the items |  
+| `clearPlaceholder` | string | Clear | Clear button text | 
+| `align` | string | left | Align of Popover icon, left, center and right | 
+| `primary` | boolean | false | Use Dashboard primary style | 
+| `minWidth` | string | 250px | Set minWidth for MultiSelectList | 
+| `maxHeight` | string | null | Set maxheight for MultiSelectList | 
+| `style` | object | null | Inline style for MultiSelectList |  
+| `onClear` | function | null | On clear callback, will fire when clear button is clicked or if all the items deselected |  
+| `onChange` | function | null | On change callback with two arg: `(activeItems, items)` activeItems is the selected ones, items is all the items|  
+| `onItemChange` | function | null | On any item changed will fire, with the changed item |  
+
+> if you have both `onChange` and `onItemChange` callbacks both will be fired.
+
+#### MultiSelectList item structure
+```js
+{
+    label: 'my item label  text',
+    checked: false,
+    ...ANY_OTHER_PROERTIES
+}
+```
+> you can pass any other custom property with the MultiSelectList item object and it will be passed with callback
+
+### MultiSelectList example 
+```js
+const items = [
+	{
+        label: 'my label 1',
+        checked: false,
+	},
+	{
+        label: 'my label 2',
+        checked: false,
+	}
+]
+
+<GUI.MultiSelectList items={items} />
+```
+![GUI.MultiSelectList](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.MultiSelectList.png)
 
 ### Paragraph
 ```js
@@ -1126,8 +1229,10 @@ const items = [
 
 ### Search
 ```js
-<GUI.Search className'my-class' placeholder='search here' />
+<GUI.Search className='my-class' placeholder='search here' />
 ```
+**accept all `GUI.Input` props**
+
  | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `placeholder` | string | null | Paragraph text, Will try to use children content if text attribute is omitted | 
@@ -1155,6 +1260,11 @@ const items = [
 | `border` | boolean | true | Border of Popover. |
 | `useRelativePosition` | boolean | false | Use position: 'relative' instead of default position: 'fixed' |
 | `scrollable` | boolean | true | Render popover content inside a scrollable component |
+
+#### Methods
+| Name | Returns | Description |      
+| --- | --- | --- |
+| `isOpen` | boolean | Check if the popover is open or not |
 
 ## Full Popover example
 #### Popover (hold)
@@ -1390,7 +1500,7 @@ const myLabel = {
 | `content` | string or element or component | null | Can be a string or an element or a component. |  
 | `style` | object | null | Inline style for the tab. |  
 | `disabled` | boolean | false | If it passed `true` the tab will be rendered in the header but it won't be active and won't be clickable. | 
-> you can pass any other custom property with the tab object and it will be bassed with onSelect tab callback
+> you can pass any other custom property with the tab object and it will be passed with onSelect tab callback
 ***example:*** 
    `const tabs = [
         {
@@ -1481,13 +1591,17 @@ class Application extends Dashboard.Application {
 
 ### Textarea
 ```js
-<GUI.Textarea onChange={myFunction()} />
+<GUI.Textarea onChange={() => myFunction()} />
 ```
 
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
-| `onChange` | function | null | OnChange callback function |  
+| `primary` | boolean | false | Use Dashboard primary style | 
+| `placeholder` | string | null | Textarea placeholder text | 
+| `autosize` | boolean | false | Auto size textarea element |  
 | `className` | string | null | Custom class |  
+| `onChange` | function | null | OnChange callback function |  
+| `textMode` | boolean | false | Render Textarea with the same style and with uneditable mood | 
 
 ### Textarea example
 ![GUI.Textarea](https://s3-eu-west-1.amazonaws.com/dashboard-plugin-wiki-screenshots/gui/GUI.Textarea.png)
@@ -1660,6 +1774,7 @@ class Application extends Dashboard.Application {
 | --- | --- | --- |  
 | `Popover` | open, close | `Open`: to open Popover by dispatching an event with eventName: 'open', `Close`: to close Popover by dispatching an event with eventName: 'close' |  
 | `DropMenu` | close | `Close`: to close DropMenu by dispatching an event with eventName: 'close' |  
+| `DropDown` | open, close | `Open`: to open DropDown by dispatching an event with eventName: 'open', `Close`: to close DropDown by dispatching an event with eventName: 'close' |  
 
 ### Event example
 ```js
