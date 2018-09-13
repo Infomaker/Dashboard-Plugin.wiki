@@ -1,3 +1,18 @@
+## 1.11.0
+* GUI components fixes.
+* Even more awesome GUI components 😎.
+* Activate Update-Checker with more improvements.
+* **Dev changes:**
+  * Remove deprecated **`Iframe`** component from **`GUI-Library`**.
+  * Remove deprecated **`TimePicker`** component from **`GUI-Library`**.
+  * Remove deprecated **`ConfigTextarea`** component from **`GUI-Library`**.
+  * Deprecate: ref={'STRING'} for GUI-Config components use "callback refs" instead see: https://github.com/Infomaker/Dashboard-Plugin/wiki/Settings for more info!
+  * Added ability to create **`Redux-Stores`** with Dashboard by registering plugin **`reducers`** with **`Dashboard.register()`** to keep your plugin state after the plugin has been un mounted.
+  * Added functionality to hide Modal header-bar with: **`props.modalHeader(false)`** for plugins.
+  * Added functionality to close modal on click out side.
+  * Added new methods for GUI components: `Popover, DropDown and DropMenu => isOpen()`.
+  * Export copy component with Dashboard-Object for plugins.
+
 ## 1.10.0
 * Dashboard GUI fixes
 * New UX for create a new workspace.
