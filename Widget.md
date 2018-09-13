@@ -6,13 +6,14 @@ Widgets is often used in conjunction with agents or applications in plugin. A wi
 ```js
 class MyWidget extends Dashboard.Widget {
     render() {
-        const writerWidgetItems = {
+        const writerWidgetItems = [
             {
                 id: 'create-new-writer-article',
                 content: 'New article +'
                 onClick: () => this.createNewWriterArticle()
             }
-        }
+        ]
+
 
         return <Dashboard.GUI.List items={writerWidgetItems}/>
     }
