@@ -21,10 +21,7 @@ Both callbacks and promises is supported so it is all about which approach you w
     class Agent extends Dashboard.Agent {
         constructor() {
             this.request('YOUR_ENDPOINT', {
-                format: 'json',
-                data: {
-                    foo: "bar"
-                }    
+                json: true
             }, response => console.log(response))
         }
     }
@@ -38,9 +35,7 @@ Both callbacks and promises is supported so it is all about which approach you w
             this.request(
             {
                 url: 'YOUR_ENDPOINT',
-                data: {
-                    foo: "bar"
-                }    
+                [...]
             }, response => console.log(response))
         }
     }
