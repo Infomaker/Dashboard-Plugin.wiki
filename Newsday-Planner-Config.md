@@ -1,5 +1,5 @@
 
-<details><summary>Version >= 2.0 (<strong>DEV</strong>)</summary>
+<details><summary>Version >= 2.0</summary>
 
 ### If using concept avatars as product images
 * Remove "icons" object from config
