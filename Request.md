@@ -66,7 +66,7 @@ Following examples uses callbacks but it works perfectly fine to use promises in
             this.request({
                 url: 'YOUR_ENDPOINT',
                 method: 'POST',
-                data: {
+                formData {
                     foo: "bar"
                 }
             }, response => console.log(response))
