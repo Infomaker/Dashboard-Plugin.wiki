@@ -9,36 +9,34 @@ Both callbacks and promises is supported so it is all about which approach you w
 
 ### Example (with callback)
 ```js
-    class Agent extends Dashboard.Agent {
-        constructor() {
-            this.request('YOUR_ENDPOINT', data => console.log(data))
-        }
+class Agent extends Dashboard.Agent {
+    constructor() {
+        this.request("YOUR_ENDPOINT", data => console.log(data));
     }
+}
 ```
 
 ### Example with params (with callback)
 ```js
-    class Agent extends Dashboard.Agent {
-        constructor() {
-            this.request('YOUR_ENDPOINT', {
-                json: true
-            }, response => console.log(response))
-        }
+class Agent extends Dashboard.Agent {
+    constructor() {
+        this.request("YOUR_ENDPOINT", {
+            json: true
+        }, response => console.log(response));
     }
+}
 ```
 
 ### - or URL in params -
 
 ```js
-    class Agent extends Dashboard.Agent {
-        constructor() {
-            this.request(
-            {
-                url: 'YOUR_ENDPOINT',
-                [...]
-            }, response => console.log(response))
-        }
+class Agent extends Dashboard.Agent {
+    constructor() {
+        this.request({
+            url: 'YOUR_ENDPOINT'
+        }, response => console.log(response))
     }
+}
 ```
 
 ### Callback responses
@@ -49,11 +47,14 @@ Both callbacks and promises is supported so it is all about which approach you w
 
 ### Example (with promise)
 ```js
-    class Agent extends Dashboard.Agent {
-        constructor() {
-            this.request('YOUR_ENDPOINT').then(response => response.text()).then(response => console.log(response))
-        }
+class Agent extends Dashboard.Agent {
+    constructor() {
+        this.request("YOUR_ENDPOINT")
+            .then(response => response.text())
+            .then(response => console.log(response));
     }
+}
+
 ```
 
 ### More advanced examples
@@ -61,29 +62,30 @@ Following examples uses callbacks but it works perfectly fine to use promises in
 
 ### POST example
 ```js
-    class Agent extends Dashboard.Agent {
-        constructor() {
-            this.request({
-                url: 'YOUR_ENDPOINT',
-                method: 'POST',
-                formData {
-                    foo: "bar"
-                }
-            }, response => console.log(response))
-        }
+class Agent extends Dashboard.Agent {
+    constructor() {
+        this.request({
+            url: 'YOUR_ENDPOINT',
+            method: 'POST',
+            formData {
+                foo: "bar"
+            }
+        }, response => console.log(response))
     }
+}
 ```
 
 ### Custom headers example
 ```js
-    class Agent extends Dashboard.Agent {
-        constructor() {
-            this.request({
-                url: 'YOUR_ENDPOINT',
-                headers: {
-                    "x-request-params": "foobar"
-                }
-            }, response => console.log(response))
-        }
+class Agent extends Dashboard.Agent {
+    constructor() {
+        this.request({
+            url: "YOUR_ENDPOINT",
+            headers: {
+                "x-request-params": "foobar"
+            }
+        }, response => console.log(response));
     }
+}
+
 ```
