@@ -1,7 +1,7 @@
 ## 1.11.0
 * GUI components fixes.
 * Even more awesome GUI components 😎.
-* Activate Update-Checker with more improvements.
+* ~~Activate Update-Checker with more improvements.~~
 * **Dev changes:**
   * Remove deprecated **`Iframe`** component from **`GUI-Library`**.
   * Remove deprecated **`TimePicker`** component from **`GUI-Library`**.
