@@ -1,6 +1,6 @@
 <img src="https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Dashboard-Icon.png" width="100">
 
->`version: 1.11.0`
+>`version: 1.11.1`
 
 | Environment | URL | Version |
 | --- | --- | --- |
