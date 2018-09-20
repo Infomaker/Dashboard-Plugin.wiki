@@ -17,6 +17,7 @@
 * [Application](https://github.com/Infomaker/Dashboard-Plugin/wiki/Application)
 * [Widget](https://github.com/Infomaker/Dashboard-Plugin/wiki/Widget)
 * [Health](https://github.com/Infomaker/Dashboard-Plugin/wiki/Health)
+* [Settings](https://github.com/Infomaker/Dashboard-Plugin/wiki/Settings)
 
 ### React
 * [Dashboard and React](https://github.com/Infomaker/Dashboard-Plugin/wiki/React)
