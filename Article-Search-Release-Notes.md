@@ -1,6 +1,6 @@
 # Known as WriterStartPage before.
 
-## 3.0.0
+## 3.0.1
 * Support concept avatars as well as custom icons for backwards compatibility.
 
 ## 2.4.1
