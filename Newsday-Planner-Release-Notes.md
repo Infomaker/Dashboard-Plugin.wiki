@@ -1,6 +1,7 @@
-## 1.6.0 `DEV`
+## 2.0.3
 - Added more localized text 🤓.
-- Fixed selections with new GUI 😎.
+- Added cofnig to use multiselect gui component on selections.
+- Fixed backawards compatibility for using icons or avatars for products.
 
 ## 1.5.2
 * Fixed filter articles with selected sections "Channels".
