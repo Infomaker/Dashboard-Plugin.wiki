@@ -1,3 +1,15 @@
+## 1.12.0-rc.0 `STAGE`
+* Bug fixes .
+* GUI improvements.
+* Added functionality to hide store notifications icon.
+* Run a stable version of Update-Checker `Plugins auto check for updates`.
+-  **Dev-Change log:**
+    * Upgraded to latest react `16.5.2`.
+    * Updated all components lifecycle functions.
+    * Updated all components to use callback refs.
+    * Supported passing middlewares with reducers from plugin.
+    * Send notifications to all clients with `[POST]push/notification`.
+
 ## 1.11.0
 * GUI components fixes.
 * Even more awesome GUI components 😎.
