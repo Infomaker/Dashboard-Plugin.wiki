@@ -1365,7 +1365,20 @@ constructor(props) {
      this.state = {
         title: "Example",
         config: {
-            suggestFields: ['PubStatus', 'Tags', 'Authors'],
+            suggestFields: [
+                {
+                    name: 'PubStatus', 
+                    order: 10
+                }, 
+                {
+                    name: 'Tags', 
+                    order: 15 
+                },
+                {
+                    name: 'Authors',
+                    order: 20
+                }
+            ],
             suggestLabels: {'PubStatus': 'Status', 'Tags': 'Tagg', 'Authors': 'Författare'},
             searchOptions: {
                 start: 0,
