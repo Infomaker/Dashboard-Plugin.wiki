@@ -1,3 +1,9 @@
+## 2.1.0
+* Removed filters from config and added them into the agent (should not be configurable)
+* Update package/list last update time when saving changes
+* Added padding in bottom of list in order to easen dropping new items in bottom of list
+* Fixed bug casuing application to crash when certain stream event occurred
+
 ## 2.0.6
 * Added missing localization for titlebar in list view
 
