@@ -350,6 +350,7 @@ const items = [
 | Attr | Type | Default | Description |      
 | --- | --- | --- | --- |    
 | `ref` | function | null | Use refs callback: this.handleRefs(ref, 'CONFIG_KEY') | 
+| `schema` | object | null | Use schema to validate your config object, [available schema constructors 🤓](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI.ConfigEditor-schema), for more details see [jsonschema](https://github.com/tdegrunt/jsonschema) GitHub page | 
 | `json` | boolean | false | If true will get a JSON object instead of a stringify object | 
 | `name` | string | null | ConfigEditor label name | 
 | `width` | string | '100%' | The hight of the editor. 'px' or '%' | 
