@@ -2,6 +2,7 @@
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-oc-list/2-0-4/icon.png" width="100">
 
 >`Version: 2.1.0 DEV`
+
 >`Version: 2.0.6`
 
 ## Description
