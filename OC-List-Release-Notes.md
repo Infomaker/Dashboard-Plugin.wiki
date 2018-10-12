@@ -1,4 +1,4 @@
-## 2.1.0
+## 2.1.0 DEV
 * Removed filters from config and added them into the agent (should not be configurable)
 * Update package/list last update time when saving changes
 * Added padding in bottom of list in order to easen dropping new items in bottom of list
