@@ -606,6 +606,10 @@ Xpath
         {
             "field": "type",
             "ocProperty": "Type"
+        },
+        {
+            "field": "listItemLimit",
+            "ocProperty": "ListItemLimit"
         }
     ],
     "articleOptions": {
@@ -705,12 +709,6 @@ Xpath
                 "Name",
                 "Type"
             ],
-            "filters": {
-                "ArticleRelation": {
-                    "start": "$start",
-                    "limit": "$limit"
-                }
-            },
             "propertiesToFetch": [
                 "uuid",
                 "contenttype",
