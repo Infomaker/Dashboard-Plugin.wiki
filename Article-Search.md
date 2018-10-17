@@ -27,7 +27,7 @@ in your dashboard go to > plugins > install plugin >
 ## [Article Search Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Article-Search-Release-Notes)
 
 ## What's the new
-- Support concept avatars as well as custom icons for backwards compatibility.
+- Fixed issue language changes caused crashes.
 
 ![dashboard-nws-plugin-lcc](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/nws-plugin-lcc.gif)
 
