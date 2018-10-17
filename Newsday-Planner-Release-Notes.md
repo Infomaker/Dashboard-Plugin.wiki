@@ -1,3 +1,6 @@
+## 2.1.0
+* Fixed issue language changes caused crashes.
+
 ## 2.0.4
 * Fixed `undefined` avatars for dropped articles.
 
