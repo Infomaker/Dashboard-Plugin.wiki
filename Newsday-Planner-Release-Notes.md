@@ -1,7 +1,10 @@
+## 2.0.4
+* Fixed `undefined` avatars for dropped articles.
+
 ## 2.0.3
-- Added more localized text 🤓.
-- Added cofnig to use multiselect gui component on selections.
-- Fixed backawards compatibility for using icons or avatars for products.
+* Added more localized text 🤓.
+* Added cofnig to use multiselect gui component on selections.
+* Fixed backawards compatibility for using icons or avatars for products.
 
 ## 1.5.2
 * Fixed filter articles with selected sections "Channels".
