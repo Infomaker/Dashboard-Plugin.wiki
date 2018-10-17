@@ -1,5 +1,8 @@
 # Known as WriterStartPage before.
 
+## 3.1.0
+* Fixed issue language changes caused crashes.
+
 ## 3.0.1
 * Support concept avatars as well as custom icons for backwards compatibility.
 
