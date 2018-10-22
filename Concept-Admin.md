@@ -3,7 +3,7 @@
 
 >`Version: 1.4.0`
 
-## ❗️Important notice when updating to version `1.3.0  OR 1.4.0 ` from prior versions❗
+## ❗️Important notice when updating to version `^1.3.0` from prior versions❗
 - Added support for channel/section types
 ```js
     "conceptTypes" : {
