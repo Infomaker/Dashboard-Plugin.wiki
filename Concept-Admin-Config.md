@@ -13,6 +13,20 @@
 ```
 </details>
 
+## ❗️ 1.4.0 changes
+<details><summary>click here!</summary>
+
+- Added support for setting default values for `Status, Notes` in created new Concept.
+```js
+    [...]
+    "createConceptDefaultValues": {
+        "status": "STATUS_KEY", //ex: "stat:usable"
+        "note": "MY_DEFAULT_CONCEPT_NOTE"
+    }
+    [...]
+```
+</details>
+
 ## ❗️ 1.3.0 changes
 <details><summary>click here!</summary>
 
