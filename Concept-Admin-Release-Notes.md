@@ -1,4 +1,7 @@
-## 1.3.0 `DEV`
+## 1.4.0
+* Support set default values for `Status, Notes` for created new Concept
+
+## 1.3.0
 * Added associated with functionality.
 * Improved map functionality to reduce complexity of polygons by using Douglas Peucker algorith.
 * Improved map functionality to display self intersections and hence don't let the user save faulty data.
