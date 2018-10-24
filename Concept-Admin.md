@@ -83,6 +83,9 @@ in your dashboard go to > plugins > install plugin >
 
 ![dashboard-concept-admin](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Concept-Admin.gif)
 
+## Upload custom avatars `V2.0.0`
+![dashboard-concept-admin](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/concept-admin-upload-avatar.gif)
+
 ### Configure
 The plugin needs to be configured with LCC, ICP and Writer endpoints, and providers.
 - go to Plugins > Concept Admin Plugin > settings
