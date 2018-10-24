@@ -5,7 +5,7 @@
 
 ## ❗️Important notice when updating to version `^1.3.0` from prior versions❗
 - Added support for channel/section types
-```js
+```json
     "conceptTypes" : {
         "channel": {
             "id": "channel",
@@ -20,7 +20,7 @@
     }
 ```
 - Added associated with relation (required extra config + OC config)
-```js
+```json
     "propertyMap": {
         [...]
         "associatedWith": {
@@ -88,7 +88,7 @@ in your dashboard go to > plugins > install plugin >
 - If you updating a Concept Click on `Edit Concept`
 - Click on `Media` tab
 - Select `upload` type from the upload icon
-- Browse for the image you want to uplad
+- Browse for the image you want to upload
 - Click `Save changes` if you updating a concept OR `Create` if you creating a new one
 
 ![dashboard-concept-admin](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/concept-admin-upload-avatar.gif)
