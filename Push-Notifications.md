@@ -5,6 +5,11 @@
 Push Notifications is a Dashboard plugin replaces the push-interface push-in interface in Epaper admin, but emphasized under the demons, it can be used both with and without epaper-coupling and even with and without OC-connection.
 
 ## Installing
+
+in your dashboard go to > plugins > install plugin >
+- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-push-notifications/v1`
+- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-push-notifications/v1`
+
 ### Optional plugins
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
 
