@@ -3,7 +3,7 @@
 ## Getting started
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/1-5-2/icon.png" width="100">
 
->`Version: 2.1.0`
+>`Version: 2.1.1`
 
 List and search articles and content based on 'Newsday Planner' configuration using LCC.
 
@@ -28,7 +28,7 @@ in your dashboard go to > plugins > install plugin >
 
 
 ## What's new
-- Fixed issue language changes caused crashes.
+- Fixed issue where last item output could occur multiple times
 
 ***
 **In order to make DND works you should add "articleExtractors" & "uaTrackerProvider" config**
