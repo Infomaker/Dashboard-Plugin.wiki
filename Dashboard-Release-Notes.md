@@ -1,4 +1,4 @@
-## 1.12.0-rc.0 `STAGE`
+## 1.12.0-rc.8 `STAGE`
 * Bug fixes .
 * GUI improvements.
 * Added functionality to hide store notifications icon.
