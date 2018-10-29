@@ -8,7 +8,6 @@
     * Updated all components lifecycle functions.
     * Updated all components to use callback refs.
     * Supported passing middlewares with reducers from plugin.
-    * Send notifications to all clients with `[POST]push/notification`.
 
 ## 1.11.0
 * GUI components fixes.
