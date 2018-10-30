@@ -1,3 +1,14 @@
+## 2.2.1
+* Disable drag and drop while still updating a dnd action.
+
+## 2.2.0
+* Bug fixes 🐞.
+* Improve DND functionality.
+* Fixed performance issues, More faster App 💪. 
+
+## 2.1.1
+* Fixed issue where last item output could occur multiple times
+
 ## 2.1.0
 * Fixed issue language changes caused crashes.
 
