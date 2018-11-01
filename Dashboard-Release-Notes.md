@@ -1,6 +1,7 @@
 ## 1.12.0-rc.9 `STAGE`
 * Bug fixes .
 * GUI improvements.
+* Added Danish language support.
 * Added functionality to hide store notifications icon.
 * Run a stable version of Update-Checker `Plugins auto check for updates`.
 -  **Dev-Change log:**
