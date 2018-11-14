@@ -1,4 +1,4 @@
-## 1.12.0-rc.9 `STAGE`
+## 1.12.0
 * Bug fixes .
 * GUI improvements.
 * Added Danish language support.
