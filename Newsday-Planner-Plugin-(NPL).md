@@ -28,12 +28,12 @@ in your dashboard go to > plugins > install plugin >
 
 
 ## What's new
-- Bug fixes 🐞.
 - Improve DND functionality.
+- Fix updating articles with `Infocaster`.
 - Fixed performance issues, More faster App 💪. 
 
 ***
-**In order to make DND works you should add "articleExtractors" & "uaTrackerProvider" config**
+**In order to make DND works you should add `articleExtractors` config and must have v1.4.0 or higher of [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))**
 **And add `PubStart, PubStop, WriterHasPublishedVersion` in ocProperties in your config**
 ***
 
