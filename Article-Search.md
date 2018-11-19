@@ -2,7 +2,7 @@
 ## **Known as Writer Start Page before**
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-writerstartpage-lcc/3-0-0/icon.png" width="100">
 
->`Version: 3.1.0`
+>`Version: 3.1.1`
 
 ## Description
 Lists articles from OC and live updates using QS (part of LCC)
@@ -27,7 +27,7 @@ in your dashboard go to > plugins > install plugin >
 ## [Article Search Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Article-Search-Release-Notes)
 
 ## What's the new
-- Fixed issue language changes caused crashes.
+- Fixed loading more articles issue with new aricles from events.
 
 ![dashboard-nws-plugin-lcc](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/nws-plugin-lcc.gif)
 
