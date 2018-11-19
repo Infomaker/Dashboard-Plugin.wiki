@@ -20,13 +20,12 @@ in your dashboard go to > plugins > install plugin >
 
 ##### [ICP Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Image-Content-Provider-Agent-(ICP))
 
-##### [UA-T Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer-UA-Tracker-(UAT))
-
 ##### [DNA Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
 
 ## [Article Search Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Article-Search-Release-Notes)
 
 ## What's the new
+- Removed UA-Tracker that causing performance issues.
 - Fixed loading more articles issue with new aricles from events.
 
 ![dashboard-nws-plugin-lcc](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/nws-plugin-lcc.gif)
