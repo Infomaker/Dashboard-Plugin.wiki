@@ -12,9 +12,7 @@ The DNA Plugin is an Agent to deliver all the Notifications from the Plugins to 
 - Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dna-agent/1-2-0`
 
 ![dashboard-dna-confirm-notification](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/dna-agent.gif)
-		
-The plugin needs to be configured in the plugin settings with an slide the switch button to Show Notifications. When installed, activated and configured its ready to use from other plugins.		
-		
+
 ### Waiting for the DNA Agent		
 The plugins load in different order so if you want to start talking to DNA directly the best practice is to use the `ready`method on the dispatcher.		
 ```js		
