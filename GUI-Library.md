@@ -64,7 +64,7 @@ import { GUI } from 'Dashboard'
 * [widget button](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#widgetbutton-wrapped)
 * [widget icon](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#widgeticon-wrapped)
 * [wrapper](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#wrapper)
-
+* [writer publish flow](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#writerpublishflow)
 ## GUI Events
 * [events](https://github.com/Infomaker/Dashboard-Plugin/wiki/GUI-Library#eventlistener) 
 
