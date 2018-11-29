@@ -13,6 +13,9 @@ in your dashboard go to > plugins > install plugin >
 >`https://plugins-dev.s3.amazonaws.com/se-infomaker-dashboard-plugin-open-content-search/{{VERSION}}`
 #### Stage:
 >`https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-plugin-open-content-search/{{VERSION}}`
+#### Prod:
+>`https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-plugin-open-content-search/{{VERSION}}`
+
 
 #### Required plugins
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
