@@ -21,3 +21,6 @@ in your dashboard go to > plugins > install plugin >
 - Bug fixes 🐞.
 - Lighter version 💪.
 - Configurable list items, choose what to display 😎.
+
+### Example config
+* [A full config example can be found here](https://github.com/Infomaker/Dashboard-Plugin/wiki/Rss-Reader-Config)
