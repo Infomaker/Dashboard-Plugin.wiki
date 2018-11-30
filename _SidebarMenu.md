@@ -1,6 +1,8 @@
 # Menu
 * ## **[Home](https://github.com/Infomaker/Dashboard-Plugin/wiki)**
 * ## **Plugins**
+  * **[RSS Reader](https://github.com/Infomaker/Dashboard-Plugin/wiki/Rss-Reader)**
+    * [Rss Reader - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/Rss-Reader-Config)
   * **[Open Content Search](https://github.com/Infomaker/Dashboard-Plugin/wiki/Open-Content-Search)**
     * [OCS - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/Open-Content-Search-Config)
   * **[Push Notifications](https://github.com/Infomaker/Dashboard-Plugin/wiki/Push-Notifications)**
