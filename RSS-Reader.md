@@ -1,7 +1,7 @@
 # RSS Reader
 <img src="https://plugins-prod.s3.eu-west-1.amazonaws.com/se-infomaker-rssreader/1-3-0/icon.png" width="100">
 
->`Version: 1.3.0`
+>`Version: 1.3.1`
 
 ## Description
 Display RSS-xml feed in configurable list.
