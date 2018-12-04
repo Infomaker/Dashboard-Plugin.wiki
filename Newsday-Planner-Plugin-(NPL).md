@@ -3,7 +3,8 @@
 ## Getting started
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/1-5-2/icon.png" width="100">
 
->`Version: 2.2.1`
+>`Stage-Version: 2.3.1`
+>`Prod-Version: 2.2.1`
 
 List and search articles and content based on 'Newsday Planner' configuration using LCC.
 
@@ -25,10 +26,13 @@ in your dashboard go to > plugins > install plugin >
 ### [Newsday Planner Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Release-Notes)
 
 
-## What's new
+## What's new `Stage`
 - Improve DND functionality.
 - Fix updating articles with `Infocaster`.
 - Fixed performance issues, More faster App 💪. 
+
+## What's new `Prod`
+- Disable drag and drop while still updating a dnd action.
 
 ***
 **In order to make DND works you should add `articleExtractors` config and must have v1.4.0 or higher of [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))**
