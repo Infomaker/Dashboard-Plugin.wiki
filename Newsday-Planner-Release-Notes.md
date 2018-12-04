@@ -1,3 +1,9 @@
+## 2.3.1 `Stage`
+* Fixed Infocaster auth endpoint.
+
+## 2.3.0 `Stage`
+* Fix updating articles with Infocaster.
+
 ## 2.2.1
 * Disable drag and drop while still updating a dnd action.
 
