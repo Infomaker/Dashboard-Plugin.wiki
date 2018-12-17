@@ -1,4 +1,4 @@
-## 1.13.0-rc.0 `Stage`
+## 1.13.0-rc.1 `Stage`
 * Bug fixes .
 * GUI improvements.
 * Better UI in plugins store and navigate between plugins.
@@ -6,9 +6,10 @@
 - **Dev-Change log:**
     * Upgrade webpack to `^4.22`.
     - **GUI:**
+        * Used update button with MultiSelectList.
         * Fix Popover with relative position `z-index`.
         * Add possibility to validate plugin config against a JSON schema with `ConfigEditor`.
-        * SuggestSearch make placeholder and menu texts configurable, and fixed postioned outside the workspace.
+        * SuggestSearch make placeholder and menu texts configurable, and fixed positioned outside the workspace.
 
 ## 1.12.0
 * Bug fixes .
