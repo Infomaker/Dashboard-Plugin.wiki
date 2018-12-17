@@ -26,7 +26,7 @@ in your dashboard go to > plugins > install plugin >
 
 ## What's the new
 - Removed UA-Tracker that causing performance issues.
-- Fixed loading more articles issue with new aricles from events.
+- Fixed loading more articles issue with new articles from events.
 
 ![dashboard-nws-plugin-lcc](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/nws-plugin-lcc.gif)
 
