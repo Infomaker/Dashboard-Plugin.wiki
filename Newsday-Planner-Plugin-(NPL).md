@@ -1,12 +1,13 @@
-# Newsday Planner (NPL) Plugin
+# Publication Planner
+**Known as Newsday Planner (NPL)**
 
 ## Getting started
-<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/1-5-2/icon.png" width="100">
+<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/2-3-0/icon.png" width="100">
 
->`Stage-Version: 2.3.1`
->`Prod-Version: 2.2.1`
+>`Stage-Version: 3.0.0`
+>`Prod-Version: 2.3.0`
 
-List and search articles and content based on 'Newsday Planner' configuration using LCC.
+List and search articles using LCC.
 
 ![dashboard-newsplanner](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Newsday+Planner+1.png)
 
@@ -23,8 +24,7 @@ in your dashboard go to > plugins > install plugin >
 
 ##### [DNA Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Notifications-Agent-(DNA))
 
-### [Newsday Planner Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Release-Notes)
-
+### [Publication Planner Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Publication-Planner-Release-Notes)
 
 ## What's new `Stage`
 - Improve DND functionality.
@@ -32,6 +32,7 @@ in your dashboard go to > plugins > install plugin >
 - Fixed performance issues, More faster App 💪. 
 
 ## What's new `Prod`
+- Fixed date format depends on Dashboard language key.
 - Disable drag and drop while still updating a dnd action.
 
 ***
@@ -50,4 +51,4 @@ in your dashboard go to > plugins > install plugin >
 
 ## Example config:
 
-* [A full confiig example can be found here. ](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Config)
+* [A full confiig example can be found here. ](https://github.com/Infomaker/Dashboard-Plugin/wiki/Publication-Planner-Config)
