@@ -1,5 +1,9 @@
 # Known as WriterStartPage before.
 
+## 3.1.1
+* Removed UA-Tracker that causing performance issues.
+* Fixed loading more articles issue with new articles from events.
+
 ## 3.1.0
 * Fixed issue language changes caused crashes.
 
