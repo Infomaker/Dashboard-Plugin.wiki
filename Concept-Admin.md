@@ -76,7 +76,7 @@ in your dashboard go to > plugins > install plugin >
 
 ![dashboard-concept-admin](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Concept-Admin.gif)
 
-## Upload custom avatars `V2.0.0 stage`
+## Upload custom avatars:
 - Open an existing Concept OR create a new one.
 - If you updating a Concept Click on `Edit Concept`
 - Click on `Media` tab
