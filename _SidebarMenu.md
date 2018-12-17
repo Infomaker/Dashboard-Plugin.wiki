@@ -20,8 +20,8 @@
     * [Article Search - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/Article-Search-Config)
   * **[Live Content Cloud (LCC)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))**
     * [Develop with LCC](https://github.com/Infomaker/Dashboard-Plugin/wiki/Develop-with-LCC)
-  * **[Newsday Planner (NPL)](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Plugin-(NPL))**
-    * [NPL - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/Newsday-Planner-Config)
+  * **[Publication Planner](https://github.com/Infomaker/Dashboard-Plugin/wiki/Publication-Planner)**
+    * [Publication Planner - Config](https://github.com/Infomaker/Dashboard-Plugin/wiki/Publication-Planner-Config)
   * **[Writer](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer)**
   * **[Writer UA-Tracker](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer-UA-Tracker-(UAT))**
     * [Develop with UA-Tracker](https://github.com/Infomaker/Dashboard-Plugin/wiki/Develop-with-UA-Tracker)
