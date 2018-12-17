@@ -3,6 +3,8 @@
 
 ## 2.3.0
 * Fixed date format depends on Dashboard language key.
+
+## 2.2.1
 * Disable drag and drop while still updating a dnd action.
 
 ## 2.2.0
