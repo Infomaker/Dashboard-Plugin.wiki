@@ -1,5 +1,8 @@
 # Known as WriterStartPage before.
 
+## 3.2.0
+* Fixed date format depends on Dashboard language key.
+
 ## 3.1.1
 * Removed UA-Tracker that causing performance issues.
 * Fixed loading more articles issue with new articles from events.
