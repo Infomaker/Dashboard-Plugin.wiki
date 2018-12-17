@@ -1,7 +1,7 @@
 # Concept Admin
-<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-concept-admin/1-2-0/icon.png" width="100">
+<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-concept-admin/2-1-0/icon.png" width="100">
 
->`Version: 1.4.0`
+>`Version: 2.1.0`
 
 ## ❗️Important notice when updating to version `^1.3.0` from prior versions❗
 - Added support for channel/section types
@@ -71,15 +71,8 @@ in your dashboard go to > plugins > install plugin >
 ## [Concept Admin Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Concept-Admin-Release-Notes)
 
 ## What's new:
-#### 1.4.0
-- Support set default values for `Status, Notes` for created new Concept
-
-#### 1.3.0
-- Added performance optimizations to map polygon functionality (Douglas Peucker alogorithm)
-- Added associated with functionality
-- Updated xml-handler
-- Fixed intersection radius scales with zoom
-- Fixed multipolygon intersections
+- Added support to upload custom avatars for concepts.
+- Avoid crashing if Concept Admin missing `associatedWith` config.
 
 ![dashboard-concept-admin](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Concept-Admin.gif)
 
