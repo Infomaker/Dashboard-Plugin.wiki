@@ -1,3 +1,7 @@
+## 2.1.0
+- Added support to upload custom avatars for concepts.
+- Avoid crashing if Concept Admin missing `associatedWith` config.
+
 ## 1.4.0
 * Support set default values for `Status, Notes` for created new Concept
 
