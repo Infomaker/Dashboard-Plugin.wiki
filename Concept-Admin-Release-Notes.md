@@ -1,3 +1,6 @@
+## 2.1.1
+- Display empty section if Concept item have no associatedWith items.
+
 ## 2.1.0
 - Added support to upload custom avatars for concepts.
 - Avoid crashing if Concept Admin missing `associatedWith` config.
