@@ -13,7 +13,7 @@ yarn build:prod
 
 The plugin path will be formatted as following
 
-[S3_URL_PATH]/[PLUGIN_BUNDLE]/[VERSION repealed dots with dashes`./-`]
+[S3_URL_PATH]/[PLUGIN_BUNDLE]/[VERSION replacing dots with dashes`./-`]
 
 Example of manifest path
 ```
