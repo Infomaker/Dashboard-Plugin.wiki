@@ -1,11 +1,12 @@
-## 1.13.0-rc.1 `Stage`
+## 1.13.0-rc.2 `Stage`
 * Bug fixes .
 * GUI improvements.
-* Better UI in plugins store and navigate between plugins.
 * Better controling with keyboard to create workspaces.
+* Better UI in plugins store and navigate between plugins.
 - **Dev-Change log:**
     * Upgrade webpack to `^4.22`.
     - **GUI:**
+        * Page's sheets improvements.
         * Used update button with MultiSelectList.
         * Fix Popover with relative position `z-index`.
         * Add possibility to validate plugin config against a JSON schema with `ConfigEditor`.
