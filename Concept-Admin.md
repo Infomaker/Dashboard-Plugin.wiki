@@ -1,44 +1,32 @@
 # Concept Admin
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-concept-admin/2-1-0/icon.png" width="100">
 
->`Version: 2.1.1`
+>`Version: 3.0.0`
 
-## ❗️Important notice when updating to version `^1.3.0` from prior versions❗
-- Added support for channel/section types
+## ❗️Important notice when updating to version `3.0.0` from prior versions❗
+- Added support for changing concept type after creation (requires new field to fully update associated concepts)
 ```json
-    "conceptTypes" : {
-        "channel": {
-            "id": "channel",
-            "type": "channel",
-            "icon": "feed"
-        },
-        "section" : {
-            "id": "section",
-            "type": "section",
-            "icon": "flag"
-        }
-    }
-```
-- Added associated with relation (required extra config + OC config)
-```json
-    "propertyMap": {
-        [...]
-        "associatedWith": {
+   [...] 
+    propertyMap: {
+        [...],
+        "associatedWithMe": {
+            "uuid": "uuid",
+            "property": "ConceptAssociatedWithMeRelations",
+            "name": "ConceptName",
+            "type": "ConceptImType",
+            "typeFull": "ConceptImTypeFull",
+            "subtype": "ConceptImSubTypeFull",
+            "status": "ConceptStatus",
+            "avatar": {
+                "property": "ConceptAvatarRelation",
+                "avatarIdentifier": "uuid",
                 "uuid": "uuid",
-                "property": "ConceptAssociateRelations",
-                "name": "ConceptName",
-                "type": "ConceptImType",
-                "typeFull": "ConceptImTypeFull",
-                "subtype": "ConceptImSubTypeFull",
-                "status": "ConceptStatus",
-                "avatar": {
-                    "property": "ConceptAvatarRelation",
-                    "avatarIdentifier": "uuid",
-                    "uuid": "uuid",
-                    "filename": "Filename"
-                }
+                "filename": "Filename"
+            }
         },
+        [...]
     }
+[...]
 ```
 
 ## Description
