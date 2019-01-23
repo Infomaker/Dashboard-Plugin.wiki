@@ -1,7 +1,8 @@
 # Concept Admin
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-concept-admin/2-1-0/icon.png" width="100">
 
->`Version: 3.0.0`
+>`Version: 2.1.1`
+>`Version: 3.0.0 STAGE`
 
 ## ❗️Important notice when updating to version `3.0.0` from prior versions❗
 - Added support for changing concept type after creation (requires new field to fully update associated concepts)
