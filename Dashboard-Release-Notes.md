@@ -1,4 +1,4 @@
-## 1.13.0-rc.4 `Stage`
+## 1.13.0-rc.5 `Stage`
 * Bug fixes .
 * GUI improvements.
 * Better controlling with keyboard to create workspaces.
