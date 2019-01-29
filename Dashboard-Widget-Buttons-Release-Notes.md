@@ -1,3 +1,7 @@
+## 1.2.0
+* Updated plugin icons.
+* Updated settings refs with callback refs instead of strings.
+
 ## 1.1.0
 * Added functionality to open Dashboard Applications in Modal with widget button.
 * Added functionality to dispatch Dashboard events.
