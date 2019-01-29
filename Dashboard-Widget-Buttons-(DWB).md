@@ -1,9 +1,9 @@
 # Dashboard Widget Buttons
 
 ## Getting started
-<img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-widget-buttons/v1/icon.png" width="100">
+<img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-widget-buttons/1-2-0/icon.png" width="100">
 
->`Version: 1.1.0`
+>`Version: 1.2.0`
 
 ![dashboard-widget-buttons-1](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/wiki-dwb-1.png)
 ![dashboard-widget-buttons-2](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/wiki-dwb-2.png)
@@ -11,8 +11,8 @@
 
 ### Installing
 in your dashboard go to > plugins > install plugin >
-- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-widget-buttons/1-1-0`
-- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-widget-buttons/1-1-0`
+- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboard-widget-buttons/1-2-0`
+- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-widget-buttons/1-2-0`
 
 ### [Dashboard Widget Buttons Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Dashboard-Widget-Buttons-Release-Notes)
 
