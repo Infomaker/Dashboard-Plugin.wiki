@@ -1,4 +1,4 @@
-#1.2.0
+## 1.2.0
 * Updated plugin icons.
 
 ## 1.1.0
