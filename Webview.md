@@ -1,11 +1,12 @@
 # Webview Plugin
-<img src="https://plugins-dev.s3.amazonaws.com/se-infomaker-webview/1-1-0/icon.png" width="100">
+<img src="https://plugins-dev.s3.amazonaws.com/se-infomaker-webview/1-2-0/icon.png" width="100">
 
->`Version: 1.1.0`
+>`Version: 1.2.0`
 
 ## Whats new
-#### 1.1.0
-- Updated plugin to use Webview component instead of deprecated Iframe
+#### 1.2.0
+- Updated plugin icon.
+- Used callback refs instead of string refs.
 
 ## Description
 Dashboard webview plugin for loading external websites
