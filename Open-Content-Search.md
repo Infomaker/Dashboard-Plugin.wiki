@@ -1,7 +1,7 @@
 # Open Content Search
-<img src="https://plugins-dev.s3.amazonaws.com/se-infomaker-dashboard-plugin-open-content-search/0-0-8/icon.png" width="100">
+<img src="https://plugins-dev.s3.amazonaws.com/se-infomaker-dashboard-plugin-open-content-search/0-4-0/icon.png" width="100">
 
->`Version: 0.3.0`
+>`Version: 0.4.0`
 
 ## Description
 Search for any content from OC.
