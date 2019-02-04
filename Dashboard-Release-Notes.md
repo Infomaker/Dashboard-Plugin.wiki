@@ -3,8 +3,9 @@
 * GUI improvements.
 * Better controlling with keyboard to create workspaces.
 * Better UI in plugins store and navigate between plugins.
-- **Dev-Change log:**
-    * Upgrade webpack to `^4.22`.
+* **Dev-Change log:**
+    - Upgrade webpack to `^4.22`.
+    - Bumped proxy-request payload limit.
     - **GUI:**
         * New sheets UI for pages.
         * Used update button with MultiSelectList.
