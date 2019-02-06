@@ -1,20 +1,19 @@
-## 1.13.0-rc.7 `Stage`
-* Bug fixes .
+## 1.13.0
+* Bug fixes.
 * GUI improvements.
-* Better controlling with keyboard to create workspaces.
-* Better UI in plugins store and navigate between plugins.
-* **Dev-Change log:**
-    - Upgrade webpack to `^4.22`.
-    - Bumped proxy-request payload limit.
-    - **GUI:**
-        * New sheets UI for pages.
-        * Used update button with MultiSelectList.
-        * Fix Popover with relative position `z-index`.
-        * Add possibility to validate plugin config against a JSON schema with `ConfigEditor`.
-        * SuggestSearch make placeholder and menu texts configurable, and fixed positioned outside the workspace.
+* Improved UI in plugins store.
+* Improvement in create workspace view allows enter keypress to create workspace.
+* Dev-Change log:
+    * Upgrade webpack to ^4.22.
+    * Bumped proxy-request payload limit.
+    * Configurable buttons for MultiSelectList.
+    * Fixed issue in Popover using relative position.
+    * Fixed SuggestSearch issue causing it to be positioned outside the workspace.
+    * Add possibility to validate plugin config against a JSON schema with ConfigEditor.
+    * Added ability to configure texts for SuggestSearch (placeholder and menu options).
 
 ## 1.12.0
-* Bug fixes .
+* Bug fixes.
 * GUI improvements.
 * Added Danish language support.
 * Added functionality to hide store notifications icon.
