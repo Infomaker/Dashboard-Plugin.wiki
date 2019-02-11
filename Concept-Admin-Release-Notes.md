@@ -1,3 +1,8 @@
+## 3.0.0
+- Added support for changing concept type after creation (requires new field to fully update associated concepts)
+- Bugfixes for map when in a type change/compare replace mode.
+- Updated GUI in view for specific concept
+
 ## 2.1.1
 - Display empty section if Concept item have no associatedWith items.
 
