@@ -1,3 +1,7 @@
+## 2.2.0
+* Set English as a default primary language.
+* Added ability to configure articles card content.
+
 ## 2.1.0
 * Removed filters from config and added them into the agent (should not be configurable)
 * Update package/list last update time when saving changes
