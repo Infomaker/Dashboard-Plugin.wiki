@@ -1,7 +1,7 @@
 # OC-List
-<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-oc-list/2-0-4/icon.png" width="100">
+<img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-oc-list/2-2-0/icon.png" width="100">
 
->`Version: 2.1.0`
+>`Version: 2.2.0`
 
 ## Description
 OC-list is a Dashboard-Plugin with the goal to manage Lists and Packages in OpenContent. In order for this plugin to work there are some prerequisites.
@@ -21,6 +21,10 @@ in your dashboard go to > plugins > install plugin >
 - OpenContent has a config for the specific content types: "List" & "Package" (see below)
 - OpenContent has a user config that allows the mapped content provider in LCC to read/write
 - A valid plugin config (see below)
+
+### What's new:
+- Set English as a default primary language.
+- Added ability to configure articles card content.
 
 ### Required plugins:
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
