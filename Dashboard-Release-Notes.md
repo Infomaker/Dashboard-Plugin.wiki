@@ -1,3 +1,11 @@
+## 1.14.0-rc.1 `STAGE`
+* Wrap Modals with errors boundary, to avoid crashing the whole Dashboard if any errors thrown by Modal.
+* Fixed profiles don't linebreak when there is alot of 'em in create new workspace.
+* Integrate LCC-Infocaster with Dashboard.
+* Replace UpdateChecker functionality with LCC-Infocaster.
+* Build a notification system to display custom messages using LCC-Infocaster.
+* New UI for create new profile in Profiles page.
+
 ## 1.13.0
 * Bug fixes.
 * GUI improvements.
