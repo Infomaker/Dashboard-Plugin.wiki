@@ -1,5 +1,3 @@
-# Plugin permissions
-
 ***
 ***This feature is coming with IMID integration***
 ***
