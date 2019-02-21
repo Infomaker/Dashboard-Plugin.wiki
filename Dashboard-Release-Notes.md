@@ -102,6 +102,7 @@
 * Performance improvements 💪
 
 ***
+
 ## 1.6.0
 
 * Enriched plugin descriptions. Manifest supports markdown_url, enables markdown in plugin view.
@@ -112,9 +113,9 @@
 * Plugin config is stored encrypted in S3
 * Bug fixes 🐛
 
+***
 
 ## 1.4.0
-
 * Plugin that throw errors will not affect other plugins. Improved plugin error handling and stack trace for plugin developers
 * New GUI component SuggestSearch
 * Nice new style for workspace settings and other views
@@ -122,8 +123,9 @@
 * Fix for offline mode so that it does not disable any workspaces. It is therefore possible to develop a plugin that works offline. 
 * Bug fixes 🐛
 
-## 1.3.0
+***
 
+## 1.3.0
 * Fix for issue that not all plugins were loaded at start 🎉
 * Fix for resize bugs of store and plugin view
 * First implementation of GUI events
