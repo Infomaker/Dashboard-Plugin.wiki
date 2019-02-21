@@ -1,5 +1,3 @@
-***
-
 ## 1.14.0-rc.1 `STAGE`
 * Supports Norwegian language in Dashboard.
 * Wrap Modals with errors boundary, to avoid crashing the whole Dashboard if any errors thrown by Modal.
