@@ -25,6 +25,8 @@
     * Add possibility to validate plugin config against a JSON schema with ConfigEditor.
     * Added ability to configure texts for SuggestSearch (placeholder and menu options).
 
+***
+
 ## 1.12.0
 * Bug fixes.
 * GUI improvements.
@@ -36,6 +38,8 @@
     * Updated all components lifecycle functions.
     * Updated all components to use callback refs.
     * Supported passing middlewares with reducers from plugin.
+
+***
 
 ## 1.11.0
 * GUI components fixes.
@@ -51,6 +55,8 @@
   * Added functionality to close modal on click out side.
   * Added new methods for GUI components: `Popover, DropDown and DropMenu => isOpen()`.
   * Export copy component with Dashboard-Object for plugins.
+
+***
 
 ## 1.10.0
 * Dashboard GUI fixes
@@ -72,9 +78,13 @@
     * Deprecate: ref={'STRING'} for GUI-Config components use "callback refs" instead see: https://github.com/Infomaker/Dashboard-Plugin/wiki/Settings for more info!
     * Added ability to create **`Redux-Stores`** with Dashboard by registering plugin **`reducers`** with **`Dashboard.register()`** to keep your plugin state after the plugin has been un mounted.
 
+***
+
 ## 1.9.0
 * Improved logging
 * Minor improvements
+
+***
 
 ## 1.8.0
 * New improved widget handling in the Dashboard toolbar, enables more powerful widgets
@@ -85,10 +95,13 @@
 * Dashboard GUI fixes
 * Found and removed some pesky bugs 🐛
 
+***
+
 ## 1.7.0
 * GUI components fixes
 * Performance improvements 💪
 
+***
 ## 1.6.0
 
 * Enriched plugin descriptions. Manifest supports markdown_url, enables markdown in plugin view.
