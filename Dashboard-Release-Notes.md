@@ -1,3 +1,5 @@
+***
+
 ## 1.14.0-rc.1 `STAGE`
 * Supports Norwegian language in Dashboard.
 * Wrap Modals with errors boundary, to avoid crashing the whole Dashboard if any errors thrown by Modal.
@@ -6,6 +8,8 @@
 * Replace UpdateChecker functionality with LCC-Infocaster.
 * Build a notification system to display custom messages using LCC-Infocaster.
 * New UI for create new profile in Profiles page.
+
+***
 
 ## 1.13.0
 * Bug fixes.
