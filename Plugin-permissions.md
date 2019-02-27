@@ -13,12 +13,12 @@
 ##### Sounds confusing? let's dig in and see how it looks, shall we 😎
 
 ### Register a key:
-with `register` function you were be able to register an `Application, Widget, Agent, Health,  reducer, bundle...` and now you can register your permissions by passing an array of your key objects with `permissionRoles` property, ex:
+with `register` function you were be able to register an `Application, Widget, Agent, Health,  reducer, bundle...` and now you can register your permissions by passing an array of your key objects with `permissionKeys` property, ex:
 ```jsx
 Dashboard.register({
 	bundle: "@plugin_bundle",
 	application: Application,
-	permissionRoles: [
+	permissionKeys: [
 		{
 			label: 'Create Item',
 			id: '@plugin_bundle-create-item',
