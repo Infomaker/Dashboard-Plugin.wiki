@@ -7,6 +7,7 @@
 * Replace UpdateChecker functionality with LCC-Infocaster.
 * Build a notification system to display custom messages using LCC-Infocaster.
 * New UI for create new profile in Profiles page.
+
 * Dev-Change log:
   - Upgrade to react 16.8.3.
 
