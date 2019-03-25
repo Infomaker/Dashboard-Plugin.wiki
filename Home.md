@@ -5,7 +5,7 @@
 | Environment | URL | Version |
 | --- | --- | --- |
 | `🎓 PROD 🎓` | [https://dashboard.infomaker.io](https://dashboard.infomaker.io) | `1.13.0` |
-| `📚 STAGE 📚` | [https://stage.dashboard.infomaker.io](https://stage.dashboard.infomaker.io) | `1.14.0-rc.4` |
+| `📚 STAGE 📚` | [https://stage.dashboard.infomaker.io](https://stage.dashboard.infomaker.io) | `1.14.0-rc.5` |
 | `🛠 Dev 🛠` | [http://dev.dashboard.infomaker.io](http://dev.dashboard.infomaker.io) | `1.14.X` |
 
 ### The Basics
