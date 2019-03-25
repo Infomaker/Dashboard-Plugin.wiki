@@ -1,4 +1,5 @@
 ## 1.14.0-rc.4 `STAGE`
+* Supports config versions for plugins and the ability to roll back versions.
 * Supports Norwegian language in Dashboard.
 * Wrap Modals with errors boundary, to avoid crashing the whole Dashboard if any errors thrown by Modal.
 * Fixed profiles don't linebreak when there is alot of 'em in create new workspace.
