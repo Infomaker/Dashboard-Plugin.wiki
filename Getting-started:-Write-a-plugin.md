@@ -47,9 +47,18 @@ To enable the plugin to take settings we will add a `plugin()` method. Using the
 import { Settings, GUI } from 'Dashboard'
 
 export default class MySettings extends Settings {
+
 	plugin() {
-		return <GUI.ConfigInput name="Refresh rate" ref="refreshRate" validation={['required', 'numerical']} />
-	}
+        const { handleRefs } = this.props
+
+        return (
+            <GUI.ConfigInput 
+                name="Refresh rate" 
+                ref={ref => handleRefs(ref, 'refreshRate')}
+                validation={['required', 'numerical']} 
+            />
+        )
+    }   
 }
 ```
 
@@ -138,7 +147,11 @@ export default class MyWidget extends Widget {
     }
 
     render() {
-        return (<div>📢  {this.state.updated}</div>)
+        return (
+            <div>
+                📢  {this.state.updated}
+            </div>
+        )
     }
 }
 ```
@@ -154,7 +167,9 @@ this.state = {
 After that the Application needs to listen to the `krisinformation:update` event and set the items found in the API to the state. According to the API documentation the items is an array on the key `Entries` in the JSON format, the data does not need to be processed so lets just add them to the state.
 ```js
 this.on('krisinformation:update', userData => {
-	this.setState({'items': userData.Entries})
+    this.setState({
+        'items': userData.Entries
+    })
 })
 ```
 
@@ -225,8 +240,6 @@ return (
 			Published: {this.state.item.Published}<br />
 			Updated: {this.state.item.Updated}
 		</GUI.Section>
-
-		
 	</GUI.Wrapper>
 )
 ```
@@ -425,8 +438,6 @@ class MyModal extends Modal {
                     Published: {this.state.item.Published}<br />
                     Updated: {this.state.item.Updated}
                 </GUI.Section>
-
-
             </GUI.Wrapper>
         )
     }
