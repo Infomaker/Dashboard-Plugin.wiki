@@ -1,10 +1,37 @@
+## ❗️ 3.1.0 changes [dev, stage]
+<details><summary>click here!</summary>
+
+- Added support for adding, editing and deleting same as links (requires OC config with "same as" properties)
+```js
+[...] 
+    "propertyMap": {
+        [...],
+        "sameAs": "ConceptSameAs",
+        "sameAsType": "ConceptSameAsType",
+        [...]
+    },
+    "sameAsTypes": [
+        {
+            "label": "Example category",
+            "type": "x-example/category",
+            "defaultValue": "my://example/categories/" **optional**
+        },
+        {
+            "label": "My other example",
+            "type": "x-example/section"
+        }
+    ]
+[...]
+```
+</details>
+
 ## ❗️ 3.0.0 changes
 <details><summary>click here!</summary>
 
 - Added support for changing concept type after creation (requires new field to fully update associated concepts)
 ```js
 [...] 
-    propertyMap: {
+    "propertyMap": {
         [...],
         "associatedWithMe": {
             "uuid": "uuid",
@@ -76,7 +103,7 @@
 ```
 - Added associated with relation (required extra config + OC config)
 ```js
-    "propertyMap": {
+    ""propertyMap"": {
         [...]
         "associatedWith": {
                 "uuid": "uuid",
@@ -113,7 +140,7 @@
 </details>
 
 # Config
-## Version 3.0.x
+## Version 3.x.x
 <details><summary>Config</summary>
 
 ```js
@@ -249,6 +276,17 @@
             }
         }
     },
+    "sameAsTypes": [
+        {
+            "label": "Example category",
+            "type": "x-example/category",
+            "defaultValue": "my://example/categories/" // Will be prefilled into the input when type is chosen
+        },
+        {
+            "label": "My other example",
+            "type": "x-example/section"
+        }
+    ],
     "conceptTypes": {
         "author": {
             "id": "author",
