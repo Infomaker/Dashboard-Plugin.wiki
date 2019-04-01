@@ -1,3 +1,38 @@
+## ❗️ 3.2.0 changes [dev, stage]
+<details><summary>click here!</summary>
+
+- Added support for bulk changes, `delete, compare&replace and change status`
+```js
+[...] 
+    "bulkMenu": {
+        "delete": true,
+        "compareAndReplace": true,
+        "changeStatus": {
+            "OCProperty": "ConceptImStatus",
+            "options": [
+                {
+                    "label": "draft",
+                    "key": "imext:draft"
+                },
+                {
+                    "label": "canceled",
+                    "key": "stat:canceled"
+                },
+                {
+                    "label": "usable",
+                    "key": "stat:usable"
+                },
+                {
+                    "label": "withheld",
+                    "key": "stat:withheld"
+                }
+            ]
+        }
+    }
+[...]
+```
+</details>
+
 ## ❗️ 3.1.0 changes [dev, stage]
 <details><summary>click here!</summary>
 
