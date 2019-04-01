@@ -4,7 +4,7 @@
 - Added support for bulk changes, `delete, compare&replace and change status`
 ```js
 [...] 
-    "bulkMenu": {
+    "contextMenu": {
         "delete": true,
         "compareAndReplace": true,
         "changeStatus": {
