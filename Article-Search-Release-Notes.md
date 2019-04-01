@@ -1,5 +1,8 @@
 # Known as WriterStartPage before.
 
+## 3.2.1
+* Fixed empty avatars/images with dragged article content.
+
 ## 3.2.0
 * Fixed date format depends on Dashboard language key.
 
