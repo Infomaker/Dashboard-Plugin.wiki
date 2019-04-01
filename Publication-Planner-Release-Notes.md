@@ -1,5 +1,10 @@
-## 3.0.0 `Stage`
+## 3.0.1
+* Fixed disappearing dropped articles.
+
+## 3.0.0
+* Improve DND functionality.
 * Fix updating articles with Infocaster.
+* Fixed performance issues, More faster App 💪.
 
 ## 2.3.0
 * Fixed date format depends on Dashboard language key.
