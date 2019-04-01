@@ -8,7 +8,7 @@
         "delete": true,
         "compareAndReplace": true,
         "changeStatus": {
-            "OCProperty": "ConceptImStatus",
+            "OCProperty": "ConceptImStatusFull",
             "options": [
                 {
                     "label": "draft",
