@@ -4,8 +4,7 @@
 ## Getting started
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/2-3-0/icon.png" width="100">
 
->`Stage-Version: 3.0.0`
->`Prod-Version: 2.3.0`
+>`Version: 3.0.1`
 
 List and search articles using LCC.
 
@@ -26,21 +25,15 @@ in your dashboard go to > plugins > install plugin >
 
 ### [Publication Planner Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Publication-Planner-Release-Notes)
 
-## What's new `Stage`
-- Improve DND functionality.
-- Fix updating articles with `Infocaster`.
-- Fixed performance issues, More faster App 💪. 
-
-## What's new `Prod`
-- Fixed date format depends on Dashboard language key.
-- Disable drag and drop while still updating a dnd action.
+## What's new
+- Fixed disappearing dropped articles.
 
 ***
 **In order to make DND works you should add `articleExtractors` config and must have v1.4.0 or higher of [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))**
-**And add `PubStart, PubStop, WriterHasPublishedVersion` in ocProperties in your config**
+**And add `publisherId` in config & `PubStart, PubStop, WriterHasPublishedVersion` in ocProperties config**
 ***
 
-### Configured with a Newsday Planner Settings
+### Configured with a Publication Planner Settings
 - go to > settings.
 - add OpenContent LCC ContentProvider name.
 - add QueryStreamer LCC ContentProvider name.
