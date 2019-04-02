@@ -8,6 +8,13 @@
 
 List and search articles using LCC.
 
+***
+⚠️⚠️⚠️
+**In order to make DND works you should add `articleExtractors` config and must have v1.4.0 or higher of [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))**
+**And add `publisherId` in config & `PubStart, PubStop, WriterHasPublishedVersion` in ocProperties config**
+⚠️⚠️⚠️
+***
+
 ![dashboard-newsplanner](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Newsday+Planner+1.png)
 
 ### Installing
@@ -28,11 +35,6 @@ in your dashboard go to > plugins > install plugin >
 ## What's new
 - Fixed disappearing dropped articles.
 - Fixed open articles in Writer plugin if it's available in the same workspace.
-
-***
-**In order to make DND works you should add `articleExtractors` config and must have v1.4.0 or higher of [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))**
-**And add `publisherId` in config & `PubStart, PubStop, WriterHasPublishedVersion` in ocProperties config**
-***
 
 ### Configured with a Publication Planner Settings
 - go to > settings.
