@@ -1,5 +1,6 @@
 ## 3.0.1
 * Fixed disappearing dropped articles.
+* Fixed open articles in Writer plugin if it's available in the same workspace.
 
 ## 3.0.0
 * Improve DND functionality.
