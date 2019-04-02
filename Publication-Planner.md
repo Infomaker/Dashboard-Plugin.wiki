@@ -27,6 +27,7 @@ in your dashboard go to > plugins > install plugin >
 
 ## What's new
 - Fixed disappearing dropped articles.
+- Fixed open articles in Writer plugin if it's available in the same workspace.
 
 ***
 **In order to make DND works you should add `articleExtractors` config and must have v1.4.0 or higher of [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))**
