@@ -12,7 +12,7 @@ use `callback refs` instead:
 ```
 see: https://reactjs.org/docs/refs-and-the-dom.html for more info.
 
-`this.handleRefs()` is a dashboard function will handle your refs and pass them as a config object
+`this.handleRefs()` is a dashboard api will handle your refs and pass them as a config object
 ***
 
 ## Getting started
