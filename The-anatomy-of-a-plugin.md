@@ -66,7 +66,7 @@ Best practise* is to wrap all of your style in a reverse domain name style.
 ### Load
 When the Dashboard starts it will try to load the plugin index.js and style.css files by the url given on installation by adding /index.js and /style.css to that url. If it cannot find index.js the plugin will fail to load. If it cannot find style.css it will still continue to initialize your plugin, without the style.
 
-### Register
+### [Register](https://github.com/Infomaker/Dashboard-Plugin/wiki/Register)
 When the Dashboard have loaded the index.js successfully it will be executed and the Dashboard.register function will be call and the plugin will register itself in the Dashboard. For this to be successful an Agent, Application or Widget must be defined in the object passed to Dashboard.register.
 
 The only difference in how these classes is registered is that an Agent is also initialized in this stage.
