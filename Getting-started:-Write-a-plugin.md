@@ -49,12 +49,11 @@ import { Settings, GUI } from 'Dashboard'
 export default class MySettings extends Settings {
 
 	plugin() {
-        const { handleRefs } = this.props
 
         return (
             <GUI.ConfigInput 
                 name="Refresh rate" 
-                ref={ref => handleRefs(ref, 'refreshRate')}
+                ref={ref => this.handleRefs(ref, 'refreshRate')}
                 validation={['required', 'numerical']} 
             />
         )
