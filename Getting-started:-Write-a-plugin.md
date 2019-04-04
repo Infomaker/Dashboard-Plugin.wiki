@@ -47,17 +47,15 @@ To enable the plugin to take settings we will add a `plugin()` method. Using the
 import { Settings, GUI } from 'Dashboard'
 
 export default class MySettings extends Settings {
-
-	plugin() {
-
+    plugin() {
         return (
-            <GUI.ConfigInput 
-                name="Refresh rate" 
+            <GUI.ConfigInput
+                name="Refresh rate"
                 ref={ref => this.handleRefs(ref, 'refreshRate')}
-                validation={['required', 'numerical']} 
+                validation={['required', 'numerical']}
             />
         )
-    }   
+    }
 }
 ```
 
