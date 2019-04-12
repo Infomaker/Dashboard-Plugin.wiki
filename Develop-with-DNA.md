@@ -1,5 +1,5 @@
 ## How to use
-**`V: 1.2.0`**
+**`V: 1.3.0`**
 ### DNA as an handler instance:
 In your plugin you need to send an event to the DNA agent in order to get DNA-Handler instance
 ```js
@@ -10,8 +10,8 @@ const DNA_LIB = `${DNA_BUNDLE}:DNALib`
 
 this.DNA = undefined
 
-this..ready(DNA_BUNDLE, () => {
-	this..on(DNA_LIB, userData => {
+this.ready(DNA_BUNDLE, () => {
+	this.on(DNA_LIB, userData => {
 		let _dna = userData.DNA
 
 		this.DNA = new _dna()
@@ -22,7 +22,7 @@ this..ready(DNA_BUNDLE, () => {
 
 #### Send Notification:
 ```js
-this.DNA.send({
+this.DNA.add({
    uid: 503392020-32434-324234-434-34344,
    level: 'success',
     message: 'Your message',
