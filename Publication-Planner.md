@@ -4,7 +4,7 @@
 ## Getting started
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/2-3-0/icon.png" width="100">
 
->`Version: 3.0.1`
+>`Version: 3.0.2`
 
 List and search articles using LCC.
 
@@ -33,8 +33,7 @@ in your dashboard go to > plugins > install plugin >
 ### [Publication Planner Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Publication-Planner-Release-Notes)
 
 ## What's new
-- Fixed disappearing dropped articles.
-- Fixed open articles in Writer plugin if it's available in the same workspace.
+- Fixed stop working DND functionality when dropping a published article.
 
 ### Configured with a Publication Planner Settings
 - go to > settings.
