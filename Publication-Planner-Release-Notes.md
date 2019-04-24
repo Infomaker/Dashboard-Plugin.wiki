@@ -1,3 +1,9 @@
+## 3.0.3
+* Fixed crashing Publication Planner when drop articles from Article Search.
+
+## 3.0.2
+* Fixed stop working DND functionality when dropping a published article.
+
 ## 3.0.1
 * Fixed disappearing dropped articles.
 * Fixed open articles in Writer plugin if it's available in the same workspace.
