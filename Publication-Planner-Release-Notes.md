@@ -1,3 +1,6 @@
+## 3.0.4 `Stage, Dev` **Require Writer > v5.1.1**
+* Fixed fetching Writer config with IMID-Writer.
+
 ## 3.0.3
 * Fixed crashing Publication Planner when drop articles from Article Search.
 
