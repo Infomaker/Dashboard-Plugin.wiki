@@ -1,4 +1,4 @@
-## 3.2.0 `Dev, Stage`
+## 3.2.0
 - Added support for bulk changes `delete, compare&replace and change status` (requires OC config with "full status value" property).
 - Used application confirm instead of notification confirm.
 
