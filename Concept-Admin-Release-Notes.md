@@ -2,7 +2,7 @@
 - Added support for bulk changes `delete, compare&replace and change status` (requires OC config with "full status value" property).
 - Used application confirm instead of notification confirm.
 
-## 3.1.0 `Dev, Stage`
+## 3.1.0 `Deprecated - use 3.2.0 instead`
 - Added support for adding, editing and deleting same as links (requires OC config with "same as" properties)
 
 ## 3.0.0
