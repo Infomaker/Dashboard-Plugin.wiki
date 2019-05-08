@@ -12,8 +12,8 @@ Embed the Infomaker Writer directly into your Dashboard.
 
 #### Installing
 in your dashboard go to > plugins > install plugin >
-- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-writer/1-5-0`
-- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-writer/1-5-0`
+- Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-writer/{{VERSION}}`
+- Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-writer/{{VERSION}}`
 
 ## [Writer Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer-Release-Notes)
 
