@@ -1,7 +1,7 @@
 # Writer Plugin
 <img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-writer/1-4-0/icon.png" width="100">
 
->`Version: 1.5.0`
+>`Version: 1.5.2`
 
 The Writer is not developed by the Dashboard team, so if you have any questions, issues or want to know more about the Writer go to [https://infomaker.github.io/NPWriterDevelopers/](https://infomaker.github.io/NPWriterDevelopers)
 
@@ -18,9 +18,8 @@ in your dashboard go to > plugins > install plugin >
 ## [Writer Release Notes](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer-Release-Notes)
 
 ## what's new
-- Languages improvements.
-- Get opened article data `for developer`.
-- Edit article in Writer in new tab from Modal.
+- Updated plugin icon.
+- Avoid breaking plugin when change Dashboard language.
 
 #### Configured with a Writer endpoint
 - in your Dashboard go to > plugins > Writer > settings.
