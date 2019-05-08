@@ -3,6 +3,10 @@
 
 >`Version: 1.1.0`
 
+***
+**⚠️⚠️⚠️     Deprecated - Don't use     ⚠️⚠️⚠️**
+***
+
 ## Description
 Track opened/locked Writer Articles with UA-Tracker Agent
 
