@@ -1,3 +1,9 @@
+## 1.5.2
+* Updated plugin icon.
+
+## 1.5.1
+* Avoid breaking plugin when change Dashboard language.
+
 ## 1.5.0
 * Languages improvements.
 * Get opened article data `for developer`.
