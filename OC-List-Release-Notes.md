@@ -1,7 +1,10 @@
+## 3.0.1 `**IMID version ONLY**`
+* Fixed create/update modals UI.
+* Added permissions to set roles for who can create/update/delete.
+
 ## 2.2.1
 * Reverted functionality for displaying missing articles
 * Fixed bug crashing list display in modal
-
 
 ## 2.2.0
 * Set English as a default primary language.
