@@ -1,3 +1,6 @@
+## 2.0.0 `**IMID version ONLY**`
+* Fix removing the hashbang from the article url.
+
 ## 1.5.2
 * Updated plugin icon.
 
