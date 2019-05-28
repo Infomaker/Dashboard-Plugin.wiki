@@ -4,7 +4,7 @@
 ## 2.0.0 `**IMID version ONLY**`
 * Fixed removing the hashbang from the article url.
 
-## 1.6.0
+## 1.6.0 `Dev, Stage`
 * Fixed tabs are not updated with Article's headline.
 
 ## 1.5.2
