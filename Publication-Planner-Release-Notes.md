@@ -1,3 +1,23 @@
+## 4.1.0 `**IMID version ONLY**`
+* Display slugline under the headline in article card from config.
+
+## 4.0.3 `**IMID version ONLY**`
+* Fixed crashing Publication Planner when drop articles from Article Search.
+
+## 4.0.2 `**IMID version ONLY**`
+* Fixed stop working DND functionality when dropping a published article.
+
+## 4.0.1 `**IMID version ONLY**`
+* Fixed disappearing dropped articles.
+* Fixed open articles in Writer plugin if it's available in the same workspace.
+
+## 4.0.0 `**IMID version ONLY**`
+* Added IMID roles permissions.
+* Updated dependencies.
+
+## 3.1.0
+* Display slugline under the headline in article card from config.
+
 ## 3.0.3
 * Fixed crashing Publication Planner when drop articles from Article Search.
 
