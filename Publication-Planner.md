@@ -4,7 +4,7 @@
 ## Getting started
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/2-3-0/icon.png" width="100">
 
->`Version: 3.0.3`
+>`Version: 3.1.0`
 
 List and search articles using LCC.
 
@@ -33,8 +33,7 @@ in your dashboard go to > plugins > install plugin >
 ### [Publication Planner Release Notes.](https://github.com/Infomaker/Dashboard-Plugin/wiki/Publication-Planner-Release-Notes)
 
 ## What's new
-- Fixed crashing Publication Planner when drop articles from Article Search.
-- Fixed stop working DND functionality when dropping a published article.
+- Display slugline under the headline in article card from config.
 
 ### Configured with a Publication Planner Settings
 - go to > settings.
