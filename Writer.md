@@ -1,7 +1,7 @@
 # Writer Plugin
 <img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-writer/1-4-0/icon.png" width="100">
 
->`Version: 1.6.2`
+>`Version: 1.6.0`
 
 The Writer is not developed by the Dashboard team, so if you have any questions, issues or want to know more about the Writer go to [https://infomaker.github.io/NPWriterDevelopers/](https://infomaker.github.io/NPWriterDevelopers)
 
