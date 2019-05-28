@@ -1,5 +1,11 @@
+## 2.1.0 `**IMID version ONLY**`
+* Fixed tabs are not updated with Article's headline.
+
 ## 2.0.0 `**IMID version ONLY**`
-* Fix removing the hashbang from the article url.
+* Fixed removing the hashbang from the article url.
+
+## 1.6.0
+* Fixed tabs are not updated with Article's headline.
 
 ## 1.5.2
 * Updated plugin icon.
