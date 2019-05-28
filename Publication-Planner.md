@@ -22,6 +22,7 @@ in your dashboard go to > plugins > install plugin >
 
 - Stage: `https://plugins-stage.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/{{VERSION}}`
 - Prod: `https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/{{VERSION}}`
+- IMID: `https://plugins-imid-dev.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/{{VERSION}}`
 
 #### Required plugins:
 ##### [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))
