@@ -1,5 +1,8 @@
 # Known as WriterStartPage before.
 
+## 3.3.0 `Dev, Stage`
+* Display slugline under the headline in article card from config.
+
 ## 3.2.1
 * Fixed empty avatars/images with dragged article content.
 
