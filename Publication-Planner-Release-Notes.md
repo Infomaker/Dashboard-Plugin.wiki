@@ -1,6 +1,9 @@
 ## 4.1.0 `**IMID version ONLY**`
 * Display slugline under the headline in article card from config.
 
+## 4.0.4 `**IMID version ONLY`**
+* Fix fetching writer config from writerEndpoint/api/config.
+
 ## 4.0.3 `**IMID version ONLY**`
 * Fixed crashing Publication Planner when drop articles from Article Search.
 
