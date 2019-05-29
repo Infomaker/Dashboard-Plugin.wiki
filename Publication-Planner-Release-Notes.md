@@ -15,7 +15,7 @@
 * Added IMID roles permissions.
 * Updated dependencies.
 
-## 3.1.0 `Dev, Stage`
+## 3.1.0
 * Display slugline under the headline in article card from config.
 
 ## 3.0.3
