@@ -1,6 +1,6 @@
 # Known as WriterStartPage before.
 
-## 3.3.0 `Dev, Stage`
+## 3.3.0
 * Display slugline under the headline in article card from config.
 
 ## 3.2.1
