@@ -1,7 +1,35 @@
 # Known as WriterStartPage before
 
+***
+## Add slugline to Article card:
+### `require v >= 3.3.0`
+In your config object you can add your `Slug` OC-Property in `propertiesToFetch` and map it in `propertyMappings` as a `slugline`
+> **example**
 
-## Version >= 2
+```js
+[...],
+"propertiesToFetch": [
+    "...",
+    "Slug",
+    "..."
+],
+"propertyMappings": [
+    {...},
+    {
+        "startpageField": "slugline",
+        "ocProperty": "Slug"
+    },
+    {...}
+]
+[...],
+```
+> **results**
+
+![article-search-slugline](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/article-search-sluglin.png)
+***
+
+## Full config example:
+### Version >= 2
 ```js
 {
     "writer": {
