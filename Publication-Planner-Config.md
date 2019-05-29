@@ -1,3 +1,33 @@
+# Known as WriterStartPage before
+
+***
+## Add slugline to Article card:
+### `require v >= 3.1.0`
+### `require v >= 4.1.0 IMID`
+
+In your config object you can add your `Slug` OC-Property in `ocProperties` and map it in `articlePropertyMap` as a `Slugline`
+> **example**
+
+```js
+[...],
+"ocProperties": [
+    "...",
+    "Slug",
+    "..."
+],
+"articlePropertyMap": {
+    "...": "...",
+    "Slugline": "Slug",
+    "...": "..."
+},
+[...],
+```
+> **results**
+
+![publication-planner-slugline](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/publication-planner-slugline.png)
+***
+
+## Full config example:
 
 <details><summary>Version >= 2.0</summary>
 
