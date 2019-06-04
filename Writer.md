@@ -1,7 +1,11 @@
 # Writer Plugin
 <img src="https://plugins-stage.s3.amazonaws.com/se-infomaker-writer/1-4-0/icon.png" width="100">
 
->`Version: 1.6.0`
+>`Version: 1.7.0`
+
+***
+⚠️ V >= `1.7.0` require the new Dashboard plugin in Writer, please see replace your old plugin with hte new one, [See how 🤓](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer/_edit#update-dashboard-plugin-in-writer) ⚠️
+***
 
 The Writer is not developed by the Dashboard team, so if you have any questions, issues or want to know more about the Writer go to [https://infomaker.github.io/NPWriterDevelopers/](https://infomaker.github.io/NPWriterDevelopers)
 
@@ -46,3 +50,20 @@ Now you can choose between Article's headline and Article's name to be as a Tab 
 - Select your option and click on save
 
 ![dashboard-writer-tabs](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Writer-tabs-title.png)
+
+***
+
+## Update Dashboard plugin in Writer
+To test the new Dashboard integration plugin in your Writer:
+- Go to your Writer endpoint.
+- Go to your settings by pressing `CMD + shift + Y` in Mac or `Ctrl + shift + Y` in Windows.
+- Find and remove the old plugin with name: `dashboardintegration`.
+- Addd new plugin with the following settings:
+    - Id: `io.infomaker.dashboard`
+    - Name: `dw-plugin-dashboard`
+    - Plugin src url: `https://plugins.writer.infomaker.io/v1/infomaker/dw-plugin-dashboard/{PLUGIN_VERSION}/index.js`
+    - Plugin css url: `https://plugins.writer.infomaker.io/v1/infomaker/dw-plugin-dashboard/{PLUGIN_VERSION}/style.css`
+- Then enable the new plugin by activate the enable switch button.
+
+[See Dashboard plugin configuration](https://plugins.writer.infomaker.io/v1/infomaker/dw-plugin-dashboard/latest/README.html)
+[See Dashboard plugin versions](https://plugins.writer.infomaker.io/v1/infomaker/dw-plugin-dashboard/latest/VERSIONS.html)
