@@ -4,7 +4,7 @@
 >`Version: 1.7.0`
 
 ***
-⚠️ V >= `1.7.0` require the new Dashboard plugin in Writer, please see replace your old plugin with hte new one, [See how 🤓](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer/_edit#update-dashboard-plugin-in-writer) ⚠️
+⚠️ V >= `1.7.0` require the new Dashboard plugin in Writer, please replace your old plugin with the new one, [See how 🤓](https://github.com/Infomaker/Dashboard-Plugin/wiki/Writer/_edit#update-dashboard-plugin-in-writer) ⚠️
 ***
 
 The Writer is not developed by the Dashboard team, so if you have any questions, issues or want to know more about the Writer go to [https://infomaker.github.io/NPWriterDevelopers/](https://infomaker.github.io/NPWriterDevelopers)
