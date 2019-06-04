@@ -65,5 +65,6 @@ To test the new Dashboard integration plugin in your Writer:
     - Plugin css url: `https://plugins.writer.infomaker.io/v1/infomaker/dw-plugin-dashboard/{PLUGIN_VERSION}/style.css`
 - Then enable the new plugin by activate the enable switch button.
 
-[See Dashboard plugin configuration](https://plugins.writer.infomaker.io/v1/infomaker/dw-plugin-dashboard/latest/README.html)
-[See Dashboard plugin versions](https://plugins.writer.infomaker.io/v1/infomaker/dw-plugin-dashboard/latest/VERSIONS.html)
+> [See Dashboard plugin configuration](https://plugins.writer.infomaker.io/v1/infomaker/dw-plugin-dashboard/latest/README.html)
+
+> [See Dashboard plugin versions](https://plugins.writer.infomaker.io/v1/infomaker/dw-plugin-dashboard/latest/VERSIONS.html)
