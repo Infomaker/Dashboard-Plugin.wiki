@@ -1,8 +1,16 @@
+## 2.2.0 `**IMID version ONLY**`
+* Fix displaying the full tab title if it's possible.
+* Added config to display eathir Article's `headline` or Article's `name` as a tab title if Tabs are active.
+
 ## 2.1.0 `**IMID version ONLY**`
 * Fixed tabs are not updated with Article's headline.
 
 ## 2.0.0 `**IMID version ONLY**`
 * Fixed removing the hashbang from the article url.
+
+## 1.7.0
+* Fix displaying the full tab title if it's possible.
+* Added config to display eathir Article's `headline` or Article's `name` as a tab title if Tabs are active.
 
 ## 1.6.0
 * Fixed tabs are not updated with Article's headline.
