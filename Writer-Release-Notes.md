@@ -8,7 +8,7 @@
 ## 2.0.0 `**IMID version ONLY**`
 * Fixed removing the hashbang from the article url.
 
-## 1.7.0
+## 1.7.0 `Dev, Stage`
 * Fix displaying the full tab title if it's possible.
 * Added config to display eathir Article's `headline` or Article's `name` as a tab title if Tabs are active.
 
