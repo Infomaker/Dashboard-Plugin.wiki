@@ -1,3 +1,8 @@
+## 1.14.1
+* Fixed urls validations with regex in order to install/update plugins and import workspaces.
+
+***
+
 ## 1.14.0
 * Supports config versions for plugins and the ability to roll back versions.
 * Supports Norwegian language in Dashboard.
