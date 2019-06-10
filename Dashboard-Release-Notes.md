@@ -1,5 +1,5 @@
 ## 1.14.1
-* Fixed urls validations with regex in order to install/update plugins and import workspaces.
+* Fixed url validations with regex in order to install/update plugins and import workspaces.
 
 ***
 
