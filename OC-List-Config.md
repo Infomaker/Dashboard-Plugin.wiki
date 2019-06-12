@@ -154,19 +154,19 @@ Xpath
     "name": "Name",
     "description": "Description",
     "type": "Type",
-    "contentUuids": "ContentUuids",
+    "contentUuids": "ListContentUuids",
     "products": "Products",
     "package": {
-        "property": "PackageRelation"
+            "property": "PackageRelations"
     },
     "contentArticles": {
-        "property": "ArticleRelations"
+            "property": "ArticleRelations"
     },
     "contentPackages": {
-        "property": "ContentPackageRelations"
+            "property": "ContentPackageRelations"
     },
     "contentLists": {
-        "property": "ContentListRelations"
+            "property": "ContentListRelations"
     }
 }
 ```
@@ -180,19 +180,19 @@ Xpath
     "updated": "updated",
     "name": "Name",
     "type": "Type",
-    "category": "Category",
-    "coverUuid": "CoverUuid",
+    "category": "PackageCategory",
+    "coverUuid": "PackageCoverArticleUuid",
     "products": "Products",
-    "published": "Published",
-    "pubStatus": "PubStatus",
-    "pubStart": "PubStart",
-    "pubStop": "PubStop",
-    "listUuid": "ListUuid",
+    "published": "PackagePublished",
+    "pubStatus": "PackagePubStatus",
+    "pubStart": "PackagePubStart",
+    "pubStop": "PackagePubStop",
+    "listUuid": "PackageListUuid",
     "cover": {
-        "property": "CoverRelation"
+            "property": "CoverArticleRelation"
     },
     "list": {
-        "property": "ListRelation"
+            "property": "ListRelation"
     }
 }
 ```
@@ -202,16 +202,13 @@ Xpath
 {
     "uuid": "uuid",
     "contentType": "contenttype",
-    "headline": "ArticleHeadline",
+    "headline": "WriterHeadlines",
     "section": "Section",
     "imageIdentifier": "ImageUuid",
     "hasPublishedVersion": "WriterHasPublishedVersion",
     "coverImageIdentifier": "TeaserImageUuid",
     "coverHeadline": "TeaserHeadline",
     "coverBody": "TeaserVignette",
-    "tags": "Tags",
-    "authors": "Authors",
-    "ImageIdentifier": "ImageUuid"
 }
 ```
 </details>
@@ -221,6 +218,13 @@ Xpath
 #### Item template config
 ```js
 {
+    "header": {
+        "displayDate": false,
+        "displayPremium": false,
+        "products": {
+            "key": "__KEY_TO_MAP_FOR_PRODUCTS__"
+        }
+    },
     "title": [
         {
             "key": "headline"
@@ -229,6 +233,12 @@ Xpath
     "body": [
         {
             "key": "section"
+        },
+        {
+            "key": "__OTHER_KEY...__"
+        },
+        {
+            "key": "__OTHER_KEY...__"
         }
     ],
     "imageIdentifier": {
@@ -240,6 +250,13 @@ Xpath
 #### Cover template config
 ```js
 {
+    "header": {
+        "displayDate": false,
+        "displayPremium": false,
+        "products": {
+            "key": "__KEY_TO_MAP_FOR_PRODUCTS__"
+        }
+    },
     "title": [
         {
             "key": "coverHeadline"
@@ -247,7 +264,13 @@ Xpath
     ],
     "body": [
         {
-            "key": "coverBody"
+            "key": "section"
+        },
+        {
+            "key": "__OTHER_KEY...__"
+        },
+        {
+            "key": "__OTHER_KEY...__"
         }
     ],
     "imageIdentifier": {
@@ -255,53 +278,17 @@ Xpath
     }
 }
 ```
-</details>
 
-<details><summary>Drop config</summary>
-
+#### Product icons
 ```js
 [
     {
-        "contentType": "List",
-        "keysToFetch": [
-            "contentType",
-            "uuid",
-            "name",
-            "contentUuids"
-        ]
-    },
-    {
-        "contentType": "Package",
-        "keysToFetch": [
-            "contentType",
-            "uuid",
-            "type",
-            "name",
-            "pubStart",
-            "pubStatus",
-            "published",
-            "cover.coverImageIdentifier",
-            "category",
-            "list.contentUuids",
-            "list.uuid"
-        ]
-    },
-    {
-        "contentType": "Article",
-        "keysToFetch": [
-            "contentType",
-            "uuid",
-            "headline",
-            "section",
-            "imageIdentifier",
-            "coverHeadline",
-            "coverBody",
-            "coverImageIdentifier",
-            "hasPublishedVersion"
-        ]
+        "key": "",
+        "value": "base64-encoded-image"
     }
 ]
 ```
+
 </details>
 
 <details><summary>Products</summary>
@@ -345,10 +332,7 @@ Xpath
             "Type": "Typ",
             "Products": "Produkt"
         },
-        "keysToFetch": [
-            "contentArticles.tags",
-            "contentArticles.authors"
-        ]
+        "keysToFetch": []
     },
     "types": [
         {
@@ -378,21 +362,15 @@ Xpath
             "Name",
             "Category"
         ],
-        "keysToFetch": [
-            "list.contentArticles.tags",
-            "list.contentArticles.authors"
-        ],
         "labels": {
             "_all": "Fritext",
-            "PackageProducts": "Produkt",
-            "PackagePubStatus": "Status",
-            "Type": "Typ",
-            "Name": "Namn",
-            "PackageCategory": "Kategori",
-            "Products": "Produkt",
+            "Products": "Produkter",
             "PubStatus": "Status",
+            "Name": "Namn",
+            "Type": "Typ",
             "Category": "Kategori"
-        }
+        },
+        "keysToFetch": []
     },
     "types": [
         {
