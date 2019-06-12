@@ -1,5 +1,3 @@
-# Known as WriterStartPage before
-
 ***
 ## Add slugline to Article card:
 ### `require v >= 3.1.0`
@@ -28,6 +26,289 @@ In your config object you can add your `Slug` OC-Property in `ocProperties` and 
 ***
 
 ## Full config example:
+<details><summary>Version >= 3.0</summary>
+
+```js
+{   
+    "configVersion": 1,
+    "icpProperties": {
+        "provider": "ICP_PROVIDER_NAME",
+        "function": "default",
+        "width": 70,
+        "height": 40
+    },
+    "writer": {
+        "url": "WRITER_ENDPOINT", //"https://writer.demo.imit.infomaker.io"
+        "editArticleInModal": true,
+        "tabs": true
+    },
+    "dateSearch": {
+        "today": true,
+        "changeWithScroll": false
+    },
+    "articleExtractors": {
+        "pubStatus": "PUBSTATUS_EXTRACTOR_XPATH",
+        "pubStop": "PUBSTOP_EXTRACTOR_XPATH",
+        "pubStart": "PUBSTART_EXTRACTOR_XPATH",
+        "pubDate": "PUBDATE_EXTRACTOR_XPATH",
+        "hasPublishedVersion": "WRITERHASPUBLISHEDVERSION_EXTRACTOR_XPATH"
+    },
+    "publisherId": "YOUR_PUBLISHER_ID_NAME_SAME_IN_LCC_INFOCASTER_PUBLISHER_ID",
+    "maxArticles": 10,
+    "plannerInterval": "day",
+    "plannerLocale": "sv",
+    "editArticleInModal": true,
+    "articleDateFormat": "LT",
+    "ocSort": ["Published"],
+    "articleContentType": "Article",
+    "articleType": "x-im/article",
+    "ocProperties": [
+        "uuid",
+        "updated",
+        "Headline",
+        "Authors",
+        "Status",
+        "Products",
+        "Premium",
+        "PubStart",
+        "PubStop",
+        "Published",
+        "Newsvalue",
+        "Subjects",
+        "ImageURIs",
+        "Huvudkanal",
+        "Artikeltyp",
+        "WriterHasPublishedVersion"
+    ],
+    "articlePropertyMap": {
+        "Updated": "updated",
+        "Uuid": "uuid",
+        "ImageURIs": "ImageURIs",
+        "Published": "Published",
+        "PubStart": "PubStart",
+        "PubStop": "PubStop",
+        "Status": "Status",
+        "Premium": "Premium",
+        "Channels": "Huvudkanal",
+        "ContentProfiles": "Artikeltyp",
+        "Authors": "Authors",
+        "Headline": "Headline",
+        "Newsvalue": "Newsvalue",
+        "Products": "Products",
+        "MouseoverProperty": "Status",
+        "HasPublishedVersion": "WriterHasPublishedVersion"
+    },
+    "togglers": [
+        {
+            "label": "TT",
+            "checked": false,
+            "query": "AND NOT (Authors:TT)",
+            "match": { "Authors": "TT" }
+        }
+    ],
+    "filter": {
+        "placeholder": "Kanal(er)",
+        "field": "Huvudkanal",
+        "options": [
+            "Landskrona",
+            "Klippan",
+            "Perstorp",
+            "Fotboll",
+            "Sport",
+            "Åsikter",
+            "Nyheter",
+            "Ängelholm",
+            "Båstad",
+            "Skåne",
+            "Malmö",
+            "Lund",
+            "Kultur",
+            "Lomma",
+            "Staffanstorp",
+            "Bokrecensioner",
+            "Kävlinge",
+            "Burlöv",
+            "Handboll",
+            "Ekonomi",
+            "Zlatan",
+            "Höganäs",
+            "Ängelholm",
+            "Helsingborg",
+            "Musik",
+            "Nöje",
+            "Dygnet runt",
+            "MFF",
+            "Födelsedag",
+            "Familj"
+        ]
+    },
+    "selectionsOptions": {
+        "Nyhetsvärde": {
+            "useMultiSelect": true
+        }
+    }
+    "selections": {
+        "Products": [
+            {
+                "name": "SDS",
+                "value": "sydsvenskan",
+                "field": "Products",
+                "checked": true,
+                "multivalue": true
+            },
+            {
+                "name": "HD",
+                "value": "hd",
+                "field": "Products",
+                "checked": true,
+                "multivalue": true
+            },
+            {
+                "name": "8till5",
+                "value": "8till5",
+                "field": "Products",
+                "checked": false,
+                "multivalue": true
+            }
+        ],
+        "Nyhetsvärde": [
+            {
+                "name": 1,
+                "value": 1,
+                "field": "Newsvalue",
+                "checked": false
+            },
+            {
+                "name": 2,
+                "value": 2,
+                "field": "Newsvalue",
+                "checked": true
+            },
+            {
+                "name": 3,
+                "value": 3,
+                "field": "Newsvalue",
+                "checked": true
+            },
+            {
+                "name": 4,
+                "value": 4,
+                "field": "Newsvalue",
+                "checked": true
+            },
+            {
+                "name": 5,
+                "value": 5,
+                "field": "Newsvalue",
+                "checked": true
+            },
+            {
+                "name": 6,
+                "value": 6,
+                "field": "Newsvalue",
+                "checked": true
+            }
+        ]
+    },
+    "slots": [
+        {
+            "name": "Morgon/Förmiddag",
+            "description": "",
+            "offset": {
+                "startDays": 0,
+                "endDays": 0,
+                "time": {
+                    "start": {
+                        "hour": 4,
+                        "minute": 0,
+                        "second": 0
+                    },
+                    "end": {
+                        "hour": 11,
+                        "minute": 59,
+                        "second": 59
+                    }
+                }
+            }
+        },
+        {
+            "name": "Eftermiddag",
+            "description": "",
+            "offset": {
+                "startDays": 0,
+                "endDays": 0,
+                "time": {
+                    "start": {
+                        "hour": 12,
+                        "minute": 0,
+                        "second": 0
+                    },
+                    "end": {
+                        "hour": 15,
+                        "minute": 59,
+                        "second": 59
+                    }
+                }
+            }
+        },
+        {
+            "name": "Kväll",
+            "description": "",
+            "offset": {
+                "startDays": 0,
+                "endDays": 1,
+                "time": {
+                    "start": {
+                        "hour": 16,
+                        "minute": 0,
+                        "second": 0
+                    },
+                    "end": {
+                        "hour": 0,
+                        "minute": 29,
+                        "second": 59
+                    }
+                }
+            }
+        },
+        {
+            "name": "Natt",
+            "description": "",
+            "offset": {
+                "startDays": 1,
+                "endDays": 1,
+                "time": {
+                    "start": {
+                        "hour": 0,
+                        "minute": 30,
+                        "second": 0
+                    },
+                    "end": {
+                        "hour": 3,
+                        "minute": 59,
+                        "second": 59
+                    }
+                }
+            }
+        }
+    ],
+    "icons": [
+        {
+            "name": "sydsvenskan",
+            "data": "data:image/svg+xml;base64,..."
+        },
+        {
+            "name": "hd",
+            "data": "data:image/svg+xml;base64,..."
+        },
+        {
+            "name": "8till5",
+            "data": "data:image/svg+xml;base64,..."
+        }
+    ]
+}
+```
+</details>
 
 <details><summary>Version >= 2.0</summary>
 
