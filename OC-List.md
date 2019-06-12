@@ -1,6 +1,7 @@
 # OC-List
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-oc-list/2-2-0/icon.png" width="100">
 
+>`Version: 3.0.0 DEV`
 >`Version: 2.2.1`
 
 ## Description
