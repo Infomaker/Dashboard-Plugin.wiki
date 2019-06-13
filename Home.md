@@ -8,6 +8,17 @@
 | `📚 STAGE 📚` | [https://stage.dashboard.infomaker.io](https://stage.dashboard.infomaker.io) | `1.14.1-rc.1` |
 | `🛠 Dev 🛠` | [http://dev.dashboard.infomaker.io](http://dev.dashboard.infomaker.io) | `1.14.X` |
 
+> **Status pages**
+
+| Environment | URL | Region | IMID |
+| --- | --- | --- | --- |
+| `PROD` | [http://status.dashboard.infomaker.io](http://status.dashboard.infomaker.io) | `EU` | ❌ |
+| `STAGE` | [http://status.dashboard.infomaker.io](http://status.stage.dashboard.infomaker.io) | `EU` | ❌ |
+| `PROD` | [http://status.imid.dashboard.navigacloud.com](http://status.imid.dashboard.navigacloud.com) | `EU` | ✅ |
+| `STAGE` | [http://status.imid-stage.dashboard.navigacloud.com](http://status.imid-stage.dashboard.navigacloud.com) | `EU` | ✅ |
+| `PROD` | [http://us.status.imid.dashboard.navigacloud.com](http://status.imid.dashboard.navigacloud.com) | `US` | ✅ |
+| `STAGE` | [http://us.status.imid-stage.dashboard.navigacloud.com](http://status.imid-stage.dashboard.navigacloud.com) | `US` | ✅ |
+
 ### The Basics
 * [The anatomy of a plugin](https://github.com/Infomaker/Dashboard-Plugin/wiki/The-anatomy-of-a-plugin)
 * [Getting started: Write a plugin](https://github.com/Infomaker/Dashboard-Plugin/wiki/Getting-started:-Write-a-plugin)
