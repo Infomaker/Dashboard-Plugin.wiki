@@ -1,3 +1,7 @@
+## 4.0.0 `**IMID version ONLY** dev/stage`
+* Upgraded overall structure of the plugin
+* Added functionality to handle multiple content types in the list
+
 ## 3.0.1 `**IMID version ONLY**`
 * Fixed create/update modals UI.
 * Added permissions to set roles for who can create/update/delete.
