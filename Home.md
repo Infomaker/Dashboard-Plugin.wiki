@@ -1,11 +1,11 @@
 <img src="https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Dashboard-Icon.png" width="100">
 
->`version: 1.14.0`
+>`version: 1.14.2`
 
 | Environment | URL | Version |
 | --- | --- | --- |
-| `🎓 PROD 🎓` | [https://dashboard.infomaker.io](https://dashboard.infomaker.io) | `1.14.1` |
-| `📚 STAGE 📚` | [https://stage.dashboard.infomaker.io](https://stage.dashboard.infomaker.io) | `1.14.1-rc.1` |
+| `🎓 PROD 🎓` | [https://dashboard.infomaker.io](https://dashboard.infomaker.io) | `1.14.2` |
+| `📚 STAGE 📚` | [https://stage.dashboard.infomaker.io](https://stage.dashboard.infomaker.io) | `1.14.2` |
 | `🛠 Dev 🛠` | [http://dev.dashboard.infomaker.io](http://dev.dashboard.infomaker.io) | `1.14.X` |
 
 > **Status pages**
