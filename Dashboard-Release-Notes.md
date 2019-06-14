@@ -1,3 +1,8 @@
+## 1.14.2
+* Fixed missing validation for FetchPlugin
+
+***
+
 ## 1.14.1
 * Fixed url validations with regex in order to install/update plugins and import workspaces.
 
