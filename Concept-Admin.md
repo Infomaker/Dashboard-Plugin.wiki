@@ -2,6 +2,7 @@
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-concept-admin/2-1-0/icon.png" width="100">
 
 >`Version: 4.1.0 IMID`
+
 >`Version: 3.2.1`
 
 ## ❗️Important notice when updating to version `3.0.0` from prior versions❗
