@@ -1,3 +1,6 @@
+## 4.2.0 `**IMID version ONLY**`
+* Fixed CORS issues for communication with IMID enabled Writer (require Writer version: >=5.2.4)
+
 ## 4.1.0 `**IMID version ONLY**`
 * Display slugline under the headline in article card from config.
 
