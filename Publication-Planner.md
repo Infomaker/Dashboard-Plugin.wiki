@@ -10,12 +10,23 @@
 
 List and search articles using LCC.
 
-***
 ⚠️⚠️⚠️
-**In order to make DND works you should add `articleExtractors` config and must have v1.4.0 or higher of [LCC Agent](https://github.com/Infomaker/Dashboard-Plugin/wiki/Live-Content-Cloud-Agent-(LCC))**
-**And add `publisherId` in config & `PubStart, PubStop, WriterHasPublishedVersion` in ocProperties config**
+
+**In order to make DND work you should check following:**
+- LCC is of version 1.4.0 or higher
+- `articleExtractors` is configured
+- `publisherId` is configured
+- `PubStart, PubStop, WriterHasPublishedVersion` is configured in ocProperties config
+
+_v4.3.0 (IMID)_
+
+**Using proxy**
+- Configure Writer to allow requests from Dashboard IP
+
+**Using fetch**
+- Configure Writer to allow Dashboard domain to do CORS requests
+
 ⚠️⚠️⚠️
-***
 
 ![dashboard-newsplanner](https://s3-eu-west-1.amazonaws.com/dashboard-graphics/Newsday+Planner+1.png)
 
