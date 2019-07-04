@@ -5,6 +5,7 @@
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboardnewsplanner-lcc/2-3-0/icon.png" width="100">
 
 >`Version: 3.1.0`
+
 >`Version: 4.3.0 (IMID)`
 
 List and search articles using LCC.
