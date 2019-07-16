@@ -66,12 +66,14 @@ class MyComponent extends Dashboard.Application {
     <ChildComponent/>
 </ViewUtil.QueryEventWrapper>
 ```
-or
-```js
-<ViewUtil.QueryEventWrapper qsInstance={this.qsInstance} search={"query"}>
-    <ChildComponent /> //child component need to implement the onStreamEvent function
-</ViewUtil.QueryEventWrapper>
+
+##### Deprecated
+```diff
+- <ViewUtil.QueryEventWrapper qsInstance={this.qsInstance} search={"query"}>
+-    <ChildComponent /> //child component need to implement the onStreamEvent function
+- </ViewUtil.QueryEventWrapper>
 ```
+
 
 | Attr | Type | Default | Description |
 | --- | --- | --- | --- |
