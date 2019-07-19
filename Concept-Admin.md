@@ -1,7 +1,7 @@
 # Concept Admin
 <img src="https://plugins-prod.s3.amazonaws.com/se-infomaker-dashboard-concept-admin/2-1-0/icon.png" width="100">
 
->`Version: 4.1.0 IMID`
+>`Version: 4.2.0 IMID`
 
 >`Version: 3.2.1`
 
