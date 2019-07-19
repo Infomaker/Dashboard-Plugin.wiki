@@ -1,8 +1,3 @@
-## 4.1.0 _IMID only_
-- Added ability to add own units on to a concept
-- Added the new 'Group'-concept
-- Updated styles to use styled-components
-
 ## 3.2.1
 - Fixed issue causing avatars to not show/be unlinked in detail view
 
