@@ -1175,11 +1175,14 @@ const items = [
 | `onChange` | function | null | On change callback with two arg: `(activeItems, items)` activeItems is the selected ones, items is all the items|  
 | `onItemChange` | function | null | On any item changed will fire, with the changed item |  
 
-> if you have both `onChange` and `onItemChange` callbacks both will be fired.
+> If you have both `onChange` and `onItemChange` callbacks both will be fired.
+
+> Each item require a uniq `uuid` to be rendered.
 
 #### MultiSelectList item structure
 ```js
 {
+    uuid: 'my-item-1',
     label: 'my item label  text',
     checked: false,
     ...ANY_OTHER_PROERTIES
@@ -1191,10 +1194,12 @@ const items = [
 ```js
 const items = [
 	{
+        uuid: 'my-item-1',
         label: 'my label 1',
         checked: false,
 	},
 	{
+        uuid: 'my-item-2',
         label: 'my label 2',
         checked: false,
 	}
