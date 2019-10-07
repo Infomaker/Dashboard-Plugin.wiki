@@ -1193,16 +1193,16 @@ const items = [
 ### MultiSelectList example 
 ```js
 const items = [
-	{
+    {
         uuid: 'my-item-1',
         label: 'my label 1',
         checked: false,
-	},
-	{
+    },
+    {
         uuid: 'my-item-2',
         label: 'my label 2',
         checked: false,
-	}
+    }
 ]
 
 <GUI.MultiSelectList items={items} />
