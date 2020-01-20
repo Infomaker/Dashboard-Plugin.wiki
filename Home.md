@@ -13,7 +13,7 @@
 | Environment | URL | Region | IMID |
 | --- | --- | --- | --- |
 | `PROD` | [http://status.dashboard.infomaker.io](http://status.dashboard.infomaker.io) | `EU` | ❌ |
-| `STAGE` | [http://status.dashboard.infomaker.io](http://status.stage.dashboard.infomaker.io) | `EU` | ❌ |
+| `STAGE` | [http://status.stage.dashboard.infomaker.io](http://status.stage.dashboard.infomaker.io) | `EU` | ❌ |
 | `PROD` | [http://status.imid.dashboard.navigacloud.com](http://status.imid.dashboard.navigacloud.com) | `EU` | ✅ |
 | `STAGE` | [http://status.imid-stage.dashboard.navigacloud.com](http://status.imid-stage.dashboard.navigacloud.com) | `EU` | ✅ |
 | `PROD` | [http://us.status.imid.dashboard.navigacloud.com](http://status.imid.dashboard.navigacloud.com) | `US` | ✅ |
